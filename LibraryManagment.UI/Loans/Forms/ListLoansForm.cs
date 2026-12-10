@@ -8,6 +8,7 @@ using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using LibraryManagment.DTO;
 using LibraryManagment.UI.Fines.Forms;
 using LibraryManagment.UI.Global;
 
@@ -94,6 +95,20 @@ namespace LibraryManagment.UI.Loans.Forms
                 frm.ShowDialog();
                 ListLoansForm_Load(this,null);
             }
+        }
+
+        private void emailToCustomerToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            int CustomerID = (int)dgvLoans.SelectedRows[0].Cells["CustomerID"].Value;
+            CustomerDTO customer = BLL.CustomerService.GetCustomerByID(CustomerID);
+
+            if (customer == null) return;
+
+            using (Form frm=new Misc.SendEmailForm(customer.Email))
+            {
+                frm.ShowDialog();
+            }
+
         }
     }
 }
