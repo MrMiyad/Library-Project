@@ -2,6 +2,7 @@
 using Microsoft.Win32;
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Linq;
 using System.Security.Cryptography;
 using System.Text;
@@ -13,18 +14,10 @@ namespace LibraryManagment.UI.Global
     {
         private static string key = "1234567891234567";
 
+        private static string AppName = "LibraryManagmentSystem";
         public static decimal FeePerDay = 100;
 
         public static UserDTO CurrentUser = null;
-
-        public static string ComputeHash(string Password)
-        {
-            using (SHA256 sha256 = SHA256.Create())
-            {
-                byte[] hashbyte = sha256.ComputeHash(Encoding.UTF8.GetBytes(Password));
-                return BitConverter.ToString(hashbyte).Replace("-", "").ToLower();
-            }
-        }
         public static void WriteInRegister(string valueName, string valueData)
         {
             string keyPath = @"HKEY_CURRENT_USER\SOFTWARE\Library Managment";
@@ -117,6 +110,15 @@ namespace LibraryManagment.UI.Global
             }
         }
 
+        
+        public static void Log(string Message,EventLogEntryType logType)
+        {
+            if (!EventLog.SourceExists(AppName))
+            {
+                EventLog.CreateEventSource(AppName, "Application");
+            }
+            EventLog.WriteEntry(AppName, Message, logType);
+        }
 
 
     }
