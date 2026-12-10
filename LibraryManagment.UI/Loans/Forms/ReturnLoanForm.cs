@@ -12,9 +12,16 @@ namespace LibraryManagment.UI.Loans.Forms
 {
     public partial class ReturnLoanForm : Form
     {
+        int? CustomerID = null;
         public ReturnLoanForm()
         {
             InitializeComponent();
+        }
+
+        public ReturnLoanForm(int ? customerID)
+        {
+            InitializeComponent();
+            CustomerID =  customerID;
         }
 
         private void btnClose_Click(object sender, EventArgs e)
