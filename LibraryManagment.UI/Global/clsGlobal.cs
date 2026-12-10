@@ -9,9 +9,11 @@ using System.Threading.Tasks;
 
 namespace LibraryManagment.UI.Global
 {
-    public class clsGlobal
+    public  class clsGlobal
     {
         private static string key = "1234567891234567";
+
+        public static decimal FeePerDay = 100;
 
         public static UserDTO CurrentUser = null;
 

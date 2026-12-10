@@ -32,20 +32,20 @@ namespace LibraryManagment.UI.Loans.Controls
         public void LoadLoanData(LoanDTO loanData)
         {
             this.LoanData=loanData;
-            LoanSummeryControl_Load(this, null);
+            LoadData();
         }
 
-        private void LoanSummeryControl_Load(object sender, EventArgs e)
+        private void LoadData()
         {
-            if(LoanData== null)
+            if (LoanData == null)
             {
-                pnlContent.Enabled=false;
+                pnlContent.Enabled = false;
                 return;
             }
 
 
-            lblCustomerID.Text=LoanData.CustomerID.ToString();
-            lblCopyID.Text=LoanData.CopyID.ToString();
+            lblCustomerID.Text = LoanData.CustomerID.ToString();
+            lblCopyID.Text = LoanData.CopyID.ToString();
             lblCustomerName.Text = BLL.CustomerService.GetCustomerByID(LoanData.CustomerID).FullName;
             var BookData = BLL.BookService.GetBookByID((BLL.BookCopyService.GetBookCopyByID(LoanData.CopyID).BookID));
             if (BookData != null)
@@ -58,6 +58,11 @@ namespace LibraryManagment.UI.Loans.Controls
             lblDueDate.Text = LoanData.DueDate.ToShortDateString();
             lblFee.Text = LoanData.LoanFee.ToString();
 
+        }
+
+        private void LoanSummeryControl_Load(object sender, EventArgs e)
+        {
+       
                 
         }
     }

@@ -79,5 +79,21 @@ namespace LibraryManagment.UI.Loans.Forms
             using (FineEditorForm frm = new FineEditorForm((int)dgvLoans.SelectedRows[0].Cells[0].Value,true))
                 frm.ShowDialog();
         }
+
+        private void contextMenuStrip_Opening(object sender, CancelEventArgs e)
+        {
+            bool IsReturned = dgvLoans.SelectedRows[0].Cells["ReturnDate"].Value.ToString() == "";
+            toolStripSetAsReturned.Enabled = IsReturned;
+            editToolStripMenuItem.Enabled = IsReturned;
+        }
+
+        private void toolStripSetAsReturned_Click(object sender, EventArgs e)
+        {
+            using(Form frm=new ReturnLoanForm((int)dgvLoans.SelectedRows[0].Cells[0].Value))
+            {
+                frm.ShowDialog();
+                ListLoansForm_Load(this,null);
+            }
+        }
     }
 }

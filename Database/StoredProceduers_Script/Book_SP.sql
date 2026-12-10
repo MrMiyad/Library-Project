@@ -8,7 +8,7 @@ Create Procedure [dbo].[SP_Book_Create]
 @ISBN Varchar(20),
 @Category tinyInt,
 @AuthorName Nvarchar(100),
-@PublicationYear DateTime,
+@PublicationYear smallint,
 @Publisher Nvarchar(150),
 @Description Nvarchar(500),
 @ImagePath Nvarchar(250)
@@ -81,7 +81,7 @@ Create Procedure [dbo].[SP_Book_Update]
 @ISBN Varchar(20),
 @Category tinyInt,
 @AuthorName Nvarchar(100),
-@PublicationYear DateTime,
+@PublicationYear smallint,
 @Publisher Nvarchar(150),
 @Description Nvarchar(500),
 @ImagePath Nvarchar(250)
