@@ -133,56 +133,30 @@ namespace LibraryManagment.UI.Users.Forms
 
         }
 
-        private void txtName_Validating(object sender, CancelEventArgs e)
+        private void ValidateEmptyTextBox(object sender, CancelEventArgs e)
         {
-            if (string.IsNullOrEmpty(txtName.Text))
+
+            TextBox Temp = ((TextBox)sender);
+
+            if (string.IsNullOrEmpty(Temp.Text.Trim()))
             {
-               errorProvider1.SetError(txtName, "The name is required.");
+                errorProvider1.SetError(Temp, "This field is required!");
             }
             else
             {
-                errorProvider1.SetError(txtName,null);
-
+                errorProvider1.SetError(Temp, null);
             }
 
         }
 
-        private void txtUserName_Validating(object sender, CancelEventArgs e)
-        {
-            if (string.IsNullOrEmpty(txtUserName.Text))
-            {
-                errorProvider1.SetError(txtUserName, "The username is required.");
-            }
-            else
-            {
-                errorProvider1.SetError(txtUserName, null);
-            }
-        }
 
-        private void txtPassword_Validating(object sender, CancelEventArgs e)
-        {
-            if (string.IsNullOrEmpty(txtPassword.Text))
-            {
-                errorProvider1.SetError(txtPassword, "Password is required.");
-            }
-            else
-            {
-                errorProvider1.SetError(txtPassword, null);
-            }
-        }
 
         private void txtConfirmPassword_Validating(object sender, CancelEventArgs e)
         {
-            if (string.IsNullOrEmpty(txtConfirmPassword.Text))
-            {
-                errorProvider1.SetError(txtConfirmPassword, "Password is required.");
-            }
-            else
-            {
-                errorProvider1.SetError(txtConfirmPassword, null);
-            }
+            ValidateEmptyTextBox(sender, e);
 
-            if(txtPassword.Text.Trim() != txtConfirmPassword.Text.Trim())
+
+            if (txtPassword.Text.Trim() != txtConfirmPassword.Text.Trim())
             {
                 errorProvider1.SetError(txtConfirmPassword, "not match");
             }

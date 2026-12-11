@@ -26,6 +26,12 @@ namespace LibraryManagment.UI.Loans.Forms
             pnlHeader.MouseDown += headerMovmentHelper.pnlContent_MouseDown;
         }
 
+        public ReturnLoanForm(int ? customerID)
+        {
+            InitializeComponent();
+            CustomerID =  customerID;
+        }
+
         private void btnClose_Click(object sender, EventArgs e)
         {
             this.Close();

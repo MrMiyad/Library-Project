@@ -70,7 +70,7 @@ namespace LibraryManagment.UI
                 if (User.IsActive != true)
                 {
                     txtUserName.Focus();
-                    MessageBox.Show("This user in not Active","Error",MessageBoxButtons.OKCancel);
+                    MessageBox.Show("This user in not Active","Error",MessageBoxButtons.OKCancel,MessageBoxIcon.Error);
                     clsGlobal.Log($"Inactive user {UserName} attempted to log in.", EventLogEntryType.Error);
                     return;
                 }
@@ -92,7 +92,7 @@ namespace LibraryManagment.UI
             else
             {
                 txtUserName.Focus();
-                MessageBox.Show("this user is not exist", "Error", MessageBoxButtons.OK);
+                MessageBox.Show("this user is not exist", "Error", MessageBoxButtons.OKCancel, MessageBoxIcon.Error);
                 txtPassword.Focus();  
                 clsGlobal.Log("Invalid username or password",EventLogEntryType.Error);
             }
