@@ -39,13 +39,13 @@
             this.toolStripSetAsReturned = new System.Windows.Forms.ToolStripMenuItem();
             this.sendEmailToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.emailToCustomerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.lateReturnEmailToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addFineToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.lblTotalRecords = new System.Windows.Forms.Label();
             this.lblCount = new System.Windows.Forms.Label();
             this.lblNoLoans = new System.Windows.Forms.Label();
             this.pnlContent = new System.Windows.Forms.Panel();
             this.button1 = new System.Windows.Forms.Button();
-            this.lateReturnEmailToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.pnlHeader.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvLoans)).BeginInit();
             this.contextMenuStrip.SuspendLayout();
@@ -150,6 +150,12 @@
             this.emailToCustomerToolStripMenuItem.Text = "Blank Email";
             this.emailToCustomerToolStripMenuItem.Click += new System.EventHandler(this.emailToCustomerToolStripMenuItem_Click);
             // 
+            // lateReturnEmailToolStripMenuItem
+            // 
+            this.lateReturnEmailToolStripMenuItem.Name = "lateReturnEmailToolStripMenuItem";
+            this.lateReturnEmailToolStripMenuItem.Size = new System.Drawing.Size(219, 30);
+            this.lateReturnEmailToolStripMenuItem.Text = "Late Return Email";
+            // 
             // addFineToolStripMenuItem
             // 
             this.addFineToolStripMenuItem.Name = "addFineToolStripMenuItem";
@@ -212,12 +218,6 @@
             this.button1.Text = "Add";
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.button1_Click);
-            // 
-            // lateReturnEmailToolStripMenuItem
-            // 
-            this.lateReturnEmailToolStripMenuItem.Name = "lateReturnEmailToolStripMenuItem";
-            this.lateReturnEmailToolStripMenuItem.Size = new System.Drawing.Size(219, 30);
-            this.lateReturnEmailToolStripMenuItem.Text = "Late Return Email";
             // 
             // ListLoansForm
             // 
