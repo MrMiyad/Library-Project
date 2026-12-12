@@ -11,6 +11,7 @@ using System.Windows.Forms;
 using LibraryManagment.DTO;
 using LibraryManagment.UI.Fines.Forms;
 using LibraryManagment.UI.Global;
+using LibraryManagment.UI.Global_Classes;
 
 namespace LibraryManagment.UI.Loans.Forms
 {
@@ -35,15 +36,26 @@ namespace LibraryManagment.UI.Loans.Forms
         private void ListLoansForm_Load(object sender, EventArgs e)
         {
             
-            dgvLoans.DataSource = BLL.LoanService.GetAllLoans();
+            dgvLoans.DataSource = BLL.LoanService.GetAllLoans_View();
 
+            
             if (dgvLoans.Rows.Count <= 0)
             {
                 dgvLoans.Visible = false;
                 lblNoLoans.Visible = true;
                 lblTotalRecords.Visible= false;
                 lblCount.Visible= false;
+                return;
             }
+
+            dgvLoans.Columns["LoanID"].HeaderText = "ID";
+            dgvLoans.DefaultCellStyle.NullValue = "Not Returned";
+            dgvLoans.Columns["CreatedByUser"].HeaderText = "By User";
+
+            clsStyle.StyleDataGridView(dgvLoans);
+            dgvLoans.Rows[0].Selected = true;
+
+
 
             lblCount.Text = dgvLoans.RowCount.ToString();
 

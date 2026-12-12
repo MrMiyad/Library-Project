@@ -221,6 +221,39 @@ namespace LibraryManagment.DAL
             return dtAllFines;
         }
 
+        public static DataTable GetAll_View()
+        {
+
+            DataTable dtAllFines = new DataTable();
+            using (SqlConnection connection = new SqlConnection(DataAccessSettings.ConnectionString))
+            {
+
+                using (SqlCommand command = new SqlCommand("SELECT * FROM Fines_View", connection))
+                {
+
+
+                    try
+                    {
+                        connection.Open();
+                        using (SqlDataReader reader = command.ExecuteReader())
+                        {
+                            if (reader.HasRows)
+                            {
+                                dtAllFines.Load(reader);
+                            }
+                        }
+                    }
+                    catch (Exception ex)
+                    {
+                        throw ex;
+                    }
+
+                }
+            }
+
+            return dtAllFines;
+        }
+
 
     }
 }

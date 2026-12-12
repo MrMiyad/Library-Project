@@ -1,4 +1,5 @@
 ﻿using LibraryManagment.UI.Global;
+using LibraryManagment.UI.Global_Classes;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -30,8 +31,9 @@ namespace LibraryManagment.UI.Fines.Forms
         private void SelectLoanForm_Load(object sender, EventArgs e)
         {
             cmbSearch.SelectedIndex = 0;
-            _dtLoans = BLL.LoanService.GetAllLoans();
+            _dtLoans = BLL.LoanService.GetAllLoans_View();
             dgvLoans.DataSource = _dtLoans;
+            clsStyle.StyleDataGridView(dgvLoans);
 
         }
 
@@ -61,7 +63,7 @@ namespace LibraryManagment.UI.Fines.Forms
 
         private void txtSearch_KeyPress(object sender, KeyPressEventArgs e)
         {
-            e.Handled = char.IsLetter(e.KeyChar);
+            e.Handled = !char.IsDigit(e.KeyChar)&&!char.IsControl(e.KeyChar);
         }
 
         private void btnSelect_Click(object sender, EventArgs e)

@@ -1,8 +1,9 @@
 -- Loan Stored Procedures
-USE LibraryManagementDB;
+USE [LibraryManagementDB];
+GO;
 
 --Create
-Create Procedure SP_Loan_Create
+CREATE OR ALTER Procedure SP_Loan_Create
 @CustomerID int,
 @CopyID int,
 @UserID int,
@@ -19,10 +20,10 @@ VALUES (@CustomerID,@CopyID,@UserID,@BorrowDate,@DueDate,@LoanFee)
 SELECT SCOPE_IDENTITY();
 
 END
-
+GO
 
 --Update
-Create Procedure SP_Loan_Update
+CREATE OR ALTER Procedure SP_Loan_Update
 @LoanID int,
 @CustomerID int,
 @CopyID int,
@@ -44,10 +45,10 @@ SET CustomerID=@CustomerID,
 	LoanFee=@LoanFee
 	WHERE LoanID=@LoanID;
 END
-
+GO
 
 --Delete
-CREATE Procedure SP_Loan_Delete
+CREATE OR ALTER Procedure SP_Loan_Delete
 @LoanID int
 AS
 BEGIN
@@ -55,9 +56,9 @@ BEGIN
 DELETE FROM Loans WHERE LoanID=@LoanID;
 
 END
-
+GO
 --GetByID
-CREATE Procedure SP_Loan_GetByID
+CREATE OR ALTER Procedure SP_Loan_GetByID
 @LoanID int
 AS
 BEGIN
@@ -65,12 +66,13 @@ BEGIN
 SELECT * FROM Loans WHERE LoanID=@LoanID;
 
 END
-
+GO
 --GetAll
-CREATE Procedure SP_Loan_GetALL
+CREATE OR ALTER Procedure SP_Loan_GetALL
 AS
 BEGIN
 
 SELECT * FROM Loans ;
 
 END
+GO

@@ -45,5 +45,10 @@ namespace LibraryManagment.BLL
         {
             return DAL.FineRepository.GetAll();
         }
+
+        public static DataTable GetAllFines_View()
+        {
+            return DAL.FineRepository.GetAll_View();
+        }
     }
 }

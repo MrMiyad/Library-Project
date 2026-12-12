@@ -82,7 +82,6 @@ namespace LibraryManagment.UI.Fines.Forms
                 if(FineData.PayDate!=null)
                 {
                     cmbStatus.Enabled = false;
-                    cbIsPaid.Enabled = false;
                     dtpPayDate.Value = FineData.PayDate.Value;
                 }
 
@@ -93,17 +92,11 @@ namespace LibraryManagment.UI.Fines.Forms
 
         }
 
-        private void cbIsPaid_CheckedChanged(object sender, EventArgs e)
-        {
-            dtpPayDate.Visible= cbIsPaid.Checked;
-            lblPayDateTitle.Visible= cbIsPaid.Checked;
-            cmbStatus.Enabled= !cbIsPaid.Checked;
-            cmbStatus.SelectedValue=cbIsPaid.Checked?2:1;
-        }
+  
 
         private void txtAmount_KeyPress(object sender, KeyPressEventArgs e)
         {
-            e.Handled = char.IsLetter(e.KeyChar);
+            e.Handled = !char.IsDigit(e.KeyChar)&&!char.IsControl(e.KeyChar);
         }
 
         private void txtAmount_Validating(object sender, CancelEventArgs e)
@@ -160,7 +153,7 @@ namespace LibraryManagment.UI.Fines.Forms
             fineData.Amount=Convert.ToDecimal(txtAmount.Text);
             fineData.Reason=txtReason.Text;
             fineData.FineStatus = (DTO.Enums.FineStatus)(Convert.ToByte(cmbStatus.SelectedValue));
-            if(cbIsPaid.Checked)
+            if(cmbStatus.SelectedIndex==1)
             {
                 fineData.PayDate = dtpPayDate.Value;
                 fineData.PaidUserID = Global.clsGlobal.CurrentUser.UserID;
@@ -202,11 +195,13 @@ namespace LibraryManagment.UI.Fines.Forms
         {
             if (cmbStatus.SelectedIndex==1)
             {
-                cbIsPaid.Checked = true;
+                lblPayDateTitle.Visible = true;
+                dtpPayDate.Visible = true;
             }
-            else 
+            else
             {
-                cbIsPaid.Checked = false;
+                lblPayDateTitle.Visible = false;
+                dtpPayDate.Visible = false;
             }
         }
 

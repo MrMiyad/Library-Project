@@ -1,4 +1,5 @@
-﻿using System;
+﻿using LibraryManagment.UI.Global_Classes;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -26,18 +27,29 @@ namespace LibraryManagment.UI.Fines.Forms
 
         private void ListFinesForm_Load(object sender, EventArgs e)
         {
-            dgvFines.DataSource = BLL.FineService.GetAllFines();
-
+            dgvFines.DataSource = BLL.FineService.GetAllFines_View();
             if (dgvFines.Rows.Count <= 0)
             {
                 dgvFines.Visible = false;
                 lblNoFines.Visible = true;
                 lblTotalRecords.Visible = false;
                 lblCount.Visible = false;
+                return;
             }
+            dgvFines.Columns["FineID"].HeaderText = "ID";
+            dgvFines.Columns["CustomerName"].HeaderText = "Customer";
+            dgvFines.DefaultCellStyle.NullValue = "Not Paid";
+
+
+                 clsStyle.StyleDataGridView(dgvFines);
+            dgvFines.Rows[0].Selected = true;
+
 
             lblCount.Text = dgvFines.RowCount.ToString();
         }
+
+
+
 
         private void button1_Click(object sender, EventArgs e)
         {

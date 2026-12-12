@@ -104,7 +104,7 @@
             this.lblNewFineAlert.AutoSize = true;
             this.lblNewFineAlert.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.25F);
             this.lblNewFineAlert.ForeColor = System.Drawing.Color.Red;
-            this.lblNewFineAlert.Location = new System.Drawing.Point(109, 505);
+            this.lblNewFineAlert.Location = new System.Drawing.Point(306, 502);
             this.lblNewFineAlert.Name = "lblNewFineAlert";
             this.lblNewFineAlert.Size = new System.Drawing.Size(171, 17);
             this.lblNewFineAlert.TabIndex = 9;
@@ -114,7 +114,7 @@
             // 
             this.dtpReturnDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 18.25F);
             this.dtpReturnDate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpReturnDate.Location = new System.Drawing.Point(162, 321);
+            this.dtpReturnDate.Location = new System.Drawing.Point(146, 344);
             this.dtpReturnDate.Name = "dtpReturnDate";
             this.dtpReturnDate.Size = new System.Drawing.Size(200, 35);
             this.dtpReturnDate.TabIndex = 8;
@@ -126,7 +126,7 @@
             // 
             this.cbIsDateManual.AutoSize = true;
             this.cbIsDateManual.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.25F);
-            this.cbIsDateManual.Location = new System.Drawing.Point(49, 330);
+            this.cbIsDateManual.Location = new System.Drawing.Point(33, 353);
             this.cbIsDateManual.Name = "cbIsDateManual";
             this.cbIsDateManual.Size = new System.Drawing.Size(99, 26);
             this.cbIsDateManual.TabIndex = 7;
@@ -137,7 +137,7 @@
             // btnAddFine
             // 
             this.btnAddFine.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.25F);
-            this.btnAddFine.Location = new System.Drawing.Point(327, 444);
+            this.btnAddFine.Location = new System.Drawing.Point(524, 441);
             this.btnAddFine.Name = "btnAddFine";
             this.btnAddFine.Size = new System.Drawing.Size(247, 58);
             this.btnAddFine.TabIndex = 6;
@@ -149,7 +149,7 @@
             // 
             this.lblFee.AutoSize = true;
             this.lblFee.Font = new System.Drawing.Font("Microsoft Sans Serif", 18.25F);
-            this.lblFee.Location = new System.Drawing.Point(717, 255);
+            this.lblFee.Location = new System.Drawing.Point(786, 269);
             this.lblFee.Name = "lblFee";
             this.lblFee.Size = new System.Drawing.Size(55, 29);
             this.lblFee.TabIndex = 5;
@@ -159,7 +159,7 @@
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 18.25F);
-            this.label3.Location = new System.Drawing.Point(557, 255);
+            this.label3.Location = new System.Drawing.Point(626, 269);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(126, 29);
             this.label3.TabIndex = 4;
@@ -169,7 +169,7 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 18.25F);
-            this.label1.Location = new System.Drawing.Point(40, 255);
+            this.label1.Location = new System.Drawing.Point(28, 269);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(223, 29);
             this.label1.TabIndex = 3;
@@ -179,7 +179,7 @@
             // 
             this.lblDays.AutoSize = true;
             this.lblDays.Font = new System.Drawing.Font("Microsoft Sans Serif", 18.25F);
-            this.lblDays.Location = new System.Drawing.Point(331, 255);
+            this.lblDays.Location = new System.Drawing.Point(276, 269);
             this.lblDays.Name = "lblDays";
             this.lblDays.Size = new System.Drawing.Size(55, 29);
             this.lblDays.TabIndex = 2;
@@ -196,7 +196,7 @@
             // btnReturn
             // 
             this.btnReturn.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.25F);
-            this.btnReturn.Location = new System.Drawing.Point(66, 444);
+            this.btnReturn.Location = new System.Drawing.Point(263, 441);
             this.btnReturn.Name = "btnReturn";
             this.btnReturn.Size = new System.Drawing.Size(247, 58);
             this.btnReturn.TabIndex = 0;

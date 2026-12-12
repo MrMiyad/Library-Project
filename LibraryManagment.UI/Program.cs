@@ -19,9 +19,11 @@ namespace LibraryManagment.UI
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-          //  Application.Run(new LoginForm());
-      
-             Application.Run(new MainForm());
+            Application.Run(new LoginForm());
+
+            //فعل هذا عشان تدخل بدون تسجيل دخول 
+           // Global.clsGlobal.CurrentUser = BLL.UserService.GetUserByID(1);
+            // Application.Run(new MainForm());
 
         }
     }

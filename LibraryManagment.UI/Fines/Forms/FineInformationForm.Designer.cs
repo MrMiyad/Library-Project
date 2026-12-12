@@ -30,6 +30,10 @@
         {
             this.pnlContent = new System.Windows.Forms.Panel();
             this.pnlMainContent = new System.Windows.Forms.Panel();
+            this.txtReason = new System.Windows.Forms.TextBox();
+            this.label7 = new System.Windows.Forms.Label();
+            this.lblUserID = new System.Windows.Forms.Label();
+            this.label9 = new System.Windows.Forms.Label();
             this.lblAmount = new System.Windows.Forms.Label();
             this.label8 = new System.Windows.Forms.Label();
             this.lblFineDate = new System.Windows.Forms.Label();
@@ -48,8 +52,6 @@
             this.pnlHeader = new System.Windows.Forms.Panel();
             this.lblTitle = new System.Windows.Forms.Label();
             this.btnClose = new System.Windows.Forms.Button();
-            this.lblUserID = new System.Windows.Forms.Label();
-            this.label9 = new System.Windows.Forms.Label();
             this.pnlContent.SuspendLayout();
             this.pnlMainContent.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBookImage)).BeginInit();
@@ -68,6 +70,8 @@
             // 
             // pnlMainContent
             // 
+            this.pnlMainContent.Controls.Add(this.txtReason);
+            this.pnlMainContent.Controls.Add(this.label7);
             this.pnlMainContent.Controls.Add(this.lblUserID);
             this.pnlMainContent.Controls.Add(this.label9);
             this.pnlMainContent.Controls.Add(this.lblAmount);
@@ -90,11 +94,53 @@
             this.pnlMainContent.Size = new System.Drawing.Size(976, 515);
             this.pnlMainContent.TabIndex = 0;
             // 
+            // txtReason
+            // 
+            this.txtReason.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.txtReason.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F);
+            this.txtReason.Location = new System.Drawing.Point(143, 449);
+            this.txtReason.Multiline = true;
+            this.txtReason.Name = "txtReason";
+            this.txtReason.ReadOnly = true;
+            this.txtReason.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
+            this.txtReason.Size = new System.Drawing.Size(460, 58);
+            this.txtReason.TabIndex = 33;
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.Location = new System.Drawing.Point(19, 449);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(85, 24);
+            this.label7.TabIndex = 32;
+            this.label7.Text = "Reason :";
+            // 
+            // lblUserID
+            // 
+            this.lblUserID.AutoSize = true;
+            this.lblUserID.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblUserID.Location = new System.Drawing.Point(499, 107);
+            this.lblUserID.Name = "lblUserID";
+            this.lblUserID.Size = new System.Drawing.Size(38, 24);
+            this.lblUserID.TabIndex = 31;
+            this.lblUserID.Text = "[---]";
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label9.Location = new System.Drawing.Point(349, 107);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(123, 24);
+            this.label9.TabIndex = 30;
+            this.label9.Text = "Paid User ID :";
+            // 
             // lblAmount
             // 
             this.lblAmount.AutoSize = true;
             this.lblAmount.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblAmount.Location = new System.Drawing.Point(212, 434);
+            this.lblAmount.Location = new System.Drawing.Point(212, 400);
             this.lblAmount.Name = "lblAmount";
             this.lblAmount.Size = new System.Drawing.Size(38, 24);
             this.lblAmount.TabIndex = 29;
@@ -104,7 +150,7 @@
             // 
             this.label8.AutoSize = true;
             this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.Location = new System.Drawing.Point(19, 434);
+            this.label8.Location = new System.Drawing.Point(19, 400);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(129, 24);
             this.label8.TabIndex = 28;
@@ -114,7 +160,7 @@
             // 
             this.lblFineDate.AutoSize = true;
             this.lblFineDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblFineDate.Location = new System.Drawing.Point(212, 289);
+            this.lblFineDate.Location = new System.Drawing.Point(212, 255);
             this.lblFineDate.Name = "lblFineDate";
             this.lblFineDate.Size = new System.Drawing.Size(38, 24);
             this.lblFineDate.TabIndex = 27;
@@ -124,7 +170,7 @@
             // 
             this.lblPayDate.AutoSize = true;
             this.lblPayDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblPayDate.Location = new System.Drawing.Point(212, 365);
+            this.lblPayDate.Location = new System.Drawing.Point(212, 331);
             this.lblPayDate.Name = "lblPayDate";
             this.lblPayDate.Size = new System.Drawing.Size(38, 24);
             this.lblPayDate.TabIndex = 26;
@@ -134,7 +180,7 @@
             // 
             this.lblFineStatus.AutoSize = true;
             this.lblFineStatus.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblFineStatus.Location = new System.Drawing.Point(212, 216);
+            this.lblFineStatus.Location = new System.Drawing.Point(212, 182);
             this.lblFineStatus.Name = "lblFineStatus";
             this.lblFineStatus.Size = new System.Drawing.Size(38, 24);
             this.lblFineStatus.TabIndex = 25;
@@ -144,7 +190,7 @@
             // 
             this.lblCustomerName.AutoSize = true;
             this.lblCustomerName.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCustomerName.Location = new System.Drawing.Point(212, 141);
+            this.lblCustomerName.Location = new System.Drawing.Point(212, 107);
             this.lblCustomerName.Name = "lblCustomerName";
             this.lblCustomerName.Size = new System.Drawing.Size(38, 24);
             this.lblCustomerName.TabIndex = 24;
@@ -154,7 +200,7 @@
             // 
             this.lblLoanID.AutoSize = true;
             this.lblLoanID.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblLoanID.Location = new System.Drawing.Point(499, 76);
+            this.lblLoanID.Location = new System.Drawing.Point(499, 42);
             this.lblLoanID.Name = "lblLoanID";
             this.lblLoanID.Size = new System.Drawing.Size(38, 24);
             this.lblLoanID.TabIndex = 23;
@@ -164,7 +210,7 @@
             // 
             this.lblCustomerID.AutoSize = true;
             this.lblCustomerID.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCustomerID.Location = new System.Drawing.Point(212, 76);
+            this.lblCustomerID.Location = new System.Drawing.Point(212, 42);
             this.lblCustomerID.Name = "lblCustomerID";
             this.lblCustomerID.Size = new System.Drawing.Size(38, 24);
             this.lblCustomerID.TabIndex = 22;
@@ -174,7 +220,7 @@
             // 
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.Location = new System.Drawing.Point(19, 289);
+            this.label6.Location = new System.Drawing.Point(19, 255);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(101, 24);
             this.label6.TabIndex = 21;
@@ -184,7 +230,7 @@
             // 
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(19, 365);
+            this.label5.Location = new System.Drawing.Point(19, 331);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(94, 24);
             this.label5.TabIndex = 20;
@@ -194,7 +240,7 @@
             // 
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(19, 216);
+            this.label4.Location = new System.Drawing.Point(19, 182);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(113, 24);
             this.label4.TabIndex = 19;
@@ -204,7 +250,7 @@
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(349, 76);
+            this.label3.Location = new System.Drawing.Point(349, 42);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(79, 24);
             this.label3.TabIndex = 18;
@@ -224,7 +270,7 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(19, 141);
+            this.label2.Location = new System.Drawing.Point(19, 107);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(157, 24);
             this.label2.TabIndex = 16;
@@ -234,7 +280,7 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(19, 76);
+            this.label1.Location = new System.Drawing.Point(19, 42);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(118, 24);
             this.label1.TabIndex = 15;
@@ -271,26 +317,6 @@
             this.btnClose.Text = "Close";
             this.btnClose.UseVisualStyleBackColor = true;
             this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
-            // 
-            // lblUserID
-            // 
-            this.lblUserID.AutoSize = true;
-            this.lblUserID.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblUserID.Location = new System.Drawing.Point(499, 141);
-            this.lblUserID.Name = "lblUserID";
-            this.lblUserID.Size = new System.Drawing.Size(38, 24);
-            this.lblUserID.TabIndex = 31;
-            this.lblUserID.Text = "[---]";
-            // 
-            // label9
-            // 
-            this.label9.AutoSize = true;
-            this.label9.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label9.Location = new System.Drawing.Point(349, 141);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(123, 24);
-            this.label9.TabIndex = 30;
-            this.label9.Text = "Paid User ID :";
             // 
             // FineInformationForm
             // 
@@ -339,5 +365,7 @@
         private System.Windows.Forms.Button btnClose;
         private System.Windows.Forms.Label lblUserID;
         private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.TextBox txtReason;
+        private System.Windows.Forms.Label label7;
     }
 }

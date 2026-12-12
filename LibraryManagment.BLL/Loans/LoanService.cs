@@ -46,7 +46,10 @@ namespace LibraryManagment.BLL
         {
             return DAL.LoanRepository.GetAll();
         }
-
+        public static DataTable GetAllLoans_View()
+        {
+            return DAL.LoanRepository.GetAll_LoansView();
+        }
         public static DataTable GetLoansByCustomerID(int? customerID)
         {
             if (customerID < 1) return null;

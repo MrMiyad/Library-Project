@@ -1,4 +1,5 @@
 ﻿using LibraryManagment.UI.Global;
+using LibraryManagment.UI.Global_Classes;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -24,6 +25,7 @@ namespace LibraryManagment.UI.Loans.Forms
 
         public int? SelectedCustomerID { get; set; }
 
+        public string SelectedCustomerInfo { get; set; } 
 
         private void SelectCustomerForm_Load(object sender, EventArgs e)
         {
@@ -36,6 +38,7 @@ namespace LibraryManagment.UI.Loans.Forms
                 btnSelect.Enabled = false;
                 return;
             }
+            clsStyle.StyleDataGridView(dgvCustomers);
 
         }
 
@@ -48,11 +51,13 @@ namespace LibraryManagment.UI.Loans.Forms
         {
             Form frm = new UI.Customers.Forms.AddUpdateCustomerForm();
             frm.ShowDialog();
+            SelectCustomerForm_Load(null, null);
         }
 
         private void btnSelect_Click(object sender, EventArgs e)
         {
             SelectedCustomerID=(int)dgvCustomers.SelectedRows[0].Cells[0].Value;
+            SelectedCustomerInfo = $"{dgvCustomers.SelectedRows[0].Cells["FullName"].Value.ToString()} [ ID : {SelectedCustomerID} ] ";
             this.Close();
         }
 
@@ -79,7 +84,7 @@ namespace LibraryManagment.UI.Loans.Forms
         private void txtSearch_KeyPress(object sender, KeyPressEventArgs e)
         {
             if (cmbSearch.SelectedIndex==0)
-            e.Handled = char.IsLetter(e.KeyChar);
+                e.Handled = (!char.IsDigit(e.KeyChar) && !char.IsControl(e.KeyChar));
         }
 
         private void cmbSearch_SelectedIndexChanged(object sender, EventArgs e)

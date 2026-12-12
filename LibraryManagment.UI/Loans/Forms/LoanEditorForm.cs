@@ -40,7 +40,8 @@ namespace LibraryManagment.UI.Loans.Forms
         public LoanEditorForm(int LoanID)
         {
             InitializeComponent();
-
+            HeaderMovmentHelper movmentHelper = new HeaderMovmentHelper(this);
+            pnlHeader.MouseDown += movmentHelper.pnlContent_MouseDown;
             _Mode = enFormMode.enUpdate;
             _LoanID = LoanID;
         }
@@ -53,8 +54,7 @@ namespace LibraryManagment.UI.Loans.Forms
 
         private void LoanEditorForm_Load(object sender, EventArgs e)
         {
-            HeaderMovmentHelper movmentHelper = new HeaderMovmentHelper(this);
-            pnlHeader.MouseDown += movmentHelper.pnlContent_MouseDown;
+        
 
             lblTitle.Text = "Add Loan";
             this.Text = lblTitle.Text;
@@ -88,10 +88,10 @@ namespace LibraryManagment.UI.Loans.Forms
             lblTitle.Text = "Update Loan";
             this.Text = lblTitle.Text;
             btnSave.Text = "Update";
-
-            lblCustomerInfo.Text = $"Selected^";
-            lblBookInfo.Text = $"Selected^";
-            CustomerID= LoanData.CustomerID;
+            
+            lblCustomerInfo.Text = $"Selected With ID : {LoanData.CustomerID}";
+            lblBookInfo.Text = $"Selected With ID : {LoanData.CopyID}";
+            CustomerID = LoanData.CustomerID;
             CopyID = LoanData.CopyID;
 
             lblBookInfo.Visible = true;
@@ -177,6 +177,7 @@ namespace LibraryManagment.UI.Loans.Forms
             }
             else
             {
+                LoanData.LoanID = _LoanID.Value;
                 if (BLL.LoanService.UpdateLoan(LoanData))
                     MessageBox.Show("Updated Successfully", "Update", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 else
@@ -194,8 +195,12 @@ namespace LibraryManagment.UI.Loans.Forms
 
                 if (frm.SelectedCustomerID != null && frm.SelectedCustomerID > 0)
                 {
-                    lblCustomerInfo.Text = $"Selected^";
-                    lblCustomerInfo.Visible = true;
+                    if (!string.IsNullOrEmpty(frm.SelectedCustomerInfo))
+                    {
+                        CustomerID = frm.SelectedCustomerID;
+                        lblCustomerInfo.Text = $"{frm.SelectedCustomerInfo}";
+                        lblCustomerInfo.Visible = true;
+                    }
                 }
                 else
                     lblCustomerInfo.Visible = false;
@@ -211,8 +216,12 @@ namespace LibraryManagment.UI.Loans.Forms
 
                 if (frm.SelectedBookCopyID != null && frm.SelectedBookCopyID > 0)
                 {
-                    lblBookInfo.Text = $"Selected^";
-                    lblBookInfo.Visible = true;
+                    if (!string.IsNullOrEmpty(frm.SelectedBookInfo))
+                    {
+                        CopyID= frm.SelectedBookCopyID;
+                        lblBookInfo.Text = $"{frm.SelectedBookInfo}";
+                        lblBookInfo.Visible = true;
+                    }
                 }
                 else
                     lblBookInfo.Visible = false;
@@ -221,10 +230,10 @@ namespace LibraryManagment.UI.Loans.Forms
 
         private void dtpDueDate_Validating(object sender, CancelEventArgs e)
         {
-            if (dtpDueDate.Value < dtpBorrowDate.Value)
+            if (dtpDueDate.Value <= dtpBorrowDate.Value)
             {
                 e.Cancel = true;
-                errorProvider.SetError(dtpDueDate, "due date must be after borrow date");
+                errorProvider.SetError(dtpDueDate, "Due Date must be after borrow date");
             }
             else
             {
@@ -249,7 +258,7 @@ namespace LibraryManagment.UI.Loans.Forms
 
         private void txtLoanFee_KeyPress(object sender, KeyPressEventArgs e)
         {
-            e.Handled = (char.IsLetter(e.KeyChar));
+            e.Handled = (!char.IsDigit(e.KeyChar)&&!char.IsControl(e.KeyChar));
         }
     }
 }

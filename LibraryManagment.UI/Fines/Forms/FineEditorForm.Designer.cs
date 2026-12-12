@@ -35,6 +35,12 @@
             this.pnlContent = new System.Windows.Forms.Panel();
             this.btnSave = new System.Windows.Forms.Button();
             this.pnlInput = new System.Windows.Forms.Panel();
+            this.lblPayDateTitle = new System.Windows.Forms.Label();
+            this.dtpPayDate = new System.Windows.Forms.DateTimePicker();
+            this.label2 = new System.Windows.Forms.Label();
+            this.cmbStatus = new System.Windows.Forms.ComboBox();
+            this.txtReason = new System.Windows.Forms.TextBox();
+            this.label1 = new System.Windows.Forms.Label();
             this.lblTitleSelectCustomer = new System.Windows.Forms.Label();
             this.txtAmount = new System.Windows.Forms.TextBox();
             this.btnSelectLoan = new System.Windows.Forms.Button();
@@ -42,14 +48,7 @@
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.dtpFineDate = new System.Windows.Forms.DateTimePicker();
-            this.txtReason = new System.Windows.Forms.TextBox();
-            this.label1 = new System.Windows.Forms.Label();
-            this.cmbStatus = new System.Windows.Forms.ComboBox();
-            this.label2 = new System.Windows.Forms.Label();
-            this.cbIsPaid = new System.Windows.Forms.CheckBox();
-            this.dtpPayDate = new System.Windows.Forms.DateTimePicker();
             this.errorProvider = new System.Windows.Forms.ErrorProvider(this.components);
-            this.lblPayDateTitle = new System.Windows.Forms.Label();
             this.pnlHeader.SuspendLayout();
             this.pnlContent.SuspendLayout();
             this.pnlInput.SuspendLayout();
@@ -114,7 +113,6 @@
             // 
             this.pnlInput.Controls.Add(this.lblPayDateTitle);
             this.pnlInput.Controls.Add(this.dtpPayDate);
-            this.pnlInput.Controls.Add(this.cbIsPaid);
             this.pnlInput.Controls.Add(this.label2);
             this.pnlInput.Controls.Add(this.cmbStatus);
             this.pnlInput.Controls.Add(this.txtReason);
@@ -130,6 +128,70 @@
             this.pnlInput.Name = "pnlInput";
             this.pnlInput.Size = new System.Drawing.Size(976, 427);
             this.pnlInput.TabIndex = 17;
+            // 
+            // lblPayDateTitle
+            // 
+            this.lblPayDateTitle.AutoSize = true;
+            this.lblPayDateTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 12.25F);
+            this.lblPayDateTitle.Location = new System.Drawing.Point(443, 100);
+            this.lblPayDateTitle.Name = "lblPayDateTitle";
+            this.lblPayDateTitle.Size = new System.Drawing.Size(88, 20);
+            this.lblPayDateTitle.TabIndex = 3;
+            this.lblPayDateTitle.Text = "Pay Date :";
+            this.lblPayDateTitle.Visible = false;
+            // 
+            // dtpPayDate
+            // 
+            this.dtpPayDate.AllowDrop = true;
+            this.dtpPayDate.CalendarFont = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dtpPayDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.dtpPayDate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dtpPayDate.Location = new System.Drawing.Point(447, 123);
+            this.dtpPayDate.Name = "dtpPayDate";
+            this.dtpPayDate.Size = new System.Drawing.Size(270, 26);
+            this.dtpPayDate.TabIndex = 23;
+            this.dtpPayDate.Visible = false;
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Location = new System.Drawing.Point(22, 120);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(139, 29);
+            this.label2.TabIndex = 20;
+            this.label2.Text = "FineStatus :";
+            // 
+            // cmbStatus
+            // 
+            this.cmbStatus.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cmbStatus.Font = new System.Drawing.Font("Microsoft Sans Serif", 12.25F);
+            this.cmbStatus.FormattingEnabled = true;
+            this.cmbStatus.Location = new System.Drawing.Point(193, 121);
+            this.cmbStatus.Name = "cmbStatus";
+            this.cmbStatus.Size = new System.Drawing.Size(197, 28);
+            this.cmbStatus.TabIndex = 19;
+            this.cmbStatus.SelectedIndexChanged += new System.EventHandler(this.cmbStatus_SelectedIndexChanged);
+            // 
+            // txtReason
+            // 
+            this.txtReason.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtReason.Location = new System.Drawing.Point(193, 311);
+            this.txtReason.Multiline = true;
+            this.txtReason.Name = "txtReason";
+            this.txtReason.Size = new System.Drawing.Size(529, 103);
+            this.txtReason.TabIndex = 18;
+            this.txtReason.Validating += new System.ComponentModel.CancelEventHandler(this.txtReason_Validating);
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(22, 311);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(108, 29);
+            this.label1.TabIndex = 17;
+            this.label1.Text = "Reason :";
             // 
             // lblTitleSelectCustomer
             // 
@@ -203,85 +265,9 @@
             this.dtpFineDate.Size = new System.Drawing.Size(270, 26);
             this.dtpFineDate.TabIndex = 13;
             // 
-            // txtReason
-            // 
-            this.txtReason.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtReason.Location = new System.Drawing.Point(193, 311);
-            this.txtReason.Multiline = true;
-            this.txtReason.Name = "txtReason";
-            this.txtReason.Size = new System.Drawing.Size(529, 103);
-            this.txtReason.TabIndex = 18;
-            this.txtReason.Validating += new System.ComponentModel.CancelEventHandler(this.txtReason_Validating);
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(22, 311);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(108, 29);
-            this.label1.TabIndex = 17;
-            this.label1.Text = "Reason :";
-            // 
-            // cmbStatus
-            // 
-            this.cmbStatus.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
-            this.cmbStatus.Font = new System.Drawing.Font("Microsoft Sans Serif", 12.25F);
-            this.cmbStatus.FormattingEnabled = true;
-            this.cmbStatus.Location = new System.Drawing.Point(193, 121);
-            this.cmbStatus.Name = "cmbStatus";
-            this.cmbStatus.Size = new System.Drawing.Size(197, 28);
-            this.cmbStatus.TabIndex = 19;
-            this.cmbStatus.SelectedIndexChanged += new System.EventHandler(this.cmbStatus_SelectedIndexChanged);
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(22, 120);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(139, 29);
-            this.label2.TabIndex = 20;
-            this.label2.Text = "FineStatus :";
-            // 
-            // cbIsPaid
-            // 
-            this.cbIsPaid.AutoSize = true;
-            this.cbIsPaid.Font = new System.Drawing.Font("Microsoft Sans Serif", 18.25F);
-            this.cbIsPaid.Location = new System.Drawing.Point(447, 215);
-            this.cbIsPaid.Name = "cbIsPaid";
-            this.cbIsPaid.Size = new System.Drawing.Size(109, 33);
-            this.cbIsPaid.TabIndex = 22;
-            this.cbIsPaid.Text = "Is Paid";
-            this.cbIsPaid.UseVisualStyleBackColor = true;
-            this.cbIsPaid.CheckedChanged += new System.EventHandler(this.cbIsPaid_CheckedChanged);
-            // 
-            // dtpPayDate
-            // 
-            this.dtpPayDate.AllowDrop = true;
-            this.dtpPayDate.CalendarFont = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dtpPayDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.dtpPayDate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpPayDate.Location = new System.Drawing.Point(577, 221);
-            this.dtpPayDate.Name = "dtpPayDate";
-            this.dtpPayDate.Size = new System.Drawing.Size(270, 26);
-            this.dtpPayDate.TabIndex = 23;
-            this.dtpPayDate.Visible = false;
-            // 
             // errorProvider
             // 
             this.errorProvider.ContainerControl = this;
-            // 
-            // lblPayDateTitle
-            // 
-            this.lblPayDateTitle.AutoSize = true;
-            this.lblPayDateTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 12.25F);
-            this.lblPayDateTitle.Location = new System.Drawing.Point(573, 198);
-            this.lblPayDateTitle.Name = "lblPayDateTitle";
-            this.lblPayDateTitle.Size = new System.Drawing.Size(88, 20);
-            this.lblPayDateTitle.TabIndex = 3;
-            this.lblPayDateTitle.Text = "Pay Date :";
-            this.lblPayDateTitle.Visible = false;
             // 
             // FineEditorForm
             // 
@@ -323,7 +309,6 @@
         private System.Windows.Forms.DateTimePicker dtpFineDate;
         private System.Windows.Forms.TextBox txtReason;
         private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.CheckBox cbIsPaid;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.ComboBox cmbStatus;
         private System.Windows.Forms.DateTimePicker dtpPayDate;

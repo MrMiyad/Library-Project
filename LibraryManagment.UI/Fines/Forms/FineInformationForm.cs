@@ -56,6 +56,7 @@ namespace LibraryManagment.UI.Fines.Forms
             lblAmount.Text = FineData.Amount.ToString();
             lblPayDate.Text = FineData.PayDate.HasValue?FineData.PayDate.Value.ToShortDateString():"Not Paid";
             lblUserID.Text = FineData.PaidUserID?.ToString() ?? "Not Paid";
+            txtReason.Text= FineData.Reason.ToString();
 
 
 

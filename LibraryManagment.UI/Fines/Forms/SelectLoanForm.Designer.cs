@@ -49,11 +49,11 @@
             this.dgvLoans.AllowUserToOrderColumns = true;
             this.dgvLoans.BackgroundColor = System.Drawing.SystemColors.ButtonHighlight;
             this.dgvLoans.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvLoans.Location = new System.Drawing.Point(41, 97);
+            this.dgvLoans.Location = new System.Drawing.Point(11, 97);
             this.dgvLoans.Name = "dgvLoans";
             this.dgvLoans.ReadOnly = true;
             this.dgvLoans.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvLoans.Size = new System.Drawing.Size(917, 397);
+            this.dgvLoans.Size = new System.Drawing.Size(976, 423);
             this.dgvLoans.TabIndex = 4;
             // 
             // pnlContent
@@ -73,7 +73,7 @@
             // btnSelect
             // 
             this.btnSelect.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.75F);
-            this.btnSelect.Location = new System.Drawing.Point(736, 51);
+            this.btnSelect.Location = new System.Drawing.Point(765, 52);
             this.btnSelect.Name = "btnSelect";
             this.btnSelect.Size = new System.Drawing.Size(222, 36);
             this.btnSelect.TabIndex = 7;

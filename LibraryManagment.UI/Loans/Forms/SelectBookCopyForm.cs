@@ -1,4 +1,5 @@
 ﻿using LibraryManagment.UI.Global;
+using LibraryManagment.UI.Global_Classes;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -18,6 +19,8 @@ namespace LibraryManagment.UI.Loans.Forms
 
         public int? SelectedBookCopyID { get; set; }
 
+        public string SelectedBookInfo { get; set; }
+
         public SelectBookCopyForm()
         {
             InitializeComponent();
@@ -34,6 +37,8 @@ namespace LibraryManagment.UI.Loans.Forms
 
             if (dgvCopies.RowCount == 0) return;
 
+            clsStyle.StyleDataGridView(dgvCopies);
+            dgvCopies.DefaultCellStyle.NullValue = "N/A";
 
         }
 
@@ -45,6 +50,7 @@ namespace LibraryManagment.UI.Loans.Forms
         private void btnSelect_Click(object sender, EventArgs e)
         {
             SelectedBookCopyID = (int)dgvCopies.SelectedRows[0].Cells[0].Value;
+            SelectedBookInfo = $"{dgvCopies.SelectedRows[0].Cells["Title"].Value} [ ID : {SelectedBookCopyID} ]";
             this.Close();
         }
 
@@ -56,7 +62,7 @@ namespace LibraryManagment.UI.Loans.Forms
         private void txtSearch_KeyPress(object sender, KeyPressEventArgs e)
         {
             if(cmbSearch.SelectedIndex<2)
-              e.Handled = char.IsLetter(e.KeyChar);
+                e.Handled = (!char.IsDigit(e.KeyChar) && !char.IsControl(e.KeyChar));
         }
 
         private void txtSearch_TextChanged(object sender, EventArgs e)

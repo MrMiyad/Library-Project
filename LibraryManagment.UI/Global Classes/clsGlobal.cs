@@ -104,11 +104,11 @@ namespace LibraryManagment.UI.Global
         
         public static void Log(string Message,EventLogEntryType logType)
         {
-            if (!EventLog.SourceExists(AppName))
-            {
-                EventLog.CreateEventSource(AppName, "Application");
-            }
-            EventLog.WriteEntry(AppName, Message, logType);
+            //if (!EventLog.SourceExists(AppName))
+            //{
+            //    EventLog.CreateEventSource(AppName, "Application");
+            //}
+            //EventLog.WriteEntry(AppName, Message, logType);
         }
 
 

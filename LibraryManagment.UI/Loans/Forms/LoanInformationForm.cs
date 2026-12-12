@@ -58,6 +58,21 @@ namespace LibraryManagment.UI.Loans.Forms
             lblDueDate.Text = LoanData.DueDate.ToShortDateString();
             lblFee.Text = LoanData.LoanFee.ToString();
 
+            if(LoanData.ReturnDate!=null)
+            {
+                lblStatus.Text = "Returnd";
+                lblStatus.ForeColor = Color.Green;
+                lblReturnDate.Text = $" Returned At : {LoanData.ReturnDate.Value.ToShortDateString()}";
+                lblReturnDate.Visible = true;
+            }
+            else
+            {
+                lblStatus.Text = "Not Returned";
+                lblStatus.ForeColor = Color.Red;
+                lblReturnDate.Text = "---";
+                lblReturnDate.Visible = false;
+
+            }
 
 
 

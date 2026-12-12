@@ -1,8 +1,8 @@
 -- Fine Stored Procedures
 USE LibraryManagementDB;
-
+GO
 --Create
-Create Procedure SP_Fine_Create
+CREATE OR ALTER Procedure SP_Fine_Create
 @LoanID int,
 @Amount decimal(10,2),
 @Reason nvarchar(100),
@@ -19,10 +19,10 @@ VALUES (@LoanID,@Amount,@Reason,@FineStatus,@PayDate,@UserID,SYSDATETIME())
 SELECT SCOPE_IDENTITY();
 
 END
-
+GO
 
 --Update
-Create Procedure SP_Fine_Update
+CREATE OR ALTER Procedure SP_Fine_Update
 @FineID int,
 @LoanID int,
 @Amount decimal(10,2),
@@ -42,10 +42,10 @@ SET LoanID=@LoanID,
 	PaidUserID=@UserID
 	WHERE FineID=@FineID;
 END
-
+GO
 
 --Delete
-CREATE Procedure SP_Fine_Delete
+CREATE OR ALTER Procedure SP_Fine_Delete
 @FineID int
 AS
 BEGIN
@@ -53,9 +53,9 @@ BEGIN
 DELETE FROM Fines WHERE FineID=@FineID;
 
 END
-
+GO
 --GetByID
-CREATE Procedure SP_Fine_GetByID
+CREATE OR ALTER Procedure SP_Fine_GetByID
 @FineID int
 AS
 BEGIN
@@ -63,9 +63,9 @@ BEGIN
 SELECT * FROM Fines WHERE FineID=@FineID;
 
 END
-
+GO
 --GetAll
-CREATE Procedure SP_Fine_GetALL
+CREATE OR ALTER Procedure SP_Fine_GetALL
 AS
 BEGIN
 

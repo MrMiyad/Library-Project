@@ -29,7 +29,6 @@ namespace LibraryManagment.UI.Loans.Forms
         public ReturnLoanForm(int ? customerID)
         {
             InitializeComponent();
-            CustomerID =  customerID;
         }
 
         private void btnClose_Click(object sender, EventArgs e)
