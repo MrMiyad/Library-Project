@@ -143,7 +143,7 @@ namespace LibraryManagment.UI
             this.txtUserName.Location = new System.Drawing.Point(230, 266);
             this.txtUserName.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtUserName.Name = "txtUserName";
-            this.txtUserName.Size = new System.Drawing.Size(346, 34);
+            this.txtUserName.Size = new System.Drawing.Size(455, 34);
             this.txtUserName.TabIndex = 0;
             this.txtUserName.Validating += new System.ComponentModel.CancelEventHandler(this.textBox1_Validating);
             // 
@@ -165,7 +165,7 @@ namespace LibraryManagment.UI
             this.txtPassword.Location = new System.Drawing.Point(230, 356);
             this.txtPassword.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtPassword.Name = "txtPassword";
-            this.txtPassword.Size = new System.Drawing.Size(346, 34);
+            this.txtPassword.Size = new System.Drawing.Size(455, 34);
             this.txtPassword.TabIndex = 1;
             this.txtPassword.UseSystemPasswordChar = true;
             this.txtPassword.Validating += new System.ComponentModel.CancelEventHandler(this.txtPassword_Validating);
@@ -193,7 +193,7 @@ namespace LibraryManagment.UI
             this.btnLogin.Location = new System.Drawing.Point(230, 442);
             this.btnLogin.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnLogin.Name = "btnLogin";
-            this.btnLogin.Size = new System.Drawing.Size(345, 39);
+            this.btnLogin.Size = new System.Drawing.Size(454, 60);
             this.btnLogin.TabIndex = 3;
             this.btnLogin.Text = "LOGIN";
             this.btnLogin.UseVisualStyleBackColor = false;

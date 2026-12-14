@@ -49,7 +49,7 @@ namespace LibraryManagment.DAL
                     catch (Exception ex)
                     {
                         clsLogEvent.Log($"Error in GetByID: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
-                        throw ex;
+                        throw;
                     }
                 }
             }
@@ -83,7 +83,7 @@ namespace LibraryManagment.DAL
                 catch (Exception ex)
                 {
                     clsLogEvent.Log($"Error in GetByBarcode: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
-                    throw ex;
+                    throw ;
                 }
             }
             return BookCopy;
@@ -109,7 +109,7 @@ namespace LibraryManagment.DAL
                     catch (Exception ex)
                     {
                         clsLogEvent.Log($"Error in GetAll: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
-                        throw ex;
+                        throw ;
                     }
                 }
             }
@@ -136,7 +136,7 @@ namespace LibraryManagment.DAL
                     catch (Exception ex)
                     {
                         clsLogEvent.Log($"Error in GetAll_View: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
-                        throw ex;
+                        throw ;
                     }
                 }
 
@@ -171,7 +171,7 @@ namespace LibraryManagment.DAL
                     catch (Exception ex)
                     {
                         clsLogEvent.Log($"Error in Add: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
-                        throw ex;
+                        throw;
 
                     }
                 }
@@ -204,7 +204,7 @@ namespace LibraryManagment.DAL
                     catch (Exception ex)
                     {
                         clsLogEvent.Log($"Error in Update: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
-                        throw ex;
+                        throw ;
                     }
                 }
             }
@@ -231,7 +231,7 @@ namespace LibraryManagment.DAL
                     catch (Exception ex)
                     {
                         clsLogEvent.Log($"Error in Delete: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
-                        throw ex;
+                        throw ;
                     }
 
                 }

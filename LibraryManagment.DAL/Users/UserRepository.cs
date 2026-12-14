@@ -187,7 +187,7 @@ namespace LibraryManagment.DAL
                 catch (Exception ex)
                 {
                     clsLogEvent.Log($"Error creating user {User.Username}. Exception: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
-                    throw ex;
+                    throw;
                 }
 
             }

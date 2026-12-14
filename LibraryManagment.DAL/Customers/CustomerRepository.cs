@@ -153,6 +153,7 @@ namespace LibraryManagment.DAL
                 catch (Exception ex)
                 {
                     clsLogEvent.Log($"Error occurred while updating customer: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
+                    throw;  
                 }
 
             }
@@ -175,6 +176,7 @@ namespace LibraryManagment.DAL
                 catch (Exception ex)
                 {
                     clsLogEvent.Log($"Error occurred while deleting customer with ID {CustomerID}: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
+                    throw;
                 }
             }
             return IsDeleted > 0;

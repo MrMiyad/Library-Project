@@ -79,19 +79,6 @@ namespace LibraryManagment.UI.Global
             }
         }
 
-        
-<<<<<<< HEAD
-        public static void Log(string Message,EventLogEntryType logType)
-        {
-            //if (!EventLog.SourceExists(AppName))
-            //{
-            //    EventLog.CreateEventSource(AppName, "Application");
-            //}
-            //EventLog.WriteEntry(AppName, Message, logType);
-        }
-=======
->>>>>>> 6dd0059 (feat: add log event and update user password security)
-
 
     }
 

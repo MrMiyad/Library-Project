@@ -48,7 +48,7 @@ namespace LibraryManagment.DAL
                     catch (Exception ex)
                     {
                         clsLogEvent.Log($"Error adding fine: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
-                        throw ex;
+                        throw ;
                     }
 
 
@@ -94,7 +94,7 @@ namespace LibraryManagment.DAL
                     catch (Exception ex)
                     {
                         clsLogEvent.Log($"Error updating fine with ID {fine.FineID}: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
-                        throw ex;
+                        throw ;
                     }
 
                 }
@@ -125,7 +125,7 @@ namespace LibraryManagment.DAL
                     catch (Exception ex)
                     {
                         clsLogEvent.Log($"Error deleting fine with ID {FineID}: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
-                        throw ex;
+                        throw ;
                     }
 
                 }
@@ -182,7 +182,7 @@ namespace LibraryManagment.DAL
                     catch (Exception ex)
                     {
                         clsLogEvent.Log($"Error retrieving fine with ID {FineID}: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
-                        throw ex;
+                        throw;
                     }
 
                 }
@@ -217,7 +217,7 @@ namespace LibraryManagment.DAL
                     catch (Exception ex)
                     {
                         clsLogEvent.Log($"Error retrieving all fines: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
-                        throw ex;
+                        throw;
                     }
 
                 }
@@ -250,7 +250,7 @@ namespace LibraryManagment.DAL
                     }
                     catch (Exception ex)
                     {
-                        throw ex;
+                        throw;
                     }
 
                 }

@@ -54,7 +54,7 @@ namespace LibraryManagment.DAL
                     catch (Exception ex)
                     {
                         clsLogEvent.Log($"Error in GetByID: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
-                        throw ex;
+                        throw ;
                     }
                 }
             }
@@ -203,7 +203,7 @@ namespace LibraryManagment.DAL
                     catch (Exception ex)
                     {
                         clsLogEvent.Log($"Error in Delete: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
-                        throw ex;
+                        throw ;
                     }
                 }
             }

@@ -26,18 +26,6 @@ namespace LibraryManagment.UI.Loans.Forms
             pnlHeader.MouseDown += headerMovmentHelper.pnlContent_MouseDown;
         }
 
-<<<<<<< HEAD
-        public ReturnLoanForm(int ? customerID)
-        {
-            InitializeComponent();
-        }
-=======
-        //public ReturnLoanForm(int ? customerID)
-        //{
-        //    InitializeComponent();
-        //    CustomerID =  customerID;
-        //}
->>>>>>> 6dd0059 (feat: add log event and update user password security)
 
         private void btnClose_Click(object sender, EventArgs e)
         {
