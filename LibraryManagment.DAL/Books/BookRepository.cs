@@ -53,6 +53,7 @@ namespace LibraryManagment.DAL
                     }
                     catch (Exception ex)
                     {
+                        clsLogEvent.Log($"Error in GetByID: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                         throw ex;
                     }
                 }
@@ -83,6 +84,7 @@ namespace LibraryManagment.DAL
                     }
                     catch (Exception ex)
                     {
+                        clsLogEvent.Log($"Error in GetByTitle: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                         throw ;
                     }
                 }
@@ -116,6 +118,7 @@ namespace LibraryManagment.DAL
                     }
                     catch (Exception ex)
                     {
+                        clsLogEvent.Log($"Error in GetAll: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                         throw;
                     }
 
@@ -199,6 +202,7 @@ namespace LibraryManagment.DAL
                     }
                     catch (Exception ex)
                     {
+                        clsLogEvent.Log($"Error in Delete: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                         throw ex;
                     }
                 }

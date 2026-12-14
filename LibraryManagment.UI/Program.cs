@@ -21,10 +21,6 @@ namespace LibraryManagment.UI
             Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(new LoginForm());
 
-            //فعل هذا عشان تدخل بدون تسجيل دخول 
-           // Global.clsGlobal.CurrentUser = BLL.UserService.GetUserByID(1);
-            // Application.Run(new MainForm());
-
         }
     }
 }

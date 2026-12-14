@@ -12,7 +12,6 @@ namespace LibraryManagment.UI.Global
 {
     public  class clsGlobal
     {
-        private static string key = "1234567891234567";
 
         private static string AppName = "LibraryManagmentSystem";
         public static decimal FeePerDay = 100;
@@ -20,7 +19,7 @@ namespace LibraryManagment.UI.Global
         public static UserDTO CurrentUser = null;
         public static void WriteInRegister(string valueName, string valueData)
         {
-            string keyPath = @"HKEY_CURRENT_USER\SOFTWARE\Library Managment";
+            string keyPath = @"HKEY_CURRENT_USER\SOFTWARE\Library Management";
             try
             {
                 Registry.SetValue(keyPath, valueName, valueData, RegistryValueKind.String);
@@ -31,9 +30,22 @@ namespace LibraryManagment.UI.Global
             }
         }
 
+        public static string ReadInRegister(string valueName)
+        {
+            string keyPath = @"HKEY_CURRENT_USER\SOFTWARE\Library Management";
+            try
+            {
+                return Registry.GetValue(keyPath, valueName, null)?.ToString();
+            }
+            catch (Exception)
+            {
+                return null;
+            }
+        }
+
         public static void DeleteInRegister(string valueName)
         {
-            string keyPath = @"SOFTWARE\Library Managment";
+            string keyPath = @"SOFTWARE\Library Management";
 
             try
             {
@@ -56,52 +68,19 @@ namespace LibraryManagment.UI.Global
             }
         }
 
-        
-        public static string Encrypt(string plainText)
+
+        public static string ComputeHash(string Input)
         {
-            using (Aes aesAlg = Aes.Create())
+            using (SHA256 sha256 = SHA256.Create())
             {
-                aesAlg.Key = Encoding.UTF8.GetBytes(key);
+                byte[] hashbyte = sha256.ComputeHash(Encoding.UTF8.GetBytes(Input));
+                return BitConverter.ToString(hashbyte).Replace("-", "").ToLower();
 
-                aesAlg.IV = new byte[aesAlg.BlockSize / 8];
-
-                ICryptoTransform encryptor = aesAlg.CreateEncryptor(aesAlg.Key, aesAlg.IV);
-
-
-                using (var msEncrypt = new System.IO.MemoryStream())
-                {
-                    using (var csEncrypt = new CryptoStream(msEncrypt, encryptor, CryptoStreamMode.Write))
-                    using (var swEncrypt = new System.IO.StreamWriter(csEncrypt))
-                    {
-                        swEncrypt.Write(plainText);
-                    }
-
-                    return Convert.ToBase64String(msEncrypt.ToArray());
-                }
-            }
-        }
-
-        public static string Decrypt(string cipherText)
-        {
-            using (Aes aesAlg = Aes.Create())
-            {
-                aesAlg.Key = Encoding.UTF8.GetBytes(key);
-                aesAlg.IV = new byte[aesAlg.BlockSize / 8];
-
-
-                ICryptoTransform decryptor = aesAlg.CreateDecryptor(aesAlg.Key, aesAlg.IV);
-
-
-                using (var msDecrypt = new System.IO.MemoryStream(Convert.FromBase64String(cipherText)))
-                using (var csDecrypt = new CryptoStream(msDecrypt, decryptor, CryptoStreamMode.Read))
-                using (var srDecrypt = new System.IO.StreamReader(csDecrypt))
-                {
-                    return srDecrypt.ReadToEnd();
-                }
             }
         }
 
         
+<<<<<<< HEAD
         public static void Log(string Message,EventLogEntryType logType)
         {
             //if (!EventLog.SourceExists(AppName))
@@ -110,6 +89,8 @@ namespace LibraryManagment.UI.Global
             //}
             //EventLog.WriteEntry(AppName, Message, logType);
         }
+=======
+>>>>>>> 6dd0059 (feat: add log event and update user password security)
 
 
     }

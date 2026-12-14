@@ -42,6 +42,7 @@ namespace LibraryManagment.DAL
                 }
                 catch (Exception)
                 {
+                    clsLogEvent.Log($"Error retrieving user information for UserID: {UserID}", System.Diagnostics.EventLogEntryType.Error);
                     return null;
                 }
 
@@ -75,8 +76,9 @@ namespace LibraryManagment.DAL
                         }
                     }
                 }
-                catch (Exception)
+                catch (Exception ex)
                 {
+                    clsLogEvent.Log($"Error retrieving user information for Username: {Username}. Exception: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                     throw;
                 }
             }
@@ -101,16 +103,17 @@ namespace LibraryManagment.DAL
                         {
                             User = new UserDTO();
                             User.UserID = Convert.ToInt32(reader["UserID"]);
-                            User.FullName = reader["FullName"].ToString();
-                            User.Username = reader["Username"].ToString();
-                            User.PasswordHash = reader["PasswordHash"].ToString();
-                            User.Role = reader["Role"].ToString();
+                            User.FullName =Convert.ToString(reader["FullName"]);
+                            User.Username = Convert.ToString(reader["Username"]);
+                            User.PasswordHash = Convert.ToString(reader["PasswordHash"]);
+                            User.Role = Convert.ToString(reader["Role"]);
                             User.IsActive = Convert.ToBoolean(reader["IsActive"]);
                         }
                     }
                 }
                 catch (Exception ex)
                 {
+                    clsLogEvent.Log($"Error retrieving user information for Username: {Username}. Exception: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                     throw;
                 }
 
@@ -143,9 +146,10 @@ namespace LibraryManagment.DAL
 
                     }
                 }
-                catch (Exception x)
+                catch (Exception ex)
                 {
-                    throw x;
+                    clsLogEvent.Log($"Error retrieving all users. Exception: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
+                    throw;
                 }
 
                 return dt;
@@ -182,6 +186,7 @@ namespace LibraryManagment.DAL
                 }
                 catch (Exception ex)
                 {
+                    clsLogEvent.Log($"Error creating user {User.Username}. Exception: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                     throw ex;
                 }
 
@@ -209,8 +214,9 @@ namespace LibraryManagment.DAL
                     Connection.Open();
                     IsUpdated = command.ExecuteNonQuery();
                 }
-                catch (Exception)
+                catch (Exception ex)
                 {
+                    clsLogEvent.Log($"Error updating user {User.Username}. Exception: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                     return false;
                 }
 
@@ -231,8 +237,9 @@ namespace LibraryManagment.DAL
                     Connection.Open();
                     IsDeleted = command.ExecuteNonQuery();
                 }
-                catch (Exception)
+                catch (Exception ex)
                 {
+                    clsLogEvent.Log($"Error deleting user with ID: {UserID}. Exception: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                     return false;
                 }
 

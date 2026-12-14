@@ -238,6 +238,8 @@
             // chkIsActive
             // 
             this.chkIsActive.AutoSize = true;
+            this.chkIsActive.Checked = true;
+            this.chkIsActive.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkIsActive.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.8F);
             this.chkIsActive.Location = new System.Drawing.Point(44, 227);
             this.chkIsActive.Name = "chkIsActive";

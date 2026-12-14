@@ -50,6 +50,7 @@ namespace LibraryManagment.DAL
 
                     catch (Exception)
                     {
+                        clsLogEvent.Log($"Error occurred while retrieving customer with ID {CustomerID} from the database.", System.Diagnostics.EventLogEntryType.Error);
                         throw;
                     }
                 }
@@ -82,7 +83,9 @@ namespace LibraryManagment.DAL
                     }
                 }
                 catch (Exception )
-                {                    
+                {              
+                    clsLogEvent.Log("Error occurred while retrieving all customers from the database.", System.Diagnostics.EventLogEntryType.Error);
+                    throw;
                 }
 
 
@@ -118,9 +121,10 @@ namespace LibraryManagment.DAL
                     }
 
                 }
-                catch (Exception)
+                catch (Exception ex)
                 {
-                    CustomerID = -1;
+                    CustomerID = null;
+                    clsLogEvent.Log($"Error occurred while creating customer: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                     throw;
                 }
             }
@@ -146,9 +150,9 @@ namespace LibraryManagment.DAL
                     connection.Open();
                     ISUpdated = command.ExecuteNonQuery();
                 }
-                catch (Exception)
+                catch (Exception ex)
                 {
-                    return false;
+                    clsLogEvent.Log($"Error occurred while updating customer: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                 }
 
             }
@@ -168,9 +172,9 @@ namespace LibraryManagment.DAL
                     connection.Open();
                     IsDeleted = command.ExecuteNonQuery();
                 }
-                catch (Exception)
+                catch (Exception ex)
                 {
-                    return false;
+                    clsLogEvent.Log($"Error occurred while deleting customer with ID {CustomerID}: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                 }
             }
             return IsDeleted > 0;

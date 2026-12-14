@@ -59,8 +59,10 @@ namespace LibraryManagment.UI
                 errorProvider1.SetError(btnLogin, null);
 
            string UserName = txtUserName.Text.Trim();
-           string PasswordHash = clsGlobal.Encrypt(txtPassword.Text.Trim());
-           //string PasswordHash = txtPassword.Text.Trim();
+           
+           string PasswordHash = clsGlobal.ComputeHash(txtPassword.Text.Trim());
+           
+            //string PasswordHash = txtPassword.Text.Trim();
 
             UserDTO User = UserService.GetUserByUsernameAndPassword(UserName,PasswordHash);
 
@@ -71,15 +73,19 @@ namespace LibraryManagment.UI
                 {
                     txtUserName.Focus();
                     MessageBox.Show("This user in not Active","Error",MessageBoxButtons.OKCancel,MessageBoxIcon.Error);
-                    clsGlobal.Log($"Inactive user {UserName} attempted to log in.", EventLogEntryType.Error);
+                    clsLogEvent.Log($"Inactive user {UserName} attempted to log in.", EventLogEntryType.Warning);
                     return;
                 }
-                    clsGlobal.Log($"User {UserName} logged in successfully.", EventLogEntryType.Information);
                 if (chkRememberMe.Checked == true)
-                    clsGlobal.WriteInRegister(UserName, PasswordHash);
+                {
+                    clsGlobal.WriteInRegister("UserName", UserName);
+                
+                }
                 else
-                    clsGlobal.DeleteInRegister(UserName);
-                    
+                {
+                    clsGlobal.DeleteInRegister("UserName");
+                }
+                clsLogEvent.Log($"User {UserName} logged in successfully.", EventLogEntryType.Information);
                 clsGlobal.CurrentUser = User;
 
                 MainForm frm = new MainForm();
@@ -92,9 +98,9 @@ namespace LibraryManagment.UI
             else
             {
                 txtUserName.Focus();
-                MessageBox.Show("this user is not exist", "Error", MessageBoxButtons.OKCancel, MessageBoxIcon.Error);
-                txtPassword.Focus();  
-                clsGlobal.Log("Invalid username or password",EventLogEntryType.Error);
+                MessageBox.Show("this user is not exist", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                txtPassword.Focus(); 
+                clsLogEvent.Log($"Failed login attempt for username: {UserName}", EventLogEntryType.Warning);
             }
 
         }
@@ -102,6 +108,22 @@ namespace LibraryManagment.UI
         private void btnClose_Click(object sender, EventArgs e)
         {
             this.Close();
+        }
+
+        private void LoginForm_Load(object sender, EventArgs e)
+        {
+
+            string username = clsGlobal.ReadInRegister("UserName") ?? "";
+            
+            if (!string.IsNullOrEmpty(username))
+            {
+                chkRememberMe.Checked = true;
+                txtUserName.Text = username;
+            }
+            else
+            {
+                chkRememberMe.Checked = false;
+            }            
         }
     }
 }

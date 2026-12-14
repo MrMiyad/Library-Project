@@ -131,34 +131,34 @@
             // sendEmailToolStripMenuItem
             // 
             this.sendEmailToolStripMenuItem.Name = "sendEmailToolStripMenuItem";
-            this.sendEmailToolStripMenuItem.Size = new System.Drawing.Size(210, 32);
+            this.sendEmailToolStripMenuItem.Size = new System.Drawing.Size(196, 32);
             this.sendEmailToolStripMenuItem.Text = "Send Email";
             // 
             // showDetailsToolStripMenuItem
             // 
             this.showDetailsToolStripMenuItem.Name = "showDetailsToolStripMenuItem";
-            this.showDetailsToolStripMenuItem.Size = new System.Drawing.Size(210, 32);
+            this.showDetailsToolStripMenuItem.Size = new System.Drawing.Size(196, 32);
             this.showDetailsToolStripMenuItem.Text = "Show Details";
             this.showDetailsToolStripMenuItem.Click += new System.EventHandler(this.showDetailsToolStripMenuItem_Click);
             // 
             // IsActiveToolStripMenuItem
             // 
             this.IsActiveToolStripMenuItem.Name = "IsActiveToolStripMenuItem";
-            this.IsActiveToolStripMenuItem.Size = new System.Drawing.Size(210, 32);
+            this.IsActiveToolStripMenuItem.Size = new System.Drawing.Size(196, 32);
             this.IsActiveToolStripMenuItem.Text = "Active User";
             this.IsActiveToolStripMenuItem.Click += new System.EventHandler(this.IsActiveToolStripMenuItem_Click);
             // 
             // editCustomerToolStripMenuItem
             // 
             this.editCustomerToolStripMenuItem.Name = "editCustomerToolStripMenuItem";
-            this.editCustomerToolStripMenuItem.Size = new System.Drawing.Size(210, 32);
+            this.editCustomerToolStripMenuItem.Size = new System.Drawing.Size(196, 32);
             this.editCustomerToolStripMenuItem.Text = "Edit User";
             this.editCustomerToolStripMenuItem.Click += new System.EventHandler(this.editCustomerToolStripMenuItem_Click);
             // 
             // addCustomerToolStripMenuItem
             // 
             this.addCustomerToolStripMenuItem.Name = "addCustomerToolStripMenuItem";
-            this.addCustomerToolStripMenuItem.Size = new System.Drawing.Size(210, 32);
+            this.addCustomerToolStripMenuItem.Size = new System.Drawing.Size(196, 32);
             this.addCustomerToolStripMenuItem.Text = "Add User";
             this.addCustomerToolStripMenuItem.Click += new System.EventHandler(this.addCustomerToolStripMenuItem_Click);
             // 
@@ -173,7 +173,7 @@
             this.showDetailsToolStripMenuItem,
             this.sendEmailToolStripMenuItem});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(211, 192);
+            this.contextMenuStrip1.Size = new System.Drawing.Size(197, 164);
             this.contextMenuStrip1.Opening += new System.ComponentModel.CancelEventHandler(this.contextMenuStrip1_Opening);
             // 
             // dgvListUsers

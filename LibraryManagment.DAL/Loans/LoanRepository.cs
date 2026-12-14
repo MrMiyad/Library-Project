@@ -41,6 +41,7 @@ namespace LibraryManagment.DAL
                     }
                     catch (Exception ex)
                     {
+                        clsLogEvent.Log($"Error adding loan: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                         throw ex;
                     }
 
@@ -84,6 +85,7 @@ namespace LibraryManagment.DAL
                     }
                     catch (Exception ex)
                     {
+                        clsLogEvent.Log($"Error updating loan with ID {Loan.LoanID}: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                         throw ex;
                     }
 
@@ -114,6 +116,7 @@ namespace LibraryManagment.DAL
                     }
                     catch (Exception ex)
                     {
+                        clsLogEvent.Log($"Error deleting loan with ID {LoanID}: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                         throw ex;
                     }
 
@@ -166,6 +169,7 @@ namespace LibraryManagment.DAL
                     }
                     catch (Exception ex)
                     {
+                        clsLogEvent.Log($"Error retrieving loan with ID {LoanID}: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                         throw ex;
                     }
 
@@ -200,6 +204,7 @@ namespace LibraryManagment.DAL
                     }
                     catch (Exception ex)
                     {
+                        clsLogEvent.Log($"Error retrieving all loans: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                         throw ex;
                     }
 
@@ -277,6 +282,7 @@ FROM     Books INNER JOIN
                     }
                     catch (Exception ex)
                     {
+                        clsLogEvent.Log($"Error retrieving loans for customer ID {CustomerID}: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
                         throw ex;
                     }
                 }

@@ -43,10 +43,10 @@ namespace LibraryManagment.UI.Users.Forms
                 dgvListUsers.Columns[0].HeaderText = "User ID";
                 dgvListUsers.Columns[0].Width = 80;
 
-                dgvListUsers.Columns[1].HeaderText = "User Name";
+                dgvListUsers.Columns[1].HeaderText = "Full Name";
                 dgvListUsers.Columns[1].Width = 120;
 
-                dgvListUsers.Columns[2].HeaderText = "Full Name";
+                dgvListUsers.Columns[2].HeaderText = "User Name";
                 dgvListUsers.Columns[2].Width = 180;
 
                 dgvListUsers.Columns[3].HeaderText = "Role";

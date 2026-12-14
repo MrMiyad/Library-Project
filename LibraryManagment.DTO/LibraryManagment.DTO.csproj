@@ -49,6 +49,7 @@
     <Compile Include="Fines\FineDTO.cs" />
     <Compile Include="Enums\FineStatus.cs" />
     <Compile Include="Loans\LoanDTO.cs" />
+    <Compile Include="Log\clsLogEvent.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Users\UserDTO.cs" />
   </ItemGroup>
