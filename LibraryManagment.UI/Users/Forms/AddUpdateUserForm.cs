@@ -66,7 +66,7 @@ namespace LibraryManagment.UI.Users.Forms
                 cbRole.Text = User.Role;
                 txtUserName.Text = User.Username;
                 chkIsActive.Checked = User.IsActive;
-
+                txtUserName.Enabled = false;
             }
         }
 
@@ -113,6 +113,7 @@ namespace LibraryManagment.UI.Users.Forms
                     MessageBox.Show("User created successfully.", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
                     lUserID.Text = userID.ToString();
                     btnSave.Enabled = false;
+                    txtUserName.Enabled = false;
                     lTitle.Text = "Update User";
                     return;
                 }
