@@ -1,6 +1,8 @@
 ﻿using LibraryManagment.BLL;
 using LibraryManagment.DTO;
 using LibraryManagment.UI.Books.Forms;
+using LibraryManagment.UI.Global;
+using LibraryManagment.UI.Global_Classes;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -24,6 +26,8 @@ namespace LibraryManagment.UI.Books
         public ListBooksForm()
         {
             InitializeComponent();
+            HeaderMovmentHelper MovementHelper = new HeaderMovmentHelper(this);
+            pnlHeader.MouseDown += MovementHelper.pnlContent_MouseDown;
         }
 
 
@@ -67,6 +71,8 @@ namespace LibraryManagment.UI.Books
 
                 dgvListBooks.Columns[8].HeaderText = "Image Path";
                 dgvListBooks.Columns[8].Width = 200;
+
+                clsStyle.StyleDataGridView(dgvListBooks);
             }
         }
      
@@ -159,14 +165,6 @@ namespace LibraryManagment.UI.Books
             this.Close();
         }
 
-        private void pbAddBook_Click(object sender, EventArgs e)
-        {
-            BookEditorForm frm = new BookEditorForm();
-            frm.ShowDialog();
-
-            _RefreshBooksList();
-
-        }
 
         private void AddTSMI_Click(object sender, EventArgs e)
         {
@@ -228,6 +226,14 @@ namespace LibraryManagment.UI.Books
 
             DataBack?.Invoke(this, BookID);
 
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            BookEditorForm frm = new BookEditorForm();
+            frm.ShowDialog();
+
+            _RefreshBooksList();
         }
     }
 }

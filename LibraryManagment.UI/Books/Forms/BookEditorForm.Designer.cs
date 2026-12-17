@@ -54,23 +54,29 @@
             this.lblTitle = new System.Windows.Forms.Label();
             this.btnSave = new System.Windows.Forms.Button();
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
+            this.pnlHeader = new System.Windows.Forms.Panel();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.pnlContent = new System.Windows.Forms.Panel();
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBookImage)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
+            this.pnlHeader.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // btnCancel
             // 
-            this.btnCancel.BackColor = System.Drawing.Color.Brown;
+            this.btnCancel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
+            this.btnCancel.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnCancel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnCancel.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnCancel.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.btnCancel.Location = new System.Drawing.Point(755, 505);
-            this.btnCancel.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnCancel.Font = new System.Drawing.Font("Segoe UI Semibold", 13.25F, System.Drawing.FontStyle.Bold);
+            this.btnCancel.ForeColor = System.Drawing.Color.White;
+            this.btnCancel.Location = new System.Drawing.Point(896, 9);
+            this.btnCancel.Margin = new System.Windows.Forms.Padding(2);
             this.btnCancel.Name = "btnCancel";
-            this.btnCancel.Size = new System.Drawing.Size(159, 46);
+            this.btnCancel.Size = new System.Drawing.Size(93, 51);
             this.btnCancel.TabIndex = 32;
-            this.btnCancel.Text = "Cancel";
+            this.btnCancel.Text = "Close";
             this.btnCancel.UseVisualStyleBackColor = false;
             this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
             // 
@@ -80,10 +86,9 @@
             this.llRemoveImage.AutoSize = true;
             this.llRemoveImage.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(254)));
             this.llRemoveImage.LinkColor = System.Drawing.Color.Red;
-            this.llRemoveImage.Location = new System.Drawing.Point(960, 277);
-            this.llRemoveImage.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.llRemoveImage.Location = new System.Drawing.Point(759, 245);
             this.llRemoveImage.Name = "llRemoveImage";
-            this.llRemoveImage.Size = new System.Drawing.Size(84, 25);
+            this.llRemoveImage.Size = new System.Drawing.Size(68, 20);
             this.llRemoveImage.TabIndex = 34;
             this.llRemoveImage.TabStop = true;
             this.llRemoveImage.Text = "Remove";
@@ -93,10 +98,9 @@
             // 
             this.llSetImage.AutoSize = true;
             this.llSetImage.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(254)));
-            this.llSetImage.Location = new System.Drawing.Point(951, 241);
-            this.llSetImage.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.llSetImage.Location = new System.Drawing.Point(851, 245);
             this.llSetImage.Name = "llSetImage";
-            this.llSetImage.Size = new System.Drawing.Size(107, 25);
+            this.llSetImage.Size = new System.Drawing.Size(87, 20);
             this.llSetImage.TabIndex = 33;
             this.llSetImage.TabStop = true;
             this.llSetImage.Text = "Add Image";
@@ -124,11 +128,9 @@
             this.groupBox1.Controls.Add(this.label1);
             this.groupBox1.Controls.Add(this.label2);
             this.groupBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupBox1.Location = new System.Drawing.Point(16, 81);
-            this.groupBox1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.groupBox1.Location = new System.Drawing.Point(12, 80);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Padding = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.groupBox1.Size = new System.Drawing.Size(1091, 417);
+            this.groupBox1.Size = new System.Drawing.Size(960, 453);
             this.groupBox1.TabIndex = 61;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Book Info";
@@ -137,9 +139,10 @@
             // 
             this.lblBookID.AutoSize = true;
             this.lblBookID.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblBookID.Location = new System.Drawing.Point(240, 49);
+            this.lblBookID.Location = new System.Drawing.Point(205, 67);
+            this.lblBookID.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblBookID.Name = "lblBookID";
-            this.lblBookID.Size = new System.Drawing.Size(75, 31);
+            this.lblBookID.Size = new System.Drawing.Size(60, 25);
             this.lblBookID.TabIndex = 85;
             this.lblBookID.Text = "[???]";
             // 
@@ -147,10 +150,9 @@
             // 
             this.cbCategory.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
             this.cbCategory.FormattingEnabled = true;
-            this.cbCategory.Location = new System.Drawing.Point(673, 204);
-            this.cbCategory.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.cbCategory.Location = new System.Drawing.Point(542, 209);
             this.cbCategory.Name = "cbCategory";
-            this.cbCategory.Size = new System.Drawing.Size(227, 33);
+            this.cbCategory.Size = new System.Drawing.Size(171, 28);
             this.cbCategory.TabIndex = 84;
             // 
             // dtpPublicationYear
@@ -158,57 +160,53 @@
             this.dtpPublicationYear.CustomFormat = "yyyy";
             this.dtpPublicationYear.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
             this.dtpPublicationYear.Format = System.Windows.Forms.DateTimePickerFormat.Custom;
-            this.dtpPublicationYear.Location = new System.Drawing.Point(240, 359);
-            this.dtpPublicationYear.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.dtpPublicationYear.Location = new System.Drawing.Point(211, 366);
             this.dtpPublicationYear.Name = "dtpPublicationYear";
             this.dtpPublicationYear.ShowUpDown = true;
-            this.dtpPublicationYear.Size = new System.Drawing.Size(259, 30);
+            this.dtpPublicationYear.Size = new System.Drawing.Size(195, 26);
             this.dtpPublicationYear.TabIndex = 83;
             // 
             // txtPublisher
             // 
             this.txtPublisher.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
-            this.txtPublisher.Location = new System.Drawing.Point(240, 290);
-            this.txtPublisher.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtPublisher.Location = new System.Drawing.Point(211, 285);
             this.txtPublisher.Name = "txtPublisher";
-            this.txtPublisher.Size = new System.Drawing.Size(259, 30);
+            this.txtPublisher.Size = new System.Drawing.Size(195, 26);
             this.txtPublisher.TabIndex = 82;
             // 
             // txtAuthorName
             // 
             this.txtAuthorName.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
-            this.txtAuthorName.Location = new System.Drawing.Point(240, 204);
-            this.txtAuthorName.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtAuthorName.Location = new System.Drawing.Point(211, 212);
             this.txtAuthorName.Name = "txtAuthorName";
-            this.txtAuthorName.Size = new System.Drawing.Size(259, 30);
+            this.txtAuthorName.Size = new System.Drawing.Size(195, 26);
             this.txtAuthorName.TabIndex = 80;
             // 
             // txtTitle
             // 
             this.txtTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
-            this.txtTitle.Location = new System.Drawing.Point(627, 128);
-            this.txtTitle.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtTitle.Location = new System.Drawing.Point(542, 136);
             this.txtTitle.Name = "txtTitle";
-            this.txtTitle.Size = new System.Drawing.Size(273, 30);
+            this.txtTitle.Size = new System.Drawing.Size(168, 26);
             this.txtTitle.TabIndex = 78;
             this.txtTitle.Validating += new System.ComponentModel.CancelEventHandler(this.ValidateEmptyTextBox);
             // 
             // txtISBN
             // 
             this.txtISBN.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
-            this.txtISBN.Location = new System.Drawing.Point(240, 128);
-            this.txtISBN.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtISBN.Location = new System.Drawing.Point(211, 135);
             this.txtISBN.Name = "txtISBN";
-            this.txtISBN.Size = new System.Drawing.Size(259, 30);
+            this.txtISBN.Size = new System.Drawing.Size(195, 26);
             this.txtISBN.TabIndex = 77;
             // 
             // label4
             // 
             this.label4.AutoSize = true;
             this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.Location = new System.Drawing.Point(540, 204);
+            this.label4.Location = new System.Drawing.Point(432, 212);
+            this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(133, 31);
+            this.label4.Size = new System.Drawing.Size(105, 25);
             this.label4.TabIndex = 76;
             this.label4.Text = "Category:";
             // 
@@ -216,19 +214,21 @@
             // 
             this.label18.AutoSize = true;
             this.label18.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label18.Location = new System.Drawing.Point(15, 359);
+            this.label18.Location = new System.Drawing.Point(27, 366);
+            this.label18.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label18.Name = "label18";
-            this.label18.Size = new System.Drawing.Size(212, 31);
+            this.label18.Size = new System.Drawing.Size(176, 25);
             this.label18.TabIndex = 74;
-            this.label18.Text = "PublicationYear:";
+            this.label18.Text = "Publication Year:";
             // 
             // label5
             // 
             this.label5.AutoSize = true;
             this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.Location = new System.Drawing.Point(541, 128);
+            this.label5.Location = new System.Drawing.Point(432, 135);
+            this.label5.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(74, 31);
+            this.label5.Size = new System.Drawing.Size(59, 25);
             this.label5.TabIndex = 72;
             this.label5.Text = "Title:";
             // 
@@ -236,9 +236,10 @@
             // 
             this.label10.AutoSize = true;
             this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.Location = new System.Drawing.Point(15, 128);
+            this.label10.Location = new System.Drawing.Point(42, 136);
+            this.label10.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(86, 31);
+            this.label10.Size = new System.Drawing.Size(66, 25);
             this.label10.TabIndex = 70;
             this.label10.Text = "ISBN:";
             // 
@@ -246,39 +247,40 @@
             // 
             this.label14.AutoSize = true;
             this.label14.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label14.Location = new System.Drawing.Point(15, 292);
+            this.label14.Location = new System.Drawing.Point(42, 282);
+            this.label14.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(135, 31);
+            this.label14.Size = new System.Drawing.Size(108, 25);
             this.label14.TabIndex = 68;
             this.label14.Text = "Publisher:";
             // 
             // txtDescription
             // 
             this.txtDescription.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
-            this.txtDescription.Location = new System.Drawing.Point(549, 326);
-            this.txtDescription.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.txtDescription.Location = new System.Drawing.Point(458, 312);
             this.txtDescription.Multiline = true;
             this.txtDescription.Name = "txtDescription";
-            this.txtDescription.Size = new System.Drawing.Size(532, 64);
+            this.txtDescription.Size = new System.Drawing.Size(400, 80);
             this.txtDescription.TabIndex = 67;
             // 
             // label17
             // 
             this.label17.AutoSize = true;
             this.label17.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label17.Location = new System.Drawing.Point(544, 292);
+            this.label17.Location = new System.Drawing.Point(453, 284);
+            this.label17.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label17.Name = "label17";
-            this.label17.Size = new System.Drawing.Size(159, 31);
+            this.label17.Size = new System.Drawing.Size(126, 25);
             this.label17.TabIndex = 66;
             this.label17.Text = "Description:";
             // 
             // pbBookImage
             // 
-            this.pbBookImage.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.pbBookImage.Location = new System.Drawing.Point(919, 108);
-            this.pbBookImage.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.pbBookImage.BackColor = System.Drawing.Color.Transparent;
+            this.pbBookImage.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pbBookImage.Location = new System.Drawing.Point(737, 25);
             this.pbBookImage.Name = "pbBookImage";
-            this.pbBookImage.Size = new System.Drawing.Size(163, 129);
+            this.pbBookImage.Size = new System.Drawing.Size(197, 214);
             this.pbBookImage.TabIndex = 63;
             this.pbBookImage.TabStop = false;
             // 
@@ -286,9 +288,10 @@
             // 
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(15, 209);
+            this.label1.Location = new System.Drawing.Point(42, 211);
+            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(181, 31);
+            this.label1.Size = new System.Drawing.Size(143, 25);
             this.label1.TabIndex = 61;
             this.label1.Text = "Author Name:";
             // 
@@ -296,9 +299,10 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(15, 49);
+            this.label2.Location = new System.Drawing.Point(42, 67);
+            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(112, 31);
+            this.label2.Size = new System.Drawing.Size(87, 25);
             this.label2.TabIndex = 62;
             this.label2.Text = "BookID:";
             // 
@@ -308,27 +312,27 @@
             // 
             // lblTitle
             // 
-            this.lblTitle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(75)))), ((int)(((byte)(130)))));
-            this.lblTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 22F);
-            this.lblTitle.ForeColor = System.Drawing.Color.Red;
-            this.lblTitle.Location = new System.Drawing.Point(-5, 0);
-            this.lblTitle.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblTitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblTitle.Font = new System.Drawing.Font("Segoe UI Semibold", 29.25F, System.Drawing.FontStyle.Bold);
+            this.lblTitle.ForeColor = System.Drawing.Color.White;
+            this.lblTitle.Location = new System.Drawing.Point(128, 1);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(1131, 44);
+            this.lblTitle.Size = new System.Drawing.Size(269, 60);
             this.lblTitle.TabIndex = 62;
             this.lblTitle.Text = "Editor Book";
             this.lblTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // btnSave
             // 
-            this.btnSave.BackColor = System.Drawing.Color.ForestGreen;
+            this.btnSave.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this.btnSave.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnSave.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSave.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnSave.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.btnSave.Location = new System.Drawing.Point(944, 505);
-            this.btnSave.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnSave.ForeColor = System.Drawing.Color.White;
+            this.btnSave.Location = new System.Drawing.Point(814, 538);
+            this.btnSave.Margin = new System.Windows.Forms.Padding(2);
             this.btnSave.Name = "btnSave";
-            this.btnSave.Size = new System.Drawing.Size(159, 46);
+            this.btnSave.Size = new System.Drawing.Size(158, 51);
             this.btnSave.TabIndex = 63;
             this.btnSave.Text = "Save";
             this.btnSave.UseVisualStyleBackColor = false;
@@ -338,19 +342,49 @@
             // 
             this.errorProvider1.ContainerControl = this;
             // 
+            // pnlHeader
+            // 
+            this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
+            this.pnlHeader.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlHeader.Controls.Add(this.pictureBox1);
+            this.pnlHeader.Controls.Add(this.lblTitle);
+            this.pnlHeader.Controls.Add(this.btnCancel);
+            this.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlHeader.Location = new System.Drawing.Point(0, 0);
+            this.pnlHeader.Name = "pnlHeader";
+            this.pnlHeader.Size = new System.Drawing.Size(1000, 69);
+            this.pnlHeader.TabIndex = 64;
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Location = new System.Drawing.Point(12, 9);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(110, 52);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox1.TabIndex = 63;
+            this.pictureBox1.TabStop = false;
+            // 
+            // pnlContent
+            // 
+            this.pnlContent.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlContent.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlContent.Location = new System.Drawing.Point(0, 0);
+            this.pnlContent.Name = "pnlContent";
+            this.pnlContent.Size = new System.Drawing.Size(1000, 600);
+            this.pnlContent.TabIndex = 65;
+            // 
             // BookEditorForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoSize = true;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(1117, 561);
+            this.ClientSize = new System.Drawing.Size(1000, 600);
             this.Controls.Add(this.btnSave);
-            this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.groupBox1);
-            this.Controls.Add(this.btnCancel);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
-            this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            this.Controls.Add(this.pnlHeader);
+            this.Controls.Add(this.pnlContent);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "BookEditorForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "AddUpdateBookForm";
@@ -359,6 +393,8 @@
             this.groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBookImage)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).EndInit();
+            this.pnlHeader.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -390,5 +426,8 @@
         private System.Windows.Forms.Label lblTitle;
         private System.Windows.Forms.Button btnSave;
         private System.Windows.Forms.ErrorProvider errorProvider1;
+        private System.Windows.Forms.Panel pnlHeader;
+        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.Panel pnlContent;
     }
 }

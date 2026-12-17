@@ -33,6 +33,7 @@
             this.pnlHeader = new System.Windows.Forms.Panel();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.bookCopiesInfoControl1 = new LibraryManagment.UI.Book_Copies.Controls.BookCopiesInfoControl();
+            this.pnlContent = new System.Windows.Forms.Panel();
             this.pnlHeader.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
@@ -95,6 +96,15 @@
             this.bookCopiesInfoControl1.Size = new System.Drawing.Size(945, 393);
             this.bookCopiesInfoControl1.TabIndex = 39;
             // 
+            // pnlContent
+            // 
+            this.pnlContent.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlContent.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlContent.Location = new System.Drawing.Point(0, 0);
+            this.pnlContent.Name = "pnlContent";
+            this.pnlContent.Size = new System.Drawing.Size(1000, 600);
+            this.pnlContent.TabIndex = 42;
+            // 
             // BookCopyInfoForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -104,6 +114,7 @@
             this.ClientSize = new System.Drawing.Size(1000, 600);
             this.Controls.Add(this.bookCopiesInfoControl1);
             this.Controls.Add(this.pnlHeader);
+            this.Controls.Add(this.pnlContent);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "BookCopyInfoForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
@@ -122,5 +133,6 @@
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Panel pnlHeader;
         private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.Panel pnlContent;
     }
 }

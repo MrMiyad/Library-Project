@@ -1,5 +1,6 @@
 ﻿using LibraryManagment.BLL;
 using LibraryManagment.DTO;
+using LibraryManagment.UI.Global;
 using LibraryManagment.UI.Global_Classes;
 using LibraryManagment.UI.Properties;
 using System;
@@ -92,6 +93,9 @@ namespace LibraryManagment.UI.Books.Forms
 
         private void frmAddUpdateBook_Load(object sender, EventArgs e)
         {
+            HeaderMovmentHelper MovementHelper = new HeaderMovmentHelper(this);
+            pnlHeader.MouseDown += MovementHelper.pnlContent_MouseDown;
+
             _ResetDefualtValues();
 
             if (_Mode == enMode.Update)

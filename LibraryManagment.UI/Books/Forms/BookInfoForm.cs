@@ -1,4 +1,5 @@
 ﻿using LibraryManagment.UI.Book_Copies.Controls;
+using LibraryManagment.UI.Global;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -20,6 +21,10 @@ namespace LibraryManagment.UI.Books.Forms
         public BookInfoForm(int BookID)
         {
             InitializeComponent();
+
+            HeaderMovmentHelper MovementHelper = new HeaderMovmentHelper(this);
+            pnlHeader.MouseDown += MovementHelper.pnlContent_MouseDown;
+
             _BookID = BookID;
         }
 
