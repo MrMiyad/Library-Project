@@ -409,6 +409,7 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="Resources\application_5958740.png" />
+    <None Include="Resources\icons8-book-501.png" />
     <Content Include="Resources\ProjectLogo_Placeholder.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />

@@ -81,6 +81,7 @@
             // 
             // pictureBox1
             // 
+            this.pictureBox1.Image = global::LibraryManagment.UI.Properties.Resources.icon_info;
             this.pictureBox1.Location = new System.Drawing.Point(11, 8);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(110, 52);

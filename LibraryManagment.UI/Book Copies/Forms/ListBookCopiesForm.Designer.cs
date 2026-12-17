@@ -68,6 +68,7 @@
             // 
             // pictureBox1
             // 
+            this.pictureBox1.Image = global::LibraryManagment.UI.Properties.Resources.icon_book2;
             this.pictureBox1.Location = new System.Drawing.Point(15, 14);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(110, 52);
@@ -127,37 +128,41 @@
             this.DeleteTSMI,
             this.ShowTSMI});
             this.cmsBookCopies.Name = "cmsBooks";
-            this.cmsBookCopies.Size = new System.Drawing.Size(127, 108);
+            this.cmsBookCopies.Size = new System.Drawing.Size(181, 130);
             // 
             // AddTSMI
             // 
             this.AddTSMI.Font = new System.Drawing.Font("Segoe UI", 12F);
+            this.AddTSMI.Image = global::LibraryManagment.UI.Properties.Resources.icon_add;
             this.AddTSMI.Name = "AddTSMI";
-            this.AddTSMI.Size = new System.Drawing.Size(126, 26);
+            this.AddTSMI.Size = new System.Drawing.Size(180, 26);
             this.AddTSMI.Text = "Add";
             this.AddTSMI.Click += new System.EventHandler(this.AddTSMI_Click);
             // 
             // EditTSMI
             // 
             this.EditTSMI.Font = new System.Drawing.Font("Segoe UI", 12F);
+            this.EditTSMI.Image = global::LibraryManagment.UI.Properties.Resources.icon_edit;
             this.EditTSMI.Name = "EditTSMI";
-            this.EditTSMI.Size = new System.Drawing.Size(126, 26);
+            this.EditTSMI.Size = new System.Drawing.Size(180, 26);
             this.EditTSMI.Text = "Edit";
             this.EditTSMI.Click += new System.EventHandler(this.EditTSMI_Click);
             // 
             // DeleteTSMI
             // 
             this.DeleteTSMI.Font = new System.Drawing.Font("Segoe UI", 12F);
+            this.DeleteTSMI.Image = global::LibraryManagment.UI.Properties.Resources.icon_delete;
             this.DeleteTSMI.Name = "DeleteTSMI";
-            this.DeleteTSMI.Size = new System.Drawing.Size(126, 26);
+            this.DeleteTSMI.Size = new System.Drawing.Size(180, 26);
             this.DeleteTSMI.Text = "Delete";
             this.DeleteTSMI.Click += new System.EventHandler(this.DeleteTSMI_Click);
             // 
             // ShowTSMI
             // 
             this.ShowTSMI.Font = new System.Drawing.Font("Segoe UI", 12F);
+            this.ShowTSMI.Image = global::LibraryManagment.UI.Properties.Resources.icon_info;
             this.ShowTSMI.Name = "ShowTSMI";
-            this.ShowTSMI.Size = new System.Drawing.Size(126, 26);
+            this.ShowTSMI.Size = new System.Drawing.Size(180, 26);
             this.ShowTSMI.Text = "Show";
             this.ShowTSMI.Click += new System.EventHandler(this.ShowTSMI_Click);
             // 

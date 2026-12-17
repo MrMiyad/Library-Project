@@ -31,7 +31,6 @@
             this.components = new System.ComponentModel.Container();
             this.pnlHeader = new System.Windows.Forms.Panel();
             this.lTitle = new System.Windows.Forms.Label();
-            this.pbIcon = new System.Windows.Forms.PictureBox();
             this.btnCancel = new System.Windows.Forms.Button();
             this.txtCurrentPassword = new System.Windows.Forms.TextBox();
             this.label1 = new System.Windows.Forms.Label();
@@ -43,10 +42,11 @@
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
             this.userInfoControl1 = new LibraryManagment.UI.Users.Controls.UserInfoControl();
             this.pnlContent = new System.Windows.Forms.Panel();
+            this.pbIcon = new System.Windows.Forms.PictureBox();
             this.pnlHeader.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
             this.pnlContent.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).BeginInit();
             this.SuspendLayout();
             // 
             // pnlHeader
@@ -74,15 +74,6 @@
             this.lTitle.Size = new System.Drawing.Size(335, 52);
             this.lTitle.TabIndex = 34;
             this.lTitle.Text = "Change Password";
-            // 
-            // pbIcon
-            // 
-            this.pbIcon.Location = new System.Drawing.Point(11, 11);
-            this.pbIcon.Name = "pbIcon";
-            this.pbIcon.Size = new System.Drawing.Size(110, 52);
-            this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbIcon.TabIndex = 54;
-            this.pbIcon.TabStop = false;
             // 
             // btnCancel
             // 
@@ -209,6 +200,16 @@
             this.pnlContent.Size = new System.Drawing.Size(1000, 600);
             this.pnlContent.TabIndex = 54;
             // 
+            // pbIcon
+            // 
+            this.pbIcon.Image = global::LibraryManagment.UI.Properties.Resources.icon_password;
+            this.pbIcon.Location = new System.Drawing.Point(11, 11);
+            this.pbIcon.Name = "pbIcon";
+            this.pbIcon.Size = new System.Drawing.Size(110, 52);
+            this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbIcon.TabIndex = 54;
+            this.pbIcon.TabStop = false;
+            // 
             // ChangeUserPasswodForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -225,10 +226,10 @@
             this.Load += new System.EventHandler(this.ChangeUserPasswodForm_Load);
             this.pnlHeader.ResumeLayout(false);
             this.pnlHeader.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).EndInit();
             this.pnlContent.ResumeLayout(false);
             this.pnlContent.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).EndInit();
             this.ResumeLayout(false);
 
         }

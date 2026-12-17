@@ -45,18 +45,18 @@
             this.label5 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
-            this.pbBookImage = new System.Windows.Forms.PictureBox();
             this.label2 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.btnClose = new System.Windows.Forms.Button();
             this.pnlHeader = new System.Windows.Forms.Panel();
             this.lblTitle = new System.Windows.Forms.Label();
             this.pbIcon = new System.Windows.Forms.PictureBox();
+            this.pbBookImage = new System.Windows.Forms.PictureBox();
             this.pnlContent.SuspendLayout();
             this.pnlMainContent.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbBookImage)).BeginInit();
             this.pnlHeader.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pbBookImage)).BeginInit();
             this.SuspendLayout();
             // 
             // pnlContent
@@ -244,16 +244,6 @@
             this.label3.TabIndex = 18;
             this.label3.Text = "CopyID :";
             // 
-            // pbBookImage
-            // 
-            this.pbBookImage.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pbBookImage.Location = new System.Drawing.Point(629, 36);
-            this.pbBookImage.Name = "pbBookImage";
-            this.pbBookImage.Size = new System.Drawing.Size(339, 403);
-            this.pbBookImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbBookImage.TabIndex = 17;
-            this.pbBookImage.TabStop = false;
-            // 
             // label2
             // 
             this.label2.AutoSize = true;
@@ -315,12 +305,23 @@
             // 
             // pbIcon
             // 
+            this.pbIcon.Image = global::LibraryManagment.UI.Properties.Resources.icon_info;
             this.pbIcon.Location = new System.Drawing.Point(11, 8);
             this.pbIcon.Name = "pbIcon";
             this.pbIcon.Size = new System.Drawing.Size(110, 52);
             this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pbIcon.TabIndex = 31;
             this.pbIcon.TabStop = false;
+            // 
+            // pbBookImage
+            // 
+            this.pbBookImage.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pbBookImage.Location = new System.Drawing.Point(629, 36);
+            this.pbBookImage.Name = "pbBookImage";
+            this.pbBookImage.Size = new System.Drawing.Size(339, 403);
+            this.pbBookImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbBookImage.TabIndex = 17;
+            this.pbBookImage.TabStop = false;
             // 
             // LoanInformationForm
             // 
@@ -337,10 +338,10 @@
             this.pnlContent.ResumeLayout(false);
             this.pnlMainContent.ResumeLayout(false);
             this.pnlMainContent.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbBookImage)).EndInit();
             this.pnlHeader.ResumeLayout(false);
             this.pnlHeader.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pbBookImage)).EndInit();
             this.ResumeLayout(false);
 
         }

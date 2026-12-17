@@ -35,11 +35,7 @@
             this.lRecordUsers = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.btnAddUser = new System.Windows.Forms.Button();
-            this.sendEmailToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.showDetailsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.IsActiveToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.editCustomerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.addCustomerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
             this.dgvListUsers = new System.Windows.Forms.DataGridView();
@@ -47,13 +43,17 @@
             this.label1 = new System.Windows.Forms.Label();
             this.lbFilterby = new System.Windows.Forms.Label();
             this.pnlHeader = new System.Windows.Forms.Panel();
-            this.pbIcon = new System.Windows.Forms.PictureBox();
             this.pnlContent = new System.Windows.Forms.Panel();
+            this.pbIcon = new System.Windows.Forms.PictureBox();
+            this.addCustomerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.editCustomerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.showDetailsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.sendEmailToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.contextMenuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvListUsers)).BeginInit();
             this.pnlHeader.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).BeginInit();
             this.pnlContent.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).BeginInit();
             this.SuspendLayout();
             // 
             // cbIsActive
@@ -138,39 +138,13 @@
             this.btnAddUser.UseVisualStyleBackColor = false;
             this.btnAddUser.Click += new System.EventHandler(this.btnAddUser_Click);
             // 
-            // sendEmailToolStripMenuItem
-            // 
-            this.sendEmailToolStripMenuItem.Name = "sendEmailToolStripMenuItem";
-            this.sendEmailToolStripMenuItem.Size = new System.Drawing.Size(186, 30);
-            this.sendEmailToolStripMenuItem.Text = "Send Email";
-            // 
-            // showDetailsToolStripMenuItem
-            // 
-            this.showDetailsToolStripMenuItem.Name = "showDetailsToolStripMenuItem";
-            this.showDetailsToolStripMenuItem.Size = new System.Drawing.Size(186, 30);
-            this.showDetailsToolStripMenuItem.Text = "Show Details";
-            this.showDetailsToolStripMenuItem.Click += new System.EventHandler(this.showDetailsToolStripMenuItem_Click);
-            // 
             // IsActiveToolStripMenuItem
             // 
+            this.IsActiveToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_active_user;
             this.IsActiveToolStripMenuItem.Name = "IsActiveToolStripMenuItem";
-            this.IsActiveToolStripMenuItem.Size = new System.Drawing.Size(186, 30);
+            this.IsActiveToolStripMenuItem.Size = new System.Drawing.Size(190, 30);
             this.IsActiveToolStripMenuItem.Text = "Active User";
             this.IsActiveToolStripMenuItem.Click += new System.EventHandler(this.IsActiveToolStripMenuItem_Click);
-            // 
-            // editCustomerToolStripMenuItem
-            // 
-            this.editCustomerToolStripMenuItem.Name = "editCustomerToolStripMenuItem";
-            this.editCustomerToolStripMenuItem.Size = new System.Drawing.Size(186, 30);
-            this.editCustomerToolStripMenuItem.Text = "Edit User";
-            this.editCustomerToolStripMenuItem.Click += new System.EventHandler(this.editCustomerToolStripMenuItem_Click);
-            // 
-            // addCustomerToolStripMenuItem
-            // 
-            this.addCustomerToolStripMenuItem.Name = "addCustomerToolStripMenuItem";
-            this.addCustomerToolStripMenuItem.Size = new System.Drawing.Size(186, 30);
-            this.addCustomerToolStripMenuItem.Text = "Add User";
-            this.addCustomerToolStripMenuItem.Click += new System.EventHandler(this.addCustomerToolStripMenuItem_Click);
             // 
             // contextMenuStrip1
             // 
@@ -184,13 +158,13 @@
             this.showDetailsToolStripMenuItem,
             this.sendEmailToolStripMenuItem});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(187, 160);
+            this.contextMenuStrip1.Size = new System.Drawing.Size(191, 160);
             this.contextMenuStrip1.Opening += new System.ComponentModel.CancelEventHandler(this.contextMenuStrip1_Opening);
             // 
             // toolStripSeparator1
             // 
             this.toolStripSeparator1.Name = "toolStripSeparator1";
-            this.toolStripSeparator1.Size = new System.Drawing.Size(183, 6);
+            this.toolStripSeparator1.Size = new System.Drawing.Size(187, 6);
             // 
             // dgvListUsers
             // 
@@ -264,15 +238,6 @@
             this.pnlHeader.Size = new System.Drawing.Size(1000, 68);
             this.pnlHeader.TabIndex = 44;
             // 
-            // pbIcon
-            // 
-            this.pbIcon.Location = new System.Drawing.Point(7, 7);
-            this.pbIcon.Name = "pbIcon";
-            this.pbIcon.Size = new System.Drawing.Size(110, 52);
-            this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbIcon.TabIndex = 44;
-            this.pbIcon.TabStop = false;
-            // 
             // pnlContent
             // 
             this.pnlContent.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
@@ -289,6 +254,47 @@
             this.pnlContent.Name = "pnlContent";
             this.pnlContent.Size = new System.Drawing.Size(1000, 600);
             this.pnlContent.TabIndex = 54;
+            // 
+            // pbIcon
+            // 
+            this.pbIcon.Image = global::LibraryManagment.UI.Properties.Resources.icon_user;
+            this.pbIcon.Location = new System.Drawing.Point(11, 11);
+            this.pbIcon.Name = "pbIcon";
+            this.pbIcon.Size = new System.Drawing.Size(110, 43);
+            this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbIcon.TabIndex = 44;
+            this.pbIcon.TabStop = false;
+            // 
+            // addCustomerToolStripMenuItem
+            // 
+            this.addCustomerToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_add;
+            this.addCustomerToolStripMenuItem.Name = "addCustomerToolStripMenuItem";
+            this.addCustomerToolStripMenuItem.Size = new System.Drawing.Size(190, 30);
+            this.addCustomerToolStripMenuItem.Text = "Add User";
+            this.addCustomerToolStripMenuItem.Click += new System.EventHandler(this.addCustomerToolStripMenuItem_Click);
+            // 
+            // editCustomerToolStripMenuItem
+            // 
+            this.editCustomerToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_edit;
+            this.editCustomerToolStripMenuItem.Name = "editCustomerToolStripMenuItem";
+            this.editCustomerToolStripMenuItem.Size = new System.Drawing.Size(190, 30);
+            this.editCustomerToolStripMenuItem.Text = "Edit User";
+            this.editCustomerToolStripMenuItem.Click += new System.EventHandler(this.editCustomerToolStripMenuItem_Click);
+            // 
+            // showDetailsToolStripMenuItem
+            // 
+            this.showDetailsToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_info;
+            this.showDetailsToolStripMenuItem.Name = "showDetailsToolStripMenuItem";
+            this.showDetailsToolStripMenuItem.Size = new System.Drawing.Size(190, 30);
+            this.showDetailsToolStripMenuItem.Text = "Show Details";
+            this.showDetailsToolStripMenuItem.Click += new System.EventHandler(this.showDetailsToolStripMenuItem_Click);
+            // 
+            // sendEmailToolStripMenuItem
+            // 
+            this.sendEmailToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_mail;
+            this.sendEmailToolStripMenuItem.Name = "sendEmailToolStripMenuItem";
+            this.sendEmailToolStripMenuItem.Size = new System.Drawing.Size(190, 30);
+            this.sendEmailToolStripMenuItem.Text = "Send Email";
             // 
             // ListUsersForm
             // 
@@ -308,9 +314,9 @@
             ((System.ComponentModel.ISupportInitialize)(this.dgvListUsers)).EndInit();
             this.pnlHeader.ResumeLayout(false);
             this.pnlHeader.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).EndInit();
             this.pnlContent.ResumeLayout(false);
             this.pnlContent.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).EndInit();
             this.ResumeLayout(false);
 
         }

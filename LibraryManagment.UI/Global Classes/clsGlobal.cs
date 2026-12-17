@@ -12,8 +12,6 @@ namespace LibraryManagment.UI.Global
 {
     public  class clsGlobal
     {
-
-        private static string AppName = "LibraryManagmentSystem";
         public static decimal FeePerDay = 100;
 
         public static UserDTO CurrentUser = null;

@@ -80,6 +80,7 @@
             // 
             // pbIcon
             // 
+            this.pbIcon.Image = global::LibraryManagment.UI.Properties.Resources.icon_edit;
             this.pbIcon.Location = new System.Drawing.Point(10, 7);
             this.pbIcon.Name = "pbIcon";
             this.pbIcon.Size = new System.Drawing.Size(110, 52);

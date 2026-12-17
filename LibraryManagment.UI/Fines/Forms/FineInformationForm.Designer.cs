@@ -50,9 +50,9 @@
             this.label2 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.pnlHeader = new System.Windows.Forms.Panel();
+            this.pbIcon = new System.Windows.Forms.PictureBox();
             this.lblTitle = new System.Windows.Forms.Label();
             this.btnClose = new System.Windows.Forms.Button();
-            this.pbIcon = new System.Windows.Forms.PictureBox();
             this.pnlContent.SuspendLayout();
             this.pnlMainContent.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBookImage)).BeginInit();
@@ -301,6 +301,16 @@
             this.pnlHeader.Size = new System.Drawing.Size(1000, 67);
             this.pnlHeader.TabIndex = 5;
             // 
+            // pbIcon
+            // 
+            this.pbIcon.Image = global::LibraryManagment.UI.Properties.Resources.icon_info;
+            this.pbIcon.Location = new System.Drawing.Point(7, 8);
+            this.pbIcon.Name = "pbIcon";
+            this.pbIcon.Size = new System.Drawing.Size(110, 52);
+            this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbIcon.TabIndex = 31;
+            this.pbIcon.TabStop = false;
+            // 
             // lblTitle
             // 
             this.lblTitle.AutoSize = true;
@@ -326,15 +336,6 @@
             this.btnClose.Text = "Close";
             this.btnClose.UseVisualStyleBackColor = false;
             this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
-            // 
-            // pbIcon
-            // 
-            this.pbIcon.Location = new System.Drawing.Point(7, 8);
-            this.pbIcon.Name = "pbIcon";
-            this.pbIcon.Size = new System.Drawing.Size(110, 52);
-            this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbIcon.TabIndex = 31;
-            this.pbIcon.TabStop = false;
             // 
             // FineInformationForm
             // 

@@ -41,7 +41,6 @@
             this.label4 = new System.Windows.Forms.Label();
             this.pnlContent = new System.Windows.Forms.Panel();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.loanSummeryControl = new LibraryManagment.UI.Loans.Controls.LoanSummeryControl();
             this.btnSave = new System.Windows.Forms.Button();
             this.pnlInput = new System.Windows.Forms.Panel();
             this.lblBookInfo = new System.Windows.Forms.Label();
@@ -50,6 +49,7 @@
             this.dtpDueDate = new System.Windows.Forms.DateTimePicker();
             this.dtpBorrowDate = new System.Windows.Forms.DateTimePicker();
             this.errorProvider = new System.Windows.Forms.ErrorProvider(this.components);
+            this.loanSummeryControl = new LibraryManagment.UI.Loans.Controls.LoanSummeryControl();
             this.pbIcon = new System.Windows.Forms.PictureBox();
             this.pnlHeader.SuspendLayout();
             this.pnlContent.SuspendLayout();
@@ -195,16 +195,6 @@
             this.panel1.Size = new System.Drawing.Size(976, 209);
             this.panel1.TabIndex = 15;
             // 
-            // loanSummeryControl
-            // 
-            this.loanSummeryControl.LoanData = null;
-            this.loanSummeryControl.Location = new System.Drawing.Point(-1, -1);
-            this.loanSummeryControl.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
-            this.loanSummeryControl.Name = "loanSummeryControl";
-            this.loanSummeryControl.Size = new System.Drawing.Size(976, 209);
-            this.loanSummeryControl.TabIndex = 0;
-            this.loanSummeryControl.Visible = false;
-            // 
             // btnSave
             // 
             this.btnSave.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
@@ -292,8 +282,19 @@
             // 
             this.errorProvider.ContainerControl = this;
             // 
+            // loanSummeryControl
+            // 
+            this.loanSummeryControl.LoanData = null;
+            this.loanSummeryControl.Location = new System.Drawing.Point(-1, -1);
+            this.loanSummeryControl.Margin = new System.Windows.Forms.Padding(4);
+            this.loanSummeryControl.Name = "loanSummeryControl";
+            this.loanSummeryControl.Size = new System.Drawing.Size(976, 209);
+            this.loanSummeryControl.TabIndex = 0;
+            this.loanSummeryControl.Visible = false;
+            // 
             // pbIcon
             // 
+            this.pbIcon.Image = global::LibraryManagment.UI.Properties.Resources.icon_edit;
             this.pbIcon.Location = new System.Drawing.Point(11, 7);
             this.pbIcon.Name = "pbIcon";
             this.pbIcon.Size = new System.Drawing.Size(110, 52);

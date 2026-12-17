@@ -76,6 +76,7 @@
             // 
             // pbIcon
             // 
+            this.pbIcon.Image = global::LibraryManagment.UI.Properties.Resources.icon_info;
             this.pbIcon.Location = new System.Drawing.Point(11, 11);
             this.pbIcon.Name = "pbIcon";
             this.pbIcon.Size = new System.Drawing.Size(110, 52);

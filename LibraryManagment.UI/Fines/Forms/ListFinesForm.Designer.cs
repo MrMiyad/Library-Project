@@ -39,15 +39,15 @@
             this.lblTotalRecords = new System.Windows.Forms.Label();
             this.btnClose = new System.Windows.Forms.Button();
             this.pnlHeader = new System.Windows.Forms.Panel();
+            this.pbIcon = new System.Windows.Forms.PictureBox();
             this.lblTitle = new System.Windows.Forms.Label();
             this.pnlContent = new System.Windows.Forms.Panel();
             this.lblNoFines = new System.Windows.Forms.Label();
-            this.pbIcon = new System.Windows.Forms.PictureBox();
             ((System.ComponentModel.ISupportInitialize)(this.dgvFines)).BeginInit();
             this.contextMenuStrip1.SuspendLayout();
             this.pnlHeader.SuspendLayout();
-            this.pnlContent.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).BeginInit();
+            this.pnlContent.SuspendLayout();
             this.SuspendLayout();
             // 
             // button1
@@ -88,10 +88,11 @@
             this.editToolStripMenuItem,
             this.deleteToolStripMenuItem});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(184, 94);
+            this.contextMenuStrip1.Size = new System.Drawing.Size(184, 116);
             // 
             // informationToolStripMenuItem
             // 
+            this.informationToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_info;
             this.informationToolStripMenuItem.Name = "informationToolStripMenuItem";
             this.informationToolStripMenuItem.Size = new System.Drawing.Size(183, 30);
             this.informationToolStripMenuItem.Text = "Information";
@@ -99,6 +100,7 @@
             // 
             // editToolStripMenuItem
             // 
+            this.editToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_edit;
             this.editToolStripMenuItem.Name = "editToolStripMenuItem";
             this.editToolStripMenuItem.Size = new System.Drawing.Size(183, 30);
             this.editToolStripMenuItem.Text = "Edit";
@@ -106,6 +108,7 @@
             // 
             // deleteToolStripMenuItem
             // 
+            this.deleteToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_delete;
             this.deleteToolStripMenuItem.Name = "deleteToolStripMenuItem";
             this.deleteToolStripMenuItem.Size = new System.Drawing.Size(183, 30);
             this.deleteToolStripMenuItem.Text = "Delete";
@@ -159,6 +162,16 @@
             this.pnlHeader.Size = new System.Drawing.Size(1003, 67);
             this.pnlHeader.TabIndex = 4;
             // 
+            // pbIcon
+            // 
+            this.pbIcon.Image = global::LibraryManagment.UI.Properties.Resources.icon_fine;
+            this.pbIcon.Location = new System.Drawing.Point(11, 7);
+            this.pbIcon.Name = "pbIcon";
+            this.pbIcon.Size = new System.Drawing.Size(110, 52);
+            this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbIcon.TabIndex = 4;
+            this.pbIcon.TabStop = false;
+            // 
             // lblTitle
             // 
             this.lblTitle.AutoSize = true;
@@ -191,15 +204,6 @@
             this.lblNoFines.Text = "No Fines Found .";
             this.lblNoFines.Visible = false;
             // 
-            // pbIcon
-            // 
-            this.pbIcon.Location = new System.Drawing.Point(11, 7);
-            this.pbIcon.Name = "pbIcon";
-            this.pbIcon.Size = new System.Drawing.Size(110, 52);
-            this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbIcon.TabIndex = 4;
-            this.pbIcon.TabStop = false;
-            // 
             // ListFinesForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -220,9 +224,9 @@
             this.contextMenuStrip1.ResumeLayout(false);
             this.pnlHeader.ResumeLayout(false);
             this.pnlHeader.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).EndInit();
             this.pnlContent.ResumeLayout(false);
             this.pnlContent.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 

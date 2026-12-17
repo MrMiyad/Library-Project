@@ -71,6 +71,7 @@
             // 
             // pbIcon
             // 
+            this.pbIcon.Image = global::LibraryManagment.UI.Properties.Resources.transaction_history;
             this.pbIcon.Location = new System.Drawing.Point(11, 7);
             this.pbIcon.Name = "pbIcon";
             this.pbIcon.Size = new System.Drawing.Size(110, 52);
@@ -136,22 +137,24 @@
             this.addFineToolStripMenuItem});
             this.contextMenuStrip.Name = "contextMenuStrip";
             this.contextMenuStrip.RenderMode = System.Windows.Forms.ToolStripRenderMode.Professional;
-            this.contextMenuStrip.Size = new System.Drawing.Size(179, 160);
+            this.contextMenuStrip.Size = new System.Drawing.Size(185, 182);
             this.contextMenuStrip.Opening += new System.ComponentModel.CancelEventHandler(this.contextMenuStrip_Opening);
             // 
             // informationToolStripMenuItem
             // 
             this.informationToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
+            this.informationToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_info;
             this.informationToolStripMenuItem.Name = "informationToolStripMenuItem";
-            this.informationToolStripMenuItem.Size = new System.Drawing.Size(178, 30);
+            this.informationToolStripMenuItem.Size = new System.Drawing.Size(184, 30);
             this.informationToolStripMenuItem.Text = "Information";
             this.informationToolStripMenuItem.Click += new System.EventHandler(this.informationToolStripMenuItem_Click);
             // 
             // editToolStripMenuItem
             // 
             this.editToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
+            this.editToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_edit;
             this.editToolStripMenuItem.Name = "editToolStripMenuItem";
-            this.editToolStripMenuItem.Size = new System.Drawing.Size(178, 30);
+            this.editToolStripMenuItem.Size = new System.Drawing.Size(184, 30);
             this.editToolStripMenuItem.Text = "Edit";
             this.editToolStripMenuItem.Click += new System.EventHandler(this.editToolStripMenuItem_Click);
             // 
@@ -163,8 +166,9 @@
             // toolStripSetAsReturned
             // 
             this.toolStripSetAsReturned.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
+            this.toolStripSetAsReturned.Image = global::LibraryManagment.UI.Properties.Resources.icon_return;
             this.toolStripSetAsReturned.Name = "toolStripSetAsReturned";
-            this.toolStripSetAsReturned.Size = new System.Drawing.Size(178, 30);
+            this.toolStripSetAsReturned.Size = new System.Drawing.Size(184, 30);
             this.toolStripSetAsReturned.Text = "Return";
             this.toolStripSetAsReturned.Click += new System.EventHandler(this.toolStripSetAsReturned_Click);
             // 
@@ -174,8 +178,9 @@
             this.emailToCustomerToolStripMenuItem,
             this.lateReturnEmailToolStripMenuItem});
             this.sendEmailToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
+            this.sendEmailToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_mail;
             this.sendEmailToolStripMenuItem.Name = "sendEmailToolStripMenuItem";
-            this.sendEmailToolStripMenuItem.Size = new System.Drawing.Size(178, 30);
+            this.sendEmailToolStripMenuItem.Size = new System.Drawing.Size(184, 30);
             this.sendEmailToolStripMenuItem.Text = "Send";
             // 
             // emailToCustomerToolStripMenuItem
@@ -194,8 +199,9 @@
             // addFineToolStripMenuItem
             // 
             this.addFineToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
+            this.addFineToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_add;
             this.addFineToolStripMenuItem.Name = "addFineToolStripMenuItem";
-            this.addFineToolStripMenuItem.Size = new System.Drawing.Size(178, 30);
+            this.addFineToolStripMenuItem.Size = new System.Drawing.Size(184, 30);
             this.addFineToolStripMenuItem.Text = "Add Fine";
             this.addFineToolStripMenuItem.Click += new System.EventHandler(this.addFineToolStripMenuItem_Click);
             // 
