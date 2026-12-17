@@ -147,12 +147,6 @@
     <Compile Include="Customers\Forms\ListCustomersForm.Designer.cs">
       <DependentUpon>ListCustomersForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Fines\Controls\FineInfoControl.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="Fines\Controls\FineInfoControl.Designer.cs">
-      <DependentUpon>FineInfoControl.cs</DependentUpon>
-    </Compile>
     <Compile Include="Fines\Forms\FineEditorForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -328,9 +322,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Customers\Forms\ListCustomersForm.resx">
       <DependentUpon>ListCustomersForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Fines\Controls\FineInfoControl.resx">
-      <DependentUpon>FineInfoControl.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Loans\Controls\LoanSummeryControl.resx">
       <DependentUpon>LoanSummeryControl.cs</DependentUpon>
