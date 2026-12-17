@@ -1,4 +1,5 @@
-﻿using System;
+﻿using LibraryManagment.UI.Global;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -17,6 +18,8 @@ namespace LibraryManagment.UI.Users.Forms
         {
             InitializeComponent();
             this.userID = userID;
+            var headerMovementHelper = new HeaderMovmentHelper(this);
+            pnlHeader.MouseDown += headerMovementHelper.pnlContent_MouseDown;
         }
 
         private void btnLogin_Click(object sender, EventArgs e)

@@ -41,38 +41,44 @@
             this.editCustomerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.addCustomerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
             this.dgvListUsers = new System.Windows.Forms.DataGridView();
             this.btnLogin = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
             this.lbFilterby = new System.Windows.Forms.Label();
-            this.panel1 = new System.Windows.Forms.Panel();
+            this.pnlHeader = new System.Windows.Forms.Panel();
+            this.pbIcon = new System.Windows.Forms.PictureBox();
+            this.pnlContent = new System.Windows.Forms.Panel();
             this.contextMenuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvListUsers)).BeginInit();
-            this.panel1.SuspendLayout();
+            this.pnlHeader.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).BeginInit();
+            this.pnlContent.SuspendLayout();
             this.SuspendLayout();
             // 
             // cbIsActive
             // 
             this.cbIsActive.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cbIsActive.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cbIsActive.FormattingEnabled = true;
             this.cbIsActive.Items.AddRange(new object[] {
             "All",
             "Yes",
             "No"});
-            this.cbIsActive.Location = new System.Drawing.Point(316, 154);
+            this.cbIsActive.Location = new System.Drawing.Point(222, 101);
             this.cbIsActive.Margin = new System.Windows.Forms.Padding(2);
             this.cbIsActive.Name = "cbIsActive";
-            this.cbIsActive.Size = new System.Drawing.Size(112, 24);
+            this.cbIsActive.Size = new System.Drawing.Size(118, 28);
             this.cbIsActive.TabIndex = 52;
             this.cbIsActive.SelectedIndexChanged += new System.EventHandler(this.cbIsActive_SelectedIndexChanged);
             // 
             // txtFilter
             // 
-            this.txtFilter.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F);
-            this.txtFilter.Location = new System.Drawing.Point(316, 153);
+            this.txtFilter.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.txtFilter.Location = new System.Drawing.Point(222, 101);
             this.txtFilter.Margin = new System.Windows.Forms.Padding(2);
             this.txtFilter.Name = "txtFilter";
-            this.txtFilter.Size = new System.Drawing.Size(213, 24);
+            this.txtFilter.Size = new System.Drawing.Size(226, 26);
             this.txtFilter.TabIndex = 51;
             this.txtFilter.Visible = false;
             this.txtFilter.TextChanged += new System.EventHandler(this.txtFilter_TextChanged);
@@ -80,49 +86,53 @@
             // cbFilter
             // 
             this.cbFilter.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cbFilter.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.cbFilter.FormattingEnabled = true;
             this.cbFilter.Items.AddRange(new object[] {
             "None",
             "Full Name",
             "User Name",
             "Is Active"});
-            this.cbFilter.Location = new System.Drawing.Point(121, 154);
+            this.cbFilter.Location = new System.Drawing.Point(90, 101);
             this.cbFilter.Margin = new System.Windows.Forms.Padding(2);
             this.cbFilter.Name = "cbFilter";
-            this.cbFilter.Size = new System.Drawing.Size(170, 24);
+            this.cbFilter.Size = new System.Drawing.Size(128, 28);
             this.cbFilter.TabIndex = 50;
             this.cbFilter.SelectedIndexChanged += new System.EventHandler(this.cbFilter_SelectedIndexChanged);
             // 
             // lRecordUsers
             // 
             this.lRecordUsers.AutoSize = true;
-            this.lRecordUsers.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F);
-            this.lRecordUsers.Location = new System.Drawing.Point(146, 517);
+            this.lRecordUsers.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lRecordUsers.Location = new System.Drawing.Point(168, 566);
+            this.lRecordUsers.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lRecordUsers.Name = "lRecordUsers";
-            this.lRecordUsers.Size = new System.Drawing.Size(26, 29);
+            this.lRecordUsers.Size = new System.Drawing.Size(22, 25);
             this.lRecordUsers.TabIndex = 48;
             this.lRecordUsers.Text = "0";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F);
-            this.label2.Location = new System.Drawing.Point(29, 517);
+            this.label2.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Location = new System.Drawing.Point(13, 566);
+            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(111, 29);
+            this.label2.Size = new System.Drawing.Size(132, 25);
             this.label2.TabIndex = 47;
-            this.label2.Text = "#Record:";
+            this.label2.Text = "Total Records :";
             // 
             // btnAddUser
             // 
-            this.btnAddUser.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(0)))));
+            this.btnAddUser.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this.btnAddUser.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnAddUser.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnAddUser.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnAddUser.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.btnAddUser.Location = new System.Drawing.Point(826, 141);
+            this.btnAddUser.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
+            this.btnAddUser.ForeColor = System.Drawing.Color.White;
+            this.btnAddUser.Location = new System.Drawing.Point(797, 82);
             this.btnAddUser.Margin = new System.Windows.Forms.Padding(2);
             this.btnAddUser.Name = "btnAddUser";
-            this.btnAddUser.Size = new System.Drawing.Size(143, 41);
+            this.btnAddUser.Size = new System.Drawing.Size(191, 45);
             this.btnAddUser.TabIndex = 46;
             this.btnAddUser.Text = "Add";
             this.btnAddUser.UseVisualStyleBackColor = false;
@@ -131,50 +141,56 @@
             // sendEmailToolStripMenuItem
             // 
             this.sendEmailToolStripMenuItem.Name = "sendEmailToolStripMenuItem";
-            this.sendEmailToolStripMenuItem.Size = new System.Drawing.Size(196, 32);
+            this.sendEmailToolStripMenuItem.Size = new System.Drawing.Size(186, 30);
             this.sendEmailToolStripMenuItem.Text = "Send Email";
             // 
             // showDetailsToolStripMenuItem
             // 
             this.showDetailsToolStripMenuItem.Name = "showDetailsToolStripMenuItem";
-            this.showDetailsToolStripMenuItem.Size = new System.Drawing.Size(196, 32);
+            this.showDetailsToolStripMenuItem.Size = new System.Drawing.Size(186, 30);
             this.showDetailsToolStripMenuItem.Text = "Show Details";
             this.showDetailsToolStripMenuItem.Click += new System.EventHandler(this.showDetailsToolStripMenuItem_Click);
             // 
             // IsActiveToolStripMenuItem
             // 
             this.IsActiveToolStripMenuItem.Name = "IsActiveToolStripMenuItem";
-            this.IsActiveToolStripMenuItem.Size = new System.Drawing.Size(196, 32);
+            this.IsActiveToolStripMenuItem.Size = new System.Drawing.Size(186, 30);
             this.IsActiveToolStripMenuItem.Text = "Active User";
             this.IsActiveToolStripMenuItem.Click += new System.EventHandler(this.IsActiveToolStripMenuItem_Click);
             // 
             // editCustomerToolStripMenuItem
             // 
             this.editCustomerToolStripMenuItem.Name = "editCustomerToolStripMenuItem";
-            this.editCustomerToolStripMenuItem.Size = new System.Drawing.Size(196, 32);
+            this.editCustomerToolStripMenuItem.Size = new System.Drawing.Size(186, 30);
             this.editCustomerToolStripMenuItem.Text = "Edit User";
             this.editCustomerToolStripMenuItem.Click += new System.EventHandler(this.editCustomerToolStripMenuItem_Click);
             // 
             // addCustomerToolStripMenuItem
             // 
             this.addCustomerToolStripMenuItem.Name = "addCustomerToolStripMenuItem";
-            this.addCustomerToolStripMenuItem.Size = new System.Drawing.Size(196, 32);
+            this.addCustomerToolStripMenuItem.Size = new System.Drawing.Size(186, 30);
             this.addCustomerToolStripMenuItem.Text = "Add User";
             this.addCustomerToolStripMenuItem.Click += new System.EventHandler(this.addCustomerToolStripMenuItem_Click);
             // 
             // contextMenuStrip1
             // 
-            this.contextMenuStrip1.Font = new System.Drawing.Font("Segoe UI", 12F);
+            this.contextMenuStrip1.Font = new System.Drawing.Font("Segoe UI", 13F);
             this.contextMenuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.contextMenuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.addCustomerToolStripMenuItem,
             this.editCustomerToolStripMenuItem,
             this.IsActiveToolStripMenuItem,
+            this.toolStripSeparator1,
             this.showDetailsToolStripMenuItem,
             this.sendEmailToolStripMenuItem});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(197, 164);
+            this.contextMenuStrip1.Size = new System.Drawing.Size(187, 160);
             this.contextMenuStrip1.Opening += new System.ComponentModel.CancelEventHandler(this.contextMenuStrip1_Opening);
+            // 
+            // toolStripSeparator1
+            // 
+            this.toolStripSeparator1.Name = "toolStripSeparator1";
+            this.toolStripSeparator1.Size = new System.Drawing.Size(183, 6);
             // 
             // dgvListUsers
             // 
@@ -183,7 +199,7 @@
             this.dgvListUsers.BackgroundColor = System.Drawing.Color.White;
             this.dgvListUsers.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.dgvListUsers.ContextMenuStrip = this.contextMenuStrip1;
-            this.dgvListUsers.Location = new System.Drawing.Point(11, 192);
+            this.dgvListUsers.Location = new System.Drawing.Point(7, 133);
             this.dgvListUsers.Margin = new System.Windows.Forms.Padding(2);
             this.dgvListUsers.MultiSelect = false;
             this.dgvListUsers.Name = "dgvListUsers";
@@ -191,83 +207,111 @@
             this.dgvListUsers.RowHeadersWidth = 51;
             this.dgvListUsers.RowTemplate.Height = 24;
             this.dgvListUsers.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvListUsers.Size = new System.Drawing.Size(970, 308);
+            this.dgvListUsers.Size = new System.Drawing.Size(981, 431);
             this.dgvListUsers.TabIndex = 45;
             // 
             // btnLogin
             // 
-            this.btnLogin.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(192)))), ((int)(((byte)(0)))));
+            this.btnLogin.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
+            this.btnLogin.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnLogin.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnLogin.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLogin.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.btnLogin.Location = new System.Drawing.Point(803, 517);
+            this.btnLogin.ForeColor = System.Drawing.Color.White;
+            this.btnLogin.Location = new System.Drawing.Point(899, 7);
             this.btnLogin.Margin = new System.Windows.Forms.Padding(2);
             this.btnLogin.Name = "btnLogin";
-            this.btnLogin.Size = new System.Drawing.Size(166, 41);
+            this.btnLogin.Size = new System.Drawing.Size(89, 52);
             this.btnLogin.TabIndex = 43;
-            this.btnLogin.Text = "Exit";
+            this.btnLogin.Text = "Close";
             this.btnLogin.UseVisualStyleBackColor = false;
             this.btnLogin.Click += new System.EventHandler(this.btnLogin_Click);
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 25.8F);
-            this.label1.Location = new System.Drawing.Point(397, 37);
+            this.label1.Font = new System.Drawing.Font("Segoe UI Semibold", 29.25F, System.Drawing.FontStyle.Bold);
+            this.label1.ForeColor = System.Drawing.Color.White;
+            this.label1.Location = new System.Drawing.Point(122, 8);
+            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(225, 51);
+            this.label1.Size = new System.Drawing.Size(200, 52);
             this.label1.TabIndex = 32;
             this.label1.Text = "List Users ";
             // 
             // lbFilterby
             // 
             this.lbFilterby.AutoSize = true;
-            this.lbFilterby.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbFilterby.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbFilterby.ForeColor = System.Drawing.Color.Black;
-            this.lbFilterby.Location = new System.Drawing.Point(14, 153);
+            this.lbFilterby.Location = new System.Drawing.Point(13, 108);
+            this.lbFilterby.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lbFilterby.Name = "lbFilterby";
-            this.lbFilterby.Size = new System.Drawing.Size(96, 25);
+            this.lbFilterby.Size = new System.Drawing.Size(73, 21);
             this.lbFilterby.TabIndex = 49;
             this.lbFilterby.Text = "Filter by:";
             // 
-            // panel1
+            // pnlHeader
             // 
-            this.panel1.BackColor = System.Drawing.Color.Lime;
-            this.panel1.Controls.Add(this.label1);
-            this.panel1.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel1.Location = new System.Drawing.Point(0, 0);
-            this.panel1.Margin = new System.Windows.Forms.Padding(2);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(997, 108);
-            this.panel1.TabIndex = 44;
+            this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
+            this.pnlHeader.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlHeader.Controls.Add(this.pbIcon);
+            this.pnlHeader.Controls.Add(this.label1);
+            this.pnlHeader.Controls.Add(this.btnLogin);
+            this.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlHeader.Location = new System.Drawing.Point(0, 0);
+            this.pnlHeader.Margin = new System.Windows.Forms.Padding(2);
+            this.pnlHeader.Name = "pnlHeader";
+            this.pnlHeader.Size = new System.Drawing.Size(1000, 68);
+            this.pnlHeader.TabIndex = 44;
+            // 
+            // pbIcon
+            // 
+            this.pbIcon.Location = new System.Drawing.Point(7, 7);
+            this.pbIcon.Name = "pbIcon";
+            this.pbIcon.Size = new System.Drawing.Size(110, 52);
+            this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbIcon.TabIndex = 44;
+            this.pbIcon.TabStop = false;
+            // 
+            // pnlContent
+            // 
+            this.pnlContent.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlContent.Controls.Add(this.cbIsActive);
+            this.pnlContent.Controls.Add(this.label2);
+            this.pnlContent.Controls.Add(this.cbFilter);
+            this.pnlContent.Controls.Add(this.txtFilter);
+            this.pnlContent.Controls.Add(this.lbFilterby);
+            this.pnlContent.Controls.Add(this.lRecordUsers);
+            this.pnlContent.Controls.Add(this.dgvListUsers);
+            this.pnlContent.Controls.Add(this.btnAddUser);
+            this.pnlContent.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlContent.Location = new System.Drawing.Point(0, 0);
+            this.pnlContent.Name = "pnlContent";
+            this.pnlContent.Size = new System.Drawing.Size(1000, 600);
+            this.pnlContent.TabIndex = 54;
             // 
             // ListUsersForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(997, 570);
-            this.Controls.Add(this.cbIsActive);
-            this.Controls.Add(this.txtFilter);
-            this.Controls.Add(this.cbFilter);
-            this.Controls.Add(this.lRecordUsers);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.btnAddUser);
-            this.Controls.Add(this.dgvListUsers);
-            this.Controls.Add(this.btnLogin);
-            this.Controls.Add(this.lbFilterby);
-            this.Controls.Add(this.panel1);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
+            this.ClientSize = new System.Drawing.Size(1000, 600);
+            this.Controls.Add(this.pnlHeader);
+            this.Controls.Add(this.pnlContent);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "ListUsersForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "List Users";
             this.Load += new System.EventHandler(this.ListUsersForm_Load);
             this.contextMenuStrip1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvListUsers)).EndInit();
-            this.panel1.ResumeLayout(false);
-            this.panel1.PerformLayout();
+            this.pnlHeader.ResumeLayout(false);
+            this.pnlHeader.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).EndInit();
+            this.pnlContent.ResumeLayout(false);
+            this.pnlContent.PerformLayout();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
@@ -289,6 +333,9 @@
         private System.Windows.Forms.Button btnLogin;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label lbFilterby;
-        private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.Panel pnlHeader;
+        private System.Windows.Forms.Panel pnlContent;
+        private System.Windows.Forms.PictureBox pbIcon;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator1;
     }
 }

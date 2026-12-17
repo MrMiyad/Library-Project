@@ -24,6 +24,8 @@ namespace LibraryManagment.UI.Users.Forms
         {
             InitializeComponent();
             _userID = userID;
+            var headerMovementHelper=new HeaderMovmentHelper(this);
+            pnlHeader.MouseDown += headerMovementHelper.pnlContent_MouseDown;
         }
 
         private void btnLogin_Click(object sender, EventArgs e)

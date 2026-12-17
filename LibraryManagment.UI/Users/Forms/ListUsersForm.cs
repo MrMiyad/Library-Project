@@ -1,5 +1,7 @@
 ﻿using LibraryManagment.BLL;
 using LibraryManagment.DTO;
+using LibraryManagment.UI.Global;
+using LibraryManagment.UI.Global_Classes;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -18,6 +20,8 @@ namespace LibraryManagment.UI.Users.Forms
         public ListUsersForm()
         {
             InitializeComponent();
+            var headerMovementHelper = new HeaderMovmentHelper(this);
+            pnlHeader.MouseDown += headerMovementHelper.pnlContent_MouseDown;
         }
 
         private void btnLogin_Click(object sender, EventArgs e)
@@ -54,6 +58,7 @@ namespace LibraryManagment.UI.Users.Forms
 
                 dgvListUsers.Columns[4].HeaderText = "Status";
                 dgvListUsers.Columns[4].Width = 90;
+                clsStyle.StyleDataGridView(dgvListUsers);
 
             }
 

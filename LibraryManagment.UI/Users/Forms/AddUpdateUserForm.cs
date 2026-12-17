@@ -31,6 +31,7 @@ namespace LibraryManagment.UI.Users.Forms
             InitializeComponent();
             this.userID = userID;
             _Mode = enMode.Update;
+        
         }
 
         private void btnCancel_Click(object sender, EventArgs e)
@@ -72,6 +73,9 @@ namespace LibraryManagment.UI.Users.Forms
 
         private void AddUpdateUserForm_Load(object sender, EventArgs e)
         {
+            var headerMovementHelper = new HeaderMovmentHelper(this);
+            pnlHeader.MouseDown += headerMovementHelper.pnlContent_MouseDown;
+
             cbRole.SelectedIndex = 0;
             if(_Mode == enMode.AddNew)
             {
