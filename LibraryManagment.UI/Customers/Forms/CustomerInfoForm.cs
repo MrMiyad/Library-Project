@@ -1,5 +1,6 @@
 ﻿using LibraryManagment.DTO;
 using LibraryManagment.UI.Customers.Controls;
+using LibraryManagment.UI.Global;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -19,6 +20,8 @@ namespace LibraryManagment.UI.Customers.Forms
         {
             InitializeComponent();
             this.customerID = customerID;
+            var headerMovementHelper = new HeaderMovmentHelper(this);
+            pnlHeader.MouseDown += headerMovementHelper.pnlContent_MouseDown;
         }
 
         private void CustomerInfoForm_Load(object sender, EventArgs e)

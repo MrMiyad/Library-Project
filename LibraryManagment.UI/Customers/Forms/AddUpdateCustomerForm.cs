@@ -1,5 +1,6 @@
 ﻿using LibraryManagment.BLL;
 using LibraryManagment.DTO;
+using LibraryManagment.UI.Global;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -46,6 +47,8 @@ namespace LibraryManagment.UI.Customers.Forms
 
         private void LoadInfo()
         {
+           
+
             lTitle.Text = "Update Customer";
 
             customer = CustomerService.GetCustomerByID(_CustomerID.Value);
@@ -59,6 +62,9 @@ namespace LibraryManagment.UI.Customers.Forms
         }
         private void AddUpdateCustomerForm_Load(object sender, EventArgs e)
         {
+            var headerMovementHelper = new HeaderMovmentHelper(this);
+            pnlHeader.MouseDown += headerMovementHelper.pnlContent_MouseDown;
+
             lTitle.Text = "Add New Customer";
             
             if (_Mode == enMode.Update) 

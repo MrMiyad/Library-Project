@@ -40,9 +40,11 @@
             this.gbLoanHistory.Controls.Add(this.lblRecords);
             this.gbLoanHistory.Controls.Add(this.dgvLoansHistory);
             this.gbLoanHistory.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.8F);
-            this.gbLoanHistory.Location = new System.Drawing.Point(3, 3);
+            this.gbLoanHistory.Location = new System.Drawing.Point(2, 2);
+            this.gbLoanHistory.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.gbLoanHistory.Name = "gbLoanHistory";
-            this.gbLoanHistory.Size = new System.Drawing.Size(1061, 264);
+            this.gbLoanHistory.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.gbLoanHistory.Size = new System.Drawing.Size(920, 239);
             this.gbLoanHistory.TabIndex = 0;
             this.gbLoanHistory.TabStop = false;
             this.gbLoanHistory.Text = "Loans History";
@@ -51,9 +53,10 @@
             // 
             this.lblRecords.AutoSize = true;
             this.lblRecords.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblRecords.Location = new System.Drawing.Point(28, 233);
+            this.lblRecords.Location = new System.Drawing.Point(29, 220);
+            this.lblRecords.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblRecords.Name = "lblRecords";
-            this.lblRecords.Size = new System.Drawing.Size(39, 20);
+            this.lblRecords.Size = new System.Drawing.Size(35, 17);
             this.lblRecords.TabIndex = 38;
             this.lblRecords.Text = "???";
             // 
@@ -63,25 +66,26 @@
             this.dgvLoansHistory.AllowUserToDeleteRows = false;
             this.dgvLoansHistory.BackgroundColor = System.Drawing.Color.White;
             this.dgvLoansHistory.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvLoansHistory.Location = new System.Drawing.Point(17, 34);
-            this.dgvLoansHistory.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.dgvLoansHistory.Location = new System.Drawing.Point(13, 28);
+            this.dgvLoansHistory.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.dgvLoansHistory.MultiSelect = false;
             this.dgvLoansHistory.Name = "dgvLoansHistory";
             this.dgvLoansHistory.ReadOnly = true;
             this.dgvLoansHistory.RowHeadersWidth = 51;
             this.dgvLoansHistory.RowTemplate.Height = 24;
             this.dgvLoansHistory.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dgvLoansHistory.Size = new System.Drawing.Size(1038, 188);
+            this.dgvLoansHistory.Size = new System.Drawing.Size(903, 192);
             this.dgvLoansHistory.TabIndex = 36;
             // 
-            // usLoanHistory
+            // LoanHistoryControl
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.Controls.Add(this.gbLoanHistory);
-            this.Name = "usLoanHistory";
-            this.Size = new System.Drawing.Size(1067, 278);
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Name = "LoanHistoryControl";
+            this.Size = new System.Drawing.Size(924, 243);
             this.gbLoanHistory.ResumeLayout(false);
             this.gbLoanHistory.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvLoansHistory)).EndInit();
