@@ -63,7 +63,7 @@
             this.pnlHeader.Location = new System.Drawing.Point(0, 0);
             this.pnlHeader.Margin = new System.Windows.Forms.Padding(4);
             this.pnlHeader.Name = "pnlHeader";
-            this.pnlHeader.Size = new System.Drawing.Size(1000, 77);
+            this.pnlHeader.Size = new System.Drawing.Size(1000, 75);
             this.pnlHeader.TabIndex = 32;
             // 
             // pictureBox1

@@ -1,4 +1,5 @@
-﻿using System;
+﻿using LibraryManagment.UI.Global;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -15,6 +16,8 @@ namespace LibraryManagment.UI.settings
         public AboutForm()
         {
             InitializeComponent();
+            HeaderMovmentHelper MovementHelper = new HeaderMovmentHelper(this);
+            pnlHeader.MouseDown += MovementHelper.pnlContent_MouseDown;
         }
 
         private void btnOK_Click(object sender, EventArgs e)

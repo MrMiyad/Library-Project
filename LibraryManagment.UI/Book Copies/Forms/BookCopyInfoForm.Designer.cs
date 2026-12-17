@@ -45,7 +45,7 @@
             this.btnCancel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnCancel.Font = new System.Drawing.Font("Segoe UI Semibold", 13.25F, System.Drawing.FontStyle.Bold);
             this.btnCancel.ForeColor = System.Drawing.Color.White;
-            this.btnCancel.Location = new System.Drawing.Point(895, 11);
+            this.btnCancel.Location = new System.Drawing.Point(894, 13);
             this.btnCancel.Margin = new System.Windows.Forms.Padding(2);
             this.btnCancel.Name = "btnCancel";
             this.btnCancel.Size = new System.Drawing.Size(94, 47);
@@ -59,7 +59,7 @@
             this.label1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.label1.Font = new System.Drawing.Font("Segoe UI Semibold", 29.25F, System.Drawing.FontStyle.Bold);
             this.label1.ForeColor = System.Drawing.Color.White;
-            this.label1.Location = new System.Drawing.Point(127, 3);
+            this.label1.Location = new System.Drawing.Point(127, 8);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(236, 57);
             this.label1.TabIndex = 40;
@@ -76,7 +76,7 @@
             this.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnlHeader.Location = new System.Drawing.Point(0, 0);
             this.pnlHeader.Name = "pnlHeader";
-            this.pnlHeader.Size = new System.Drawing.Size(1000, 68);
+            this.pnlHeader.Size = new System.Drawing.Size(1000, 75);
             this.pnlHeader.TabIndex = 41;
             // 
             // pictureBox1

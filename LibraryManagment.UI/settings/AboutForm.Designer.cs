@@ -6,11 +6,8 @@ namespace LibraryManagment.UI.settings
         private System.ComponentModel.IContainer components = null;
 
         private System.Windows.Forms.Panel pnlHeader;
-        private System.Windows.Forms.Panel pnlLogo;
         private System.Windows.Forms.Panel pnlSeparator;
         private System.Windows.Forms.Panel pnlDevelopers;
-
-        private System.Windows.Forms.Label lblLogo;
         private System.Windows.Forms.Label lblTitle;
         private System.Windows.Forms.Label lblVersionTitle;
         private System.Windows.Forms.Label lblVersion;
@@ -43,8 +40,6 @@ namespace LibraryManagment.UI.settings
         private void InitializeComponent()
         {
             this.pnlHeader = new System.Windows.Forms.Panel();
-            this.pnlLogo = new System.Windows.Forms.Panel();
-            this.lblLogo = new System.Windows.Forms.Label();
             this.lblTitle = new System.Windows.Forms.Label();
             this.pnlSeparator = new System.Windows.Forms.Panel();
             this.pnlDevelopers = new System.Windows.Forms.Panel();
@@ -62,63 +57,47 @@ namespace LibraryManagment.UI.settings
             this.lblDescription = new System.Windows.Forms.Label();
             this.lblCopyright = new System.Windows.Forms.Label();
             this.btnOK = new System.Windows.Forms.Button();
+            this.pnlContent = new System.Windows.Forms.Panel();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.pnlHeader.SuspendLayout();
-            this.pnlLogo.SuspendLayout();
             this.pnlDevelopers.SuspendLayout();
+            this.pnlContent.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // pnlHeader
             // 
-            this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(230)))), ((int)(((byte)(240)))), ((int)(((byte)(255)))));
-            this.pnlHeader.Controls.Add(this.pnlLogo);
+            this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
+            this.pnlHeader.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlHeader.Controls.Add(this.pictureBox1);
             this.pnlHeader.Controls.Add(this.lblTitle);
+            this.pnlHeader.Controls.Add(this.btnOK);
+            this.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnlHeader.Location = new System.Drawing.Point(0, 0);
-            this.pnlHeader.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.pnlHeader.Margin = new System.Windows.Forms.Padding(2);
             this.pnlHeader.Name = "pnlHeader";
-            this.pnlHeader.Size = new System.Drawing.Size(638, 69);
+            this.pnlHeader.Size = new System.Drawing.Size(1000, 69);
             this.pnlHeader.TabIndex = 0;
-            // 
-            // pnlLogo
-            // 
-            this.pnlLogo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(90)))), ((int)(((byte)(160)))));
-            this.pnlLogo.Controls.Add(this.lblLogo);
-            this.pnlLogo.Location = new System.Drawing.Point(22, 12);
-            this.pnlLogo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
-            this.pnlLogo.Name = "pnlLogo";
-            this.pnlLogo.Size = new System.Drawing.Size(41, 45);
-            this.pnlLogo.TabIndex = 0;
-            // 
-            // lblLogo
-            // 
-            this.lblLogo.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.lblLogo.Font = new System.Drawing.Font("Segoe UI", 13F, System.Drawing.FontStyle.Bold);
-            this.lblLogo.ForeColor = System.Drawing.Color.White;
-            this.lblLogo.Location = new System.Drawing.Point(0, 0);
-            this.lblLogo.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
-            this.lblLogo.Name = "lblLogo";
-            this.lblLogo.Size = new System.Drawing.Size(41, 45);
-            this.lblLogo.TabIndex = 0;
-            this.lblLogo.Text = "LMS";
-            this.lblLogo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // lblTitle
             // 
+            this.lblTitle.BackColor = System.Drawing.Color.Transparent;
             this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold);
-            this.lblTitle.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(25)))), ((int)(((byte)(55)))), ((int)(((byte)(100)))));
-            this.lblTitle.Location = new System.Drawing.Point(79, 12);
+            this.lblTitle.ForeColor = System.Drawing.Color.White;
+            this.lblTitle.Location = new System.Drawing.Point(137, 13);
             this.lblTitle.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(525, 28);
+            this.lblTitle.Size = new System.Drawing.Size(455, 41);
             this.lblTitle.TabIndex = 1;
             this.lblTitle.Text = "About Library Management System";
             // 
             // pnlSeparator
             // 
             this.pnlSeparator.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(230)))), ((int)(((byte)(240)))));
-            this.pnlSeparator.Location = new System.Drawing.Point(30, 223);
-            this.pnlSeparator.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.pnlSeparator.Location = new System.Drawing.Point(54, 288);
+            this.pnlSeparator.Margin = new System.Windows.Forms.Padding(2);
             this.pnlSeparator.Name = "pnlSeparator";
-            this.pnlSeparator.Size = new System.Drawing.Size(578, 2);
+            this.pnlSeparator.Size = new System.Drawing.Size(888, 10);
             this.pnlSeparator.TabIndex = 7;
             // 
             // pnlDevelopers
@@ -130,10 +109,10 @@ namespace LibraryManagment.UI.settings
             this.pnlDevelopers.Controls.Add(this.lblDeveloper3);
             this.pnlDevelopers.Controls.Add(this.lblDeveloper4);
             this.pnlDevelopers.Controls.Add(this.lblDeveloper5);
-            this.pnlDevelopers.Location = new System.Drawing.Point(30, 244);
-            this.pnlDevelopers.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.pnlDevelopers.Location = new System.Drawing.Point(53, 343);
+            this.pnlDevelopers.Margin = new System.Windows.Forms.Padding(2);
             this.pnlDevelopers.Name = "pnlDevelopers";
-            this.pnlDevelopers.Size = new System.Drawing.Size(578, 175);
+            this.pnlDevelopers.Size = new System.Drawing.Size(889, 175);
             this.pnlDevelopers.TabIndex = 8;
             // 
             // lblDevelopersTitle
@@ -155,7 +134,7 @@ namespace LibraryManagment.UI.settings
             this.lblDeveloper1.Name = "lblDeveloper1";
             this.lblDeveloper1.Size = new System.Drawing.Size(240, 20);
             this.lblDeveloper1.TabIndex = 1;
-            this.lblDeveloper1.Text = "01.  Omar Sami";
+            this.lblDeveloper1.Text = "01-  Omar Sami";
             // 
             // lblDeveloper2
             // 
@@ -165,7 +144,7 @@ namespace LibraryManagment.UI.settings
             this.lblDeveloper2.Name = "lblDeveloper2";
             this.lblDeveloper2.Size = new System.Drawing.Size(240, 20);
             this.lblDeveloper2.TabIndex = 2;
-            this.lblDeveloper2.Text = "02.  Miyad Ayad";
+            this.lblDeveloper2.Text = "02-  Miyad Ayad";
             // 
             // lblDeveloper3
             // 
@@ -175,7 +154,7 @@ namespace LibraryManagment.UI.settings
             this.lblDeveloper3.Name = "lblDeveloper3";
             this.lblDeveloper3.Size = new System.Drawing.Size(240, 20);
             this.lblDeveloper3.TabIndex = 3;
-            this.lblDeveloper3.Text = "03.  Amar Samir";
+            this.lblDeveloper3.Text = "03- Ammar Samir";
             // 
             // lblDeveloper4
             // 
@@ -185,7 +164,7 @@ namespace LibraryManagment.UI.settings
             this.lblDeveloper4.Name = "lblDeveloper4";
             this.lblDeveloper4.Size = new System.Drawing.Size(226, 20);
             this.lblDeveloper4.TabIndex = 4;
-            this.lblDeveloper4.Text = "04.  Anas Mofed";
+            this.lblDeveloper4.Text = "04-  Anas Mofed";
             // 
             // lblDeveloper5
             // 
@@ -195,12 +174,12 @@ namespace LibraryManagment.UI.settings
             this.lblDeveloper5.Name = "lblDeveloper5";
             this.lblDeveloper5.Size = new System.Drawing.Size(240, 20);
             this.lblDeveloper5.TabIndex = 5;
-            this.lblDeveloper5.Text = "05.  Mostafa Jamal";
+            this.lblDeveloper5.Text = "05-  Mostafa Jamal";
             // 
             // lblVersionTitle
             // 
             this.lblVersionTitle.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
-            this.lblVersionTitle.Location = new System.Drawing.Point(49, 93);
+            this.lblVersionTitle.Location = new System.Drawing.Point(78, 133);
             this.lblVersionTitle.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblVersionTitle.Name = "lblVersionTitle";
             this.lblVersionTitle.Size = new System.Drawing.Size(105, 24);
@@ -210,7 +189,7 @@ namespace LibraryManagment.UI.settings
             // lblVersion
             // 
             this.lblVersion.Font = new System.Drawing.Font("Segoe UI", 11F);
-            this.lblVersion.Location = new System.Drawing.Point(158, 93);
+            this.lblVersion.Location = new System.Drawing.Point(187, 133);
             this.lblVersion.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblVersion.Name = "lblVersion";
             this.lblVersion.Size = new System.Drawing.Size(188, 24);
@@ -220,7 +199,7 @@ namespace LibraryManagment.UI.settings
             // lblReleaseTitle
             // 
             this.lblReleaseTitle.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
-            this.lblReleaseTitle.Location = new System.Drawing.Point(49, 126);
+            this.lblReleaseTitle.Location = new System.Drawing.Point(78, 166);
             this.lblReleaseTitle.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblReleaseTitle.Name = "lblReleaseTitle";
             this.lblReleaseTitle.Size = new System.Drawing.Size(105, 24);
@@ -230,17 +209,17 @@ namespace LibraryManagment.UI.settings
             // lblReleaseDate
             // 
             this.lblReleaseDate.Font = new System.Drawing.Font("Segoe UI", 11F);
-            this.lblReleaseDate.Location = new System.Drawing.Point(158, 126);
+            this.lblReleaseDate.Location = new System.Drawing.Point(187, 166);
             this.lblReleaseDate.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblReleaseDate.Name = "lblReleaseDate";
             this.lblReleaseDate.Size = new System.Drawing.Size(225, 24);
             this.lblReleaseDate.TabIndex = 4;
-            this.lblReleaseDate.Text = "November 2026";
+            this.lblReleaseDate.Text = "December 2026";
             // 
             // lblDescriptionTitle
             // 
             this.lblDescriptionTitle.Font = new System.Drawing.Font("Segoe UI", 11F, System.Drawing.FontStyle.Bold);
-            this.lblDescriptionTitle.Location = new System.Drawing.Point(49, 158);
+            this.lblDescriptionTitle.Location = new System.Drawing.Point(78, 198);
             this.lblDescriptionTitle.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblDescriptionTitle.Name = "lblDescriptionTitle";
             this.lblDescriptionTitle.Size = new System.Drawing.Size(105, 24);
@@ -251,7 +230,7 @@ namespace LibraryManagment.UI.settings
             // 
             this.lblDescription.Font = new System.Drawing.Font("Segoe UI", 10F);
             this.lblDescription.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(80)))), ((int)(((byte)(80)))), ((int)(((byte)(80)))));
-            this.lblDescription.Location = new System.Drawing.Point(158, 158);
+            this.lblDescription.Location = new System.Drawing.Point(187, 198);
             this.lblDescription.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblDescription.Name = "lblDescription";
             this.lblDescription.Size = new System.Drawing.Size(428, 53);
@@ -263,7 +242,7 @@ namespace LibraryManagment.UI.settings
             // 
             this.lblCopyright.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Italic);
             this.lblCopyright.ForeColor = System.Drawing.Color.Gray;
-            this.lblCopyright.Location = new System.Drawing.Point(30, 447);
+            this.lblCopyright.Location = new System.Drawing.Point(27, 567);
             this.lblCopyright.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblCopyright.Name = "lblCopyright";
             this.lblCopyright.Size = new System.Drawing.Size(412, 24);
@@ -272,20 +251,44 @@ namespace LibraryManagment.UI.settings
             // 
             // btnOK
             // 
-            this.btnOK.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(90)))), ((int)(((byte)(160)))));
+            this.btnOK.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
             this.btnOK.DialogResult = System.Windows.Forms.DialogResult.OK;
             this.btnOK.FlatAppearance.BorderSize = 0;
             this.btnOK.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnOK.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.btnOK.Font = new System.Drawing.Font("Segoe UI Semibold", 13.25F, System.Drawing.FontStyle.Bold);
             this.btnOK.ForeColor = System.Drawing.Color.White;
-            this.btnOK.Location = new System.Drawing.Point(518, 439);
-            this.btnOK.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.btnOK.Location = new System.Drawing.Point(889, 10);
+            this.btnOK.Margin = new System.Windows.Forms.Padding(2);
             this.btnOK.Name = "btnOK";
-            this.btnOK.Size = new System.Drawing.Size(90, 32);
+            this.btnOK.Size = new System.Drawing.Size(99, 43);
             this.btnOK.TabIndex = 10;
-            this.btnOK.Text = "OK";
+            this.btnOK.Text = "Close";
             this.btnOK.UseVisualStyleBackColor = false;
             this.btnOK.Click += new System.EventHandler(this.btnOK_Click);
+            // 
+            // pnlContent
+            // 
+            this.pnlContent.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlContent.Controls.Add(this.lblDescriptionTitle);
+            this.pnlContent.Controls.Add(this.lblVersionTitle);
+            this.pnlContent.Controls.Add(this.lblDescription);
+            this.pnlContent.Controls.Add(this.lblVersion);
+            this.pnlContent.Controls.Add(this.lblReleaseDate);
+            this.pnlContent.Controls.Add(this.lblReleaseTitle);
+            this.pnlContent.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlContent.Location = new System.Drawing.Point(0, 0);
+            this.pnlContent.Name = "pnlContent";
+            this.pnlContent.Size = new System.Drawing.Size(1000, 600);
+            this.pnlContent.TabIndex = 10;
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Location = new System.Drawing.Point(11, 10);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(110, 52);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox1.TabIndex = 11;
+            this.pictureBox1.TabStop = false;
             // 
             // AboutForm
             // 
@@ -293,32 +296,30 @@ namespace LibraryManagment.UI.settings
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(638, 504);
+            this.ClientSize = new System.Drawing.Size(1000, 600);
             this.Controls.Add(this.pnlHeader);
-            this.Controls.Add(this.lblVersionTitle);
-            this.Controls.Add(this.lblVersion);
-            this.Controls.Add(this.lblReleaseTitle);
-            this.Controls.Add(this.lblReleaseDate);
-            this.Controls.Add(this.lblDescriptionTitle);
-            this.Controls.Add(this.lblDescription);
             this.Controls.Add(this.pnlSeparator);
             this.Controls.Add(this.pnlDevelopers);
             this.Controls.Add(this.lblCopyright);
-            this.Controls.Add(this.btnOK);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Controls.Add(this.pnlContent);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "AboutForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "About Library Management System";
             this.pnlHeader.ResumeLayout(false);
-            this.pnlLogo.ResumeLayout(false);
             this.pnlDevelopers.ResumeLayout(false);
+            this.pnlContent.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
 
         }
 
         #endregion
+
+        private System.Windows.Forms.Panel pnlContent;
+        private System.Windows.Forms.PictureBox pictureBox1;
     }
 }

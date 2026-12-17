@@ -114,11 +114,6 @@ namespace LibraryManagment.UI
 
         }
 
-        private void loanFineSettingsToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            LoanFineForm frm = new LoanFineForm();
-            frm.ShowDialog();
-        }
 
         private void databaseBackupToolStripMenuItem_Click(object sender, EventArgs e)
         {

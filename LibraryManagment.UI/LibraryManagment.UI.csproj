@@ -227,12 +227,6 @@
     <Compile Include="Settings\AboutForm.Designer.cs">
       <DependentUpon>AboutForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="Settings\LoanFineForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Settings\LoanFineForm.Designer.cs">
-      <DependentUpon>LoanFineForm.cs</DependentUpon>
-    </Compile>
     <Compile Include="Settings\SettingsForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -357,9 +351,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Settings\AboutForm.resx">
       <DependentUpon>AboutForm.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Settings\LoanFineForm.resx">
-      <DependentUpon>LoanFineForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Settings\SettingsForm.resx">
       <DependentUpon>SettingsForm.cs</DependentUpon>

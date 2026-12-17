@@ -52,7 +52,6 @@
             this.UserInfoToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.changePasswordToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.applicationToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.loanFineSettingsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.databaseBackupToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.aboutToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.ExittoolStripMenu = new System.Windows.Forms.ToolStripMenuItem();
@@ -282,23 +281,16 @@
             // applicationToolStripMenuItem
             // 
             this.applicationToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.loanFineSettingsToolStripMenuItem,
             this.databaseBackupToolStripMenuItem});
+            this.applicationToolStripMenuItem.Enabled = false;
             this.applicationToolStripMenuItem.Name = "applicationToolStripMenuItem";
             this.applicationToolStripMenuItem.Size = new System.Drawing.Size(336, 46);
             this.applicationToolStripMenuItem.Text = "Application";
             // 
-            // loanFineSettingsToolStripMenuItem
-            // 
-            this.loanFineSettingsToolStripMenuItem.Name = "loanFineSettingsToolStripMenuItem";
-            this.loanFineSettingsToolStripMenuItem.Size = new System.Drawing.Size(355, 46);
-            this.loanFineSettingsToolStripMenuItem.Text = "Loan & Fine Settings";
-            this.loanFineSettingsToolStripMenuItem.Click += new System.EventHandler(this.loanFineSettingsToolStripMenuItem_Click);
-            // 
             // databaseBackupToolStripMenuItem
             // 
             this.databaseBackupToolStripMenuItem.Name = "databaseBackupToolStripMenuItem";
-            this.databaseBackupToolStripMenuItem.Size = new System.Drawing.Size(355, 46);
+            this.databaseBackupToolStripMenuItem.Size = new System.Drawing.Size(331, 46);
             this.databaseBackupToolStripMenuItem.Text = "Database Backup";
             this.databaseBackupToolStripMenuItem.Click += new System.EventHandler(this.databaseBackupToolStripMenuItem_Click);
             // 
@@ -403,7 +395,6 @@
         private System.Windows.Forms.ToolStripMenuItem ListBooksTSMI;
         private System.Windows.Forms.ToolStripMenuItem AddCopiesTSMI;
         private System.Windows.Forms.ToolStripMenuItem addToolStripMenuItem1;
-        private System.Windows.Forms.ToolStripMenuItem loanFineSettingsToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem databaseBackupToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem aboutToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem listTMSI;
