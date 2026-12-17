@@ -1,4 +1,5 @@
 ﻿using LibraryManagment.BLL;
+using LibraryManagment.UI.Global_Classes;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -50,6 +51,7 @@ namespace LibraryManagment.UI.Customers.Controls
                 dgvLoansHistory.Columns[6].Width = 100;
 
                 lblRecords.Text = $"Total Records: {dgvLoansHistory.RowCount}";
+                clsStyle.StyleDataGridView(dgvLoansHistory);
 
             }
 

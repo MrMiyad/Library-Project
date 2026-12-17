@@ -166,12 +166,6 @@
       <DependentUpon>ListFinesForm.cs</DependentUpon>
     </Compile>
     <Compile Include="Global Classes\HeaderMovmentHelper.cs" />
-    <Compile Include="Loans\Controls\LoanInfoControl.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="Loans\Controls\LoanInfoControl.Designer.cs">
-      <DependentUpon>LoanInfoControl.cs</DependentUpon>
-    </Compile>
     <Compile Include="Loans\Controls\LoanSummeryControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -337,9 +331,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Fines\Controls\FineInfoControl.resx">
       <DependentUpon>FineInfoControl.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Loans\Controls\LoanInfoControl.resx">
-      <DependentUpon>LoanInfoControl.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Loans\Controls\LoanSummeryControl.resx">
       <DependentUpon>LoanSummeryControl.cs</DependentUpon>

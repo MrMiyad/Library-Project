@@ -1,6 +1,7 @@
 
 ﻿using LibraryManagment.UI.Book_Copies.Forms;
 using LibraryManagment.UI.Books;
+using LibraryManagment.UI.Global;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -19,7 +20,11 @@ namespace LibraryManagment.UI
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new LoginForm());
+            //Application.Run(new LoginForm());
+
+            clsGlobal.CurrentUser = BLL.UserService.GetUserByID(1);
+            Application.Run(new MainForm());
+
 
         }
     }

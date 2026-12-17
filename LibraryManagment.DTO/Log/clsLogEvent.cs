@@ -20,10 +20,5 @@ namespace LibraryManagment
             EventLog.WriteEntry(AppName, Message, logType);
         }
 
-
-
-
-
-
     }
 }

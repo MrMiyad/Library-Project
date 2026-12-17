@@ -30,6 +30,9 @@
         {
             this.pnlContent = new System.Windows.Forms.Panel();
             this.pnlMainContent = new System.Windows.Forms.Panel();
+            this.lblReturnDate = new System.Windows.Forms.Label();
+            this.lblStatus = new System.Windows.Forms.Label();
+            this.lblTitleLoanStatus = new System.Windows.Forms.Label();
             this.lblFee = new System.Windows.Forms.Label();
             this.label8 = new System.Windows.Forms.Label();
             this.lblDueDate = new System.Windows.Forms.Label();
@@ -48,13 +51,12 @@
             this.btnClose = new System.Windows.Forms.Button();
             this.pnlHeader = new System.Windows.Forms.Panel();
             this.lblTitle = new System.Windows.Forms.Label();
-            this.lblStatus = new System.Windows.Forms.Label();
-            this.lblTitleLoanStatus = new System.Windows.Forms.Label();
-            this.lblReturnDate = new System.Windows.Forms.Label();
+            this.pbIcon = new System.Windows.Forms.PictureBox();
             this.pnlContent.SuspendLayout();
             this.pnlMainContent.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBookImage)).BeginInit();
             this.pnlHeader.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).BeginInit();
             this.SuspendLayout();
             // 
             // pnlContent
@@ -92,123 +94,153 @@
             this.pnlMainContent.Size = new System.Drawing.Size(976, 515);
             this.pnlMainContent.TabIndex = 0;
             // 
+            // lblReturnDate
+            // 
+            this.lblReturnDate.AutoSize = true;
+            this.lblReturnDate.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblReturnDate.Location = new System.Drawing.Point(641, 480);
+            this.lblReturnDate.Name = "lblReturnDate";
+            this.lblReturnDate.Size = new System.Drawing.Size(48, 25);
+            this.lblReturnDate.TabIndex = 32;
+            this.lblReturnDate.Text = "[---]";
+            // 
+            // lblStatus
+            // 
+            this.lblStatus.AutoSize = true;
+            this.lblStatus.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblStatus.Location = new System.Drawing.Point(791, 442);
+            this.lblStatus.Name = "lblStatus";
+            this.lblStatus.Size = new System.Drawing.Size(48, 25);
+            this.lblStatus.TabIndex = 31;
+            this.lblStatus.Text = "[---]";
+            // 
+            // lblTitleLoanStatus
+            // 
+            this.lblTitleLoanStatus.AutoSize = true;
+            this.lblTitleLoanStatus.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTitleLoanStatus.Location = new System.Drawing.Point(641, 442);
+            this.lblTitleLoanStatus.Name = "lblTitleLoanStatus";
+            this.lblTitleLoanStatus.Size = new System.Drawing.Size(117, 25);
+            this.lblTitleLoanStatus.TabIndex = 30;
+            this.lblTitleLoanStatus.Text = "Loan Status :";
+            // 
             // lblFee
             // 
             this.lblFee.AutoSize = true;
-            this.lblFee.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblFee.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblFee.Location = new System.Drawing.Point(211, 415);
             this.lblFee.Name = "lblFee";
-            this.lblFee.Size = new System.Drawing.Size(38, 24);
+            this.lblFee.Size = new System.Drawing.Size(48, 25);
             this.lblFee.TabIndex = 29;
             this.lblFee.Text = "[---]";
             // 
             // label8
             // 
             this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label8.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label8.Location = new System.Drawing.Point(18, 415);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(54, 24);
+            this.label8.Size = new System.Drawing.Size(50, 25);
             this.label8.TabIndex = 28;
             this.label8.Text = "Fee :";
             // 
             // lblDueDate
             // 
             this.lblDueDate.AutoSize = true;
-            this.lblDueDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblDueDate.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblDueDate.Location = new System.Drawing.Point(211, 270);
             this.lblDueDate.Name = "lblDueDate";
-            this.lblDueDate.Size = new System.Drawing.Size(38, 24);
+            this.lblDueDate.Size = new System.Drawing.Size(48, 25);
             this.lblDueDate.TabIndex = 27;
             this.lblDueDate.Text = "[---]";
             // 
             // lblBorrowDate
             // 
             this.lblBorrowDate.AutoSize = true;
-            this.lblBorrowDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblBorrowDate.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblBorrowDate.Location = new System.Drawing.Point(211, 346);
             this.lblBorrowDate.Name = "lblBorrowDate";
-            this.lblBorrowDate.Size = new System.Drawing.Size(38, 24);
+            this.lblBorrowDate.Size = new System.Drawing.Size(48, 25);
             this.lblBorrowDate.TabIndex = 26;
             this.lblBorrowDate.Text = "[---]";
             // 
             // lblBookTitle
             // 
             this.lblBookTitle.AutoSize = true;
-            this.lblBookTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblBookTitle.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblBookTitle.Location = new System.Drawing.Point(211, 197);
             this.lblBookTitle.Name = "lblBookTitle";
-            this.lblBookTitle.Size = new System.Drawing.Size(38, 24);
+            this.lblBookTitle.Size = new System.Drawing.Size(48, 25);
             this.lblBookTitle.TabIndex = 25;
             this.lblBookTitle.Text = "[---]";
             // 
             // lblCustomerName
             // 
             this.lblCustomerName.AutoSize = true;
-            this.lblCustomerName.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCustomerName.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblCustomerName.Location = new System.Drawing.Point(211, 122);
             this.lblCustomerName.Name = "lblCustomerName";
-            this.lblCustomerName.Size = new System.Drawing.Size(38, 24);
+            this.lblCustomerName.Size = new System.Drawing.Size(48, 25);
             this.lblCustomerName.TabIndex = 24;
             this.lblCustomerName.Text = "[---]";
             // 
             // lblCopyID
             // 
             this.lblCopyID.AutoSize = true;
-            this.lblCopyID.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCopyID.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblCopyID.Location = new System.Drawing.Point(498, 57);
             this.lblCopyID.Name = "lblCopyID";
-            this.lblCopyID.Size = new System.Drawing.Size(38, 24);
+            this.lblCopyID.Size = new System.Drawing.Size(48, 25);
             this.lblCopyID.TabIndex = 23;
             this.lblCopyID.Text = "[---]";
             // 
             // lblCustomerID
             // 
             this.lblCustomerID.AutoSize = true;
-            this.lblCustomerID.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCustomerID.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblCustomerID.Location = new System.Drawing.Point(211, 57);
             this.lblCustomerID.Name = "lblCustomerID";
-            this.lblCustomerID.Size = new System.Drawing.Size(38, 24);
+            this.lblCustomerID.Size = new System.Drawing.Size(48, 25);
             this.lblCustomerID.TabIndex = 22;
             this.lblCustomerID.Text = "[---]";
             // 
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label6.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label6.Location = new System.Drawing.Point(18, 270);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(98, 24);
+            this.label6.Size = new System.Drawing.Size(99, 25);
             this.label6.TabIndex = 21;
             this.label6.Text = "Due Date :";
             // 
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label5.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label5.Location = new System.Drawing.Point(18, 346);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(123, 24);
+            this.label5.Size = new System.Drawing.Size(126, 25);
             this.label5.TabIndex = 20;
             this.label5.Text = "Borrow Date :";
             // 
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label4.Location = new System.Drawing.Point(18, 197);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(98, 24);
+            this.label4.Size = new System.Drawing.Size(99, 25);
             this.label4.TabIndex = 19;
             this.label4.Text = "BookTitle :";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label3.Location = new System.Drawing.Point(348, 57);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(81, 24);
+            this.label3.Size = new System.Drawing.Size(82, 25);
             this.label3.TabIndex = 18;
             this.label3.Text = "CopyID :";
             // 
@@ -225,37 +257,43 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label2.Location = new System.Drawing.Point(18, 122);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(157, 24);
+            this.label2.Size = new System.Drawing.Size(157, 25);
             this.label2.TabIndex = 16;
             this.label2.Text = "Customer Name :";
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.Location = new System.Drawing.Point(18, 57);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(118, 24);
+            this.label1.Size = new System.Drawing.Size(120, 25);
             this.label1.TabIndex = 15;
             this.label1.Text = "CustomerID :";
             // 
             // btnClose
             // 
-            this.btnClose.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnClose.Location = new System.Drawing.Point(890, 11);
+            this.btnClose.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
+            this.btnClose.FlatAppearance.BorderColor = System.Drawing.Color.Black;
+            this.btnClose.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnClose.Font = new System.Drawing.Font("Segoe UI Semibold", 13.25F, System.Drawing.FontStyle.Bold);
+            this.btnClose.ForeColor = System.Drawing.Color.White;
+            this.btnClose.Location = new System.Drawing.Point(901, 8);
             this.btnClose.Name = "btnClose";
-            this.btnClose.Size = new System.Drawing.Size(89, 50);
+            this.btnClose.Size = new System.Drawing.Size(86, 50);
             this.btnClose.TabIndex = 2;
             this.btnClose.Text = "Close";
-            this.btnClose.UseVisualStyleBackColor = true;
+            this.btnClose.UseVisualStyleBackColor = false;
             this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
             // 
             // pnlHeader
             // 
+            this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.pnlHeader.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlHeader.Controls.Add(this.pbIcon);
             this.pnlHeader.Controls.Add(this.lblTitle);
             this.pnlHeader.Controls.Add(this.btnClose);
             this.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top;
@@ -267,42 +305,22 @@
             // lblTitle
             // 
             this.lblTitle.AutoSize = true;
-            this.lblTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 28.25F);
-            this.lblTitle.Location = new System.Drawing.Point(26, 11);
+            this.lblTitle.Font = new System.Drawing.Font("Segoe UI Semibold", 29.25F, System.Drawing.FontStyle.Bold);
+            this.lblTitle.ForeColor = System.Drawing.Color.White;
+            this.lblTitle.Location = new System.Drawing.Point(127, 8);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(305, 44);
+            this.lblTitle.Size = new System.Drawing.Size(327, 52);
             this.lblTitle.TabIndex = 30;
             this.lblTitle.Text = "Loan Information";
             // 
-            // lblStatus
+            // pbIcon
             // 
-            this.lblStatus.AutoSize = true;
-            this.lblStatus.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblStatus.Location = new System.Drawing.Point(791, 442);
-            this.lblStatus.Name = "lblStatus";
-            this.lblStatus.Size = new System.Drawing.Size(38, 24);
-            this.lblStatus.TabIndex = 31;
-            this.lblStatus.Text = "[---]";
-            // 
-            // lblTitleLoanStatus
-            // 
-            this.lblTitleLoanStatus.AutoSize = true;
-            this.lblTitleLoanStatus.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTitleLoanStatus.Location = new System.Drawing.Point(641, 442);
-            this.lblTitleLoanStatus.Name = "lblTitleLoanStatus";
-            this.lblTitleLoanStatus.Size = new System.Drawing.Size(117, 24);
-            this.lblTitleLoanStatus.TabIndex = 30;
-            this.lblTitleLoanStatus.Text = "Loan Status :";
-            // 
-            // lblReturnDate
-            // 
-            this.lblReturnDate.AutoSize = true;
-            this.lblReturnDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblReturnDate.Location = new System.Drawing.Point(641, 480);
-            this.lblReturnDate.Name = "lblReturnDate";
-            this.lblReturnDate.Size = new System.Drawing.Size(38, 24);
-            this.lblReturnDate.TabIndex = 32;
-            this.lblReturnDate.Text = "[---]";
+            this.pbIcon.Location = new System.Drawing.Point(11, 8);
+            this.pbIcon.Name = "pbIcon";
+            this.pbIcon.Size = new System.Drawing.Size(110, 52);
+            this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbIcon.TabIndex = 31;
+            this.pbIcon.TabStop = false;
             // 
             // LoanInformationForm
             // 
@@ -322,6 +340,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.pbBookImage)).EndInit();
             this.pnlHeader.ResumeLayout(false);
             this.pnlHeader.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -351,5 +370,6 @@
         private System.Windows.Forms.Label lblReturnDate;
         private System.Windows.Forms.Label lblStatus;
         private System.Windows.Forms.Label lblTitleLoanStatus;
+        private System.Windows.Forms.PictureBox pbIcon;
     }
 }
