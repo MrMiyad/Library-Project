@@ -19,7 +19,6 @@ namespace LibraryManagment.UI
         {
             this.components = new System.ComponentModel.Container();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.lblBrand = new System.Windows.Forms.Label();
             this.lblBrandTitle = new System.Windows.Forms.Label();
             this.lblBrandDescription = new System.Windows.Forms.Label();
             this.pnlContent = new System.Windows.Forms.Panel();
@@ -33,42 +32,34 @@ namespace LibraryManagment.UI
             this.btnLogin = new System.Windows.Forms.Button();
             this.btnClose = new System.Windows.Forms.Button();
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
+            this.pbIcon = new System.Windows.Forms.PictureBox();
             this.panel1.SuspendLayout();
             this.pnlContent.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).BeginInit();
             this.SuspendLayout();
             // 
             // panel1
             // 
-            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(75)))), ((int)(((byte)(130)))));
-            this.panel1.Controls.Add(this.lblBrand);
+            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
+            this.panel1.Controls.Add(this.pbIcon);
             this.panel1.Controls.Add(this.lblBrandTitle);
             this.panel1.Controls.Add(this.lblBrandDescription);
             this.panel1.Dock = System.Windows.Forms.DockStyle.Left;
             this.panel1.Location = new System.Drawing.Point(0, 0);
-            this.panel1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panel1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(323, 615);
+            this.panel1.Size = new System.Drawing.Size(410, 500);
             this.panel1.TabIndex = 0;
-            // 
-            // lblBrand
-            // 
-            this.lblBrand.AutoSize = true;
-            this.lblBrand.Font = new System.Drawing.Font("Microsoft YaHei", 30F, System.Drawing.FontStyle.Bold);
-            this.lblBrand.ForeColor = System.Drawing.Color.White;
-            this.lblBrand.Location = new System.Drawing.Point(79, 118);
-            this.lblBrand.Name = "lblBrand";
-            this.lblBrand.Size = new System.Drawing.Size(166, 66);
-            this.lblBrand.TabIndex = 0;
-            this.lblBrand.Text = "L M S";
             // 
             // lblBrandTitle
             // 
             this.lblBrandTitle.Font = new System.Drawing.Font("Microsoft YaHei", 21F, System.Drawing.FontStyle.Bold);
             this.lblBrandTitle.ForeColor = System.Drawing.Color.White;
-            this.lblBrandTitle.Location = new System.Drawing.Point(27, 191);
+            this.lblBrandTitle.Location = new System.Drawing.Point(22, 234);
+            this.lblBrandTitle.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblBrandTitle.Name = "lblBrandTitle";
-            this.lblBrandTitle.Size = new System.Drawing.Size(269, 46);
+            this.lblBrandTitle.Size = new System.Drawing.Size(342, 37);
             this.lblBrandTitle.TabIndex = 1;
             this.lblBrandTitle.Text = "Library Management";
             this.lblBrandTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -77,9 +68,10 @@ namespace LibraryManagment.UI
             // 
             this.lblBrandDescription.Font = new System.Drawing.Font("Microsoft YaHei", 11F);
             this.lblBrandDescription.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(230)))), ((int)(((byte)(245)))));
-            this.lblBrandDescription.Location = new System.Drawing.Point(45, 305);
+            this.lblBrandDescription.Location = new System.Drawing.Point(11, 260);
+            this.lblBrandDescription.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblBrandDescription.Name = "lblBrandDescription";
-            this.lblBrandDescription.Size = new System.Drawing.Size(255, 53);
+            this.lblBrandDescription.Size = new System.Drawing.Size(373, 43);
             this.lblBrandDescription.TabIndex = 2;
             this.lblBrandDescription.Text = "Manage your library easily and efficiently.";
             this.lblBrandDescription.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -97,103 +89,115 @@ namespace LibraryManagment.UI
             this.pnlContent.Controls.Add(this.btnLogin);
             this.pnlContent.Controls.Add(this.btnClose);
             this.pnlContent.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlContent.Location = new System.Drawing.Point(323, 0);
-            this.pnlContent.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.pnlContent.Location = new System.Drawing.Point(410, 0);
+            this.pnlContent.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.pnlContent.Name = "pnlContent";
-            this.pnlContent.Size = new System.Drawing.Size(877, 615);
+            this.pnlContent.Size = new System.Drawing.Size(490, 500);
             this.pnlContent.TabIndex = 1;
             // 
             // label2
             // 
+            this.label2.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Microsoft YaHei", 29F, System.Drawing.FontStyle.Bold);
-            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(75)))), ((int)(((byte)(130)))));
-            this.label2.Location = new System.Drawing.Point(293, 61);
+            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
+            this.label2.Location = new System.Drawing.Point(136, 50);
+            this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(259, 65);
+            this.label2.Size = new System.Drawing.Size(206, 51);
             this.label2.TabIndex = 2;
             this.label2.Text = "Welcome";
             // 
             // lblSubtitle
             // 
+            this.lblSubtitle.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.lblSubtitle.AutoSize = true;
             this.lblSubtitle.Font = new System.Drawing.Font("Microsoft YaHei", 10.5F);
             this.lblSubtitle.ForeColor = System.Drawing.Color.Gray;
-            this.lblSubtitle.Location = new System.Drawing.Point(299, 135);
+            this.lblSubtitle.Location = new System.Drawing.Point(140, 110);
+            this.lblSubtitle.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblSubtitle.Name = "lblSubtitle";
-            this.lblSubtitle.Size = new System.Drawing.Size(253, 24);
+            this.lblSubtitle.Size = new System.Drawing.Size(201, 20);
             this.lblSubtitle.TabIndex = 3;
             this.lblSubtitle.Text = "Please login to your account";
             // 
             // label1
             // 
+            this.label1.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Microsoft YaHei", 11.5F, System.Drawing.FontStyle.Bold);
             this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(65)))), ((int)(((byte)(80)))));
-            this.label1.Location = new System.Drawing.Point(225, 231);
+            this.label1.Location = new System.Drawing.Point(85, 188);
+            this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(125, 27);
+            this.label1.Size = new System.Drawing.Size(99, 22);
             this.label1.TabIndex = 4;
             this.label1.Text = "User Name";
             // 
             // txtUserName
             // 
+            this.txtUserName.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.txtUserName.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtUserName.Font = new System.Drawing.Font("Microsoft YaHei", 12F);
-            this.txtUserName.Location = new System.Drawing.Point(230, 266);
-            this.txtUserName.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtUserName.Location = new System.Drawing.Point(88, 216);
+            this.txtUserName.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtUserName.Name = "txtUserName";
-            this.txtUserName.Size = new System.Drawing.Size(455, 34);
+            this.txtUserName.Size = new System.Drawing.Size(342, 29);
             this.txtUserName.TabIndex = 0;
             this.txtUserName.Validating += new System.ComponentModel.CancelEventHandler(this.textBox1_Validating);
             // 
             // label3
             // 
+            this.label3.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Microsoft YaHei", 11.5F, System.Drawing.FontStyle.Bold);
             this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(55)))), ((int)(((byte)(65)))), ((int)(((byte)(80)))));
-            this.label3.Location = new System.Drawing.Point(225, 320);
+            this.label3.Location = new System.Drawing.Point(85, 260);
+            this.label3.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(108, 27);
+            this.label3.Size = new System.Drawing.Size(89, 22);
             this.label3.TabIndex = 5;
             this.label3.Text = "Password";
             // 
             // txtPassword
             // 
+            this.txtPassword.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.txtPassword.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.txtPassword.Font = new System.Drawing.Font("Microsoft YaHei", 12F);
-            this.txtPassword.Location = new System.Drawing.Point(230, 356);
-            this.txtPassword.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.txtPassword.Location = new System.Drawing.Point(88, 289);
+            this.txtPassword.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.txtPassword.Name = "txtPassword";
-            this.txtPassword.Size = new System.Drawing.Size(455, 34);
+            this.txtPassword.Size = new System.Drawing.Size(342, 29);
             this.txtPassword.TabIndex = 1;
             this.txtPassword.UseSystemPasswordChar = true;
             this.txtPassword.Validating += new System.ComponentModel.CancelEventHandler(this.txtPassword_Validating);
             // 
             // chkRememberMe
             // 
+            this.chkRememberMe.Anchor = System.Windows.Forms.AnchorStyles.Top;
             this.chkRememberMe.AutoSize = true;
             this.chkRememberMe.Font = new System.Drawing.Font("Microsoft YaHei", 10F);
             this.chkRememberMe.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(75)))), ((int)(((byte)(85)))), ((int)(((byte)(100)))));
-            this.chkRememberMe.Location = new System.Drawing.Point(230, 408);
-            this.chkRememberMe.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.chkRememberMe.Location = new System.Drawing.Point(88, 332);
+            this.chkRememberMe.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.chkRememberMe.Name = "chkRememberMe";
-            this.chkRememberMe.Size = new System.Drawing.Size(153, 27);
+            this.chkRememberMe.Size = new System.Drawing.Size(126, 24);
             this.chkRememberMe.TabIndex = 2;
             this.chkRememberMe.Text = "Remember me";
             this.chkRememberMe.UseVisualStyleBackColor = true;
             // 
             // btnLogin
             // 
-            this.btnLogin.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(75)))), ((int)(((byte)(130)))));
+            this.btnLogin.Anchor = System.Windows.Forms.AnchorStyles.Top;
+            this.btnLogin.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
             this.btnLogin.FlatAppearance.BorderSize = 0;
             this.btnLogin.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnLogin.Font = new System.Drawing.Font("Microsoft YaHei", 12F, System.Drawing.FontStyle.Bold);
             this.btnLogin.ForeColor = System.Drawing.Color.White;
-            this.btnLogin.Location = new System.Drawing.Point(230, 442);
-            this.btnLogin.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnLogin.Location = new System.Drawing.Point(88, 359);
+            this.btnLogin.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnLogin.Name = "btnLogin";
-            this.btnLogin.Size = new System.Drawing.Size(454, 60);
+            this.btnLogin.Size = new System.Drawing.Size(340, 49);
             this.btnLogin.TabIndex = 3;
             this.btnLogin.Text = "LOGIN";
             this.btnLogin.UseVisualStyleBackColor = false;
@@ -208,10 +212,10 @@ namespace LibraryManagment.UI
             this.btnClose.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnClose.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F, System.Drawing.FontStyle.Bold);
             this.btnClose.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(100)))), ((int)(((byte)(100)))), ((int)(((byte)(100)))));
-            this.btnClose.Location = new System.Drawing.Point(828, 5);
-            this.btnClose.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.btnClose.Location = new System.Drawing.Point(453, 4);
+            this.btnClose.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.btnClose.Name = "btnClose";
-            this.btnClose.Size = new System.Drawing.Size(37, 37);
+            this.btnClose.Size = new System.Drawing.Size(28, 30);
             this.btnClose.TabIndex = 4;
             this.btnClose.Text = "X";
             this.btnClose.UseVisualStyleBackColor = false;
@@ -221,28 +225,37 @@ namespace LibraryManagment.UI
             // 
             this.errorProvider1.ContainerControl = this;
             // 
+            // pbIcon
+            // 
+            this.pbIcon.Location = new System.Drawing.Point(74, 50);
+            this.pbIcon.Name = "pbIcon";
+            this.pbIcon.Size = new System.Drawing.Size(239, 181);
+            this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbIcon.TabIndex = 4;
+            this.pbIcon.TabStop = false;
+            // 
             // LoginForm
             // 
             this.AcceptButton = this.btnLogin;
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoValidate = System.Windows.Forms.AutoValidate.EnableAllowFocusChange;
             this.BackColor = System.Drawing.Color.White;
             this.CancelButton = this.btnClose;
-            this.ClientSize = new System.Drawing.Size(1200, 615);
+            this.ClientSize = new System.Drawing.Size(900, 500);
             this.Controls.Add(this.pnlContent);
             this.Controls.Add(this.panel1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
-            this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "LoginForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Library Management";
             this.Load += new System.EventHandler(this.LoginForm_Load);
             this.panel1.ResumeLayout(false);
-            this.panel1.PerformLayout();
             this.pnlContent.ResumeLayout(false);
             this.pnlContent.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -251,7 +264,6 @@ namespace LibraryManagment.UI
 
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label lblSubtitle;
-        private System.Windows.Forms.Label lblBrand;
         private System.Windows.Forms.Label lblBrandTitle;
         private System.Windows.Forms.Label lblBrandDescription;
 
@@ -268,6 +280,7 @@ namespace LibraryManagment.UI
         private System.Windows.Forms.ErrorProvider errorProvider1;
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Panel pnlContent;
-      //  private Guna.UI2.WinForms.Guna2MessageDialog guna2MessageDialog1;
+        private System.Windows.Forms.PictureBox pbIcon;
+        //  private Guna.UI2.WinForms.Guna2MessageDialog guna2MessageDialog1;
     }
 }

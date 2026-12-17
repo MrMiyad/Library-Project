@@ -64,7 +64,7 @@
             // 
             // menuStripMain
             // 
-            this.menuStripMain.BackColor = System.Drawing.SystemColors.Control;
+            this.menuStripMain.BackColor = System.Drawing.Color.White;
             this.menuStripMain.Font = new System.Drawing.Font("Segoe UI", 23F);
             this.menuStripMain.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.menuStripMain.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
@@ -79,17 +79,17 @@
             this.menuStripMain.Location = new System.Drawing.Point(0, 0);
             this.menuStripMain.Name = "menuStripMain";
             this.menuStripMain.Padding = new System.Windows.Forms.Padding(8, 5, 8, 5);
-            this.menuStripMain.Size = new System.Drawing.Size(1000, 72);
+            this.menuStripMain.Size = new System.Drawing.Size(1484, 72);
             this.menuStripMain.TabIndex = 0;
             this.menuStripMain.Text = "menuStrip1";
             // 
             // loanToolStripMenuItem
             // 
-            this.loanToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
+            this.loanToolStripMenuItem.BackColor = System.Drawing.Color.White;
             this.loanToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.addToolStripMenuItem,
             this.listToolStripMenuItem});
-            this.loanToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
+            this.loanToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.loanToolStripMenuItem.Name = "loanToolStripMenuItem";
             this.loanToolStripMenuItem.Padding = new System.Windows.Forms.Padding(12, 8, 12, 8);
             this.loanToolStripMenuItem.Size = new System.Drawing.Size(126, 62);
@@ -98,7 +98,7 @@
             // addToolStripMenuItem
             // 
             this.addToolStripMenuItem.BackColor = System.Drawing.Color.White;
-            this.addToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(52)))), ((int)(((byte)(73)))));
+            this.addToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.addToolStripMenuItem.Name = "addToolStripMenuItem";
             this.addToolStripMenuItem.Size = new System.Drawing.Size(232, 46);
             this.addToolStripMenuItem.Text = "New Loan";
@@ -107,7 +107,7 @@
             // listToolStripMenuItem
             // 
             this.listToolStripMenuItem.BackColor = System.Drawing.Color.White;
-            this.listToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(38)))), ((int)(((byte)(52)))), ((int)(((byte)(73)))));
+            this.listToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.listToolStripMenuItem.Name = "listToolStripMenuItem";
             this.listToolStripMenuItem.Size = new System.Drawing.Size(232, 46);
             this.listToolStripMenuItem.Text = "All Loans";
@@ -115,11 +115,11 @@
             // 
             // bookToolStripMenuItem
             // 
-            this.bookToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
+            this.bookToolStripMenuItem.BackColor = System.Drawing.Color.White;
             this.bookToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.BooksTSMI,
             this.BookCopiesTSMI});
-            this.bookToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
+            this.bookToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.bookToolStripMenuItem.Name = "bookToolStripMenuItem";
             this.bookToolStripMenuItem.Padding = new System.Windows.Forms.Padding(12, 8, 12, 8);
             this.bookToolStripMenuItem.Size = new System.Drawing.Size(128, 62);
@@ -127,9 +127,11 @@
             // 
             // BooksTSMI
             // 
+            this.BooksTSMI.BackColor = System.Drawing.Color.White;
             this.BooksTSMI.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.AddBookTSMI,
             this.ListBooksTSMI});
+            this.BooksTSMI.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.BooksTSMI.Name = "BooksTSMI";
             this.BooksTSMI.Size = new System.Drawing.Size(265, 46);
             this.BooksTSMI.Text = "Books";
@@ -137,22 +139,24 @@
             // AddBookTSMI
             // 
             this.AddBookTSMI.Name = "AddBookTSMI";
-            this.AddBookTSMI.Size = new System.Drawing.Size(152, 46);
-            this.AddBookTSMI.Text = "Add";
+            this.AddBookTSMI.Size = new System.Drawing.Size(229, 46);
+            this.AddBookTSMI.Text = "Add Book";
             this.AddBookTSMI.Click += new System.EventHandler(this.AddBookTSMI_Click);
             // 
             // ListBooksTSMI
             // 
             this.ListBooksTSMI.Name = "ListBooksTSMI";
-            this.ListBooksTSMI.Size = new System.Drawing.Size(152, 46);
-            this.ListBooksTSMI.Text = "List";
+            this.ListBooksTSMI.Size = new System.Drawing.Size(229, 46);
+            this.ListBooksTSMI.Text = "All Books";
             this.ListBooksTSMI.Click += new System.EventHandler(this.ListBooksTSMI_Click);
             // 
             // BookCopiesTSMI
             // 
+            this.BookCopiesTSMI.BackColor = System.Drawing.Color.White;
             this.BookCopiesTSMI.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.AddCopiesTSMI,
             this.listTMSI});
+            this.BookCopiesTSMI.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.BookCopiesTSMI.Name = "BookCopiesTSMI";
             this.BookCopiesTSMI.Size = new System.Drawing.Size(265, 46);
             this.BookCopiesTSMI.Text = "Book Copies";
@@ -160,24 +164,24 @@
             // AddCopiesTSMI
             // 
             this.AddCopiesTSMI.Name = "AddCopiesTSMI";
-            this.AddCopiesTSMI.Size = new System.Drawing.Size(152, 46);
-            this.AddCopiesTSMI.Text = "Add";
+            this.AddCopiesTSMI.Size = new System.Drawing.Size(309, 46);
+            this.AddCopiesTSMI.Text = "Add Book Copy";
             this.AddCopiesTSMI.Click += new System.EventHandler(this.AddCopiesTSMI_Click);
             // 
             // listTMSI
             // 
             this.listTMSI.Name = "listTMSI";
-            this.listTMSI.Size = new System.Drawing.Size(152, 46);
-            this.listTMSI.Text = "List";
+            this.listTMSI.Size = new System.Drawing.Size(309, 46);
+            this.listTMSI.Text = "All Book Copies";
             this.listTMSI.Click += new System.EventHandler(this.ListCopiesTSMI_Click);
             // 
             // customersToolStripMenuItem
             // 
-            this.customersToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
+            this.customersToolStripMenuItem.BackColor = System.Drawing.Color.White;
             this.customersToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.listToolStripMenuItem4,
             this.addToolStripMenuItem1});
-            this.customersToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
+            this.customersToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.customersToolStripMenuItem.Name = "customersToolStripMenuItem";
             this.customersToolStripMenuItem.Padding = new System.Windows.Forms.Padding(12, 8, 12, 8);
             this.customersToolStripMenuItem.Size = new System.Drawing.Size(192, 62);
@@ -185,25 +189,29 @@
             // 
             // listToolStripMenuItem4
             // 
+            this.listToolStripMenuItem4.BackColor = System.Drawing.Color.White;
+            this.listToolStripMenuItem4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.listToolStripMenuItem4.Name = "listToolStripMenuItem4";
-            this.listToolStripMenuItem4.Size = new System.Drawing.Size(152, 46);
-            this.listToolStripMenuItem4.Text = "List";
+            this.listToolStripMenuItem4.Size = new System.Drawing.Size(293, 46);
+            this.listToolStripMenuItem4.Text = "All Customers";
             this.listToolStripMenuItem4.Click += new System.EventHandler(this.listToolStripMenuItem4_Click);
             // 
             // addToolStripMenuItem1
             // 
+            this.addToolStripMenuItem1.BackColor = System.Drawing.Color.White;
+            this.addToolStripMenuItem1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.addToolStripMenuItem1.Name = "addToolStripMenuItem1";
-            this.addToolStripMenuItem1.Size = new System.Drawing.Size(152, 46);
-            this.addToolStripMenuItem1.Text = "Add";
+            this.addToolStripMenuItem1.Size = new System.Drawing.Size(293, 46);
+            this.addToolStripMenuItem1.Text = "Add Customer";
             this.addToolStripMenuItem1.Click += new System.EventHandler(this.addToolStripMenuItem1_Click);
             // 
             // finesToolStripMenuItem
             // 
-            this.finesToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
+            this.finesToolStripMenuItem.BackColor = System.Drawing.Color.White;
             this.finesToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.addToolStripMenuItem3,
             this.listToolStripMenuItem5});
-            this.finesToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
+            this.finesToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.finesToolStripMenuItem.Name = "finesToolStripMenuItem";
             this.finesToolStripMenuItem.Padding = new System.Windows.Forms.Padding(12, 8, 12, 8);
             this.finesToolStripMenuItem.Size = new System.Drawing.Size(116, 62);
@@ -211,6 +219,8 @@
             // 
             // addToolStripMenuItem3
             // 
+            this.addToolStripMenuItem3.BackColor = System.Drawing.Color.White;
+            this.addToolStripMenuItem3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.addToolStripMenuItem3.Name = "addToolStripMenuItem3";
             this.addToolStripMenuItem3.Size = new System.Drawing.Size(217, 46);
             this.addToolStripMenuItem3.Text = "Add Fine";
@@ -218,6 +228,8 @@
             // 
             // listToolStripMenuItem5
             // 
+            this.listToolStripMenuItem5.BackColor = System.Drawing.Color.White;
+            this.listToolStripMenuItem5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.listToolStripMenuItem5.Name = "listToolStripMenuItem5";
             this.listToolStripMenuItem5.Size = new System.Drawing.Size(217, 46);
             this.listToolStripMenuItem5.Text = "All Fines";
@@ -225,11 +237,11 @@
             // 
             // usersToolStripMenuItem
             // 
-            this.usersToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
+            this.usersToolStripMenuItem.BackColor = System.Drawing.Color.White;
             this.usersToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.addToolStripMenuItem4,
             this.listToolStripMenuItem6});
-            this.usersToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
+            this.usersToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.usersToolStripMenuItem.Name = "usersToolStripMenuItem";
             this.usersToolStripMenuItem.Padding = new System.Windows.Forms.Padding(12, 8, 12, 8);
             this.usersToolStripMenuItem.Size = new System.Drawing.Size(120, 62);
@@ -237,27 +249,31 @@
             // 
             // addToolStripMenuItem4
             // 
+            this.addToolStripMenuItem4.BackColor = System.Drawing.Color.White;
+            this.addToolStripMenuItem4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.addToolStripMenuItem4.Name = "addToolStripMenuItem4";
-            this.addToolStripMenuItem4.Size = new System.Drawing.Size(152, 46);
-            this.addToolStripMenuItem4.Text = "List";
+            this.addToolStripMenuItem4.Size = new System.Drawing.Size(221, 46);
+            this.addToolStripMenuItem4.Text = "All Users";
             this.addToolStripMenuItem4.Click += new System.EventHandler(this.addToolStripMenuItem4_Click);
             // 
             // listToolStripMenuItem6
             // 
+            this.listToolStripMenuItem6.BackColor = System.Drawing.Color.White;
+            this.listToolStripMenuItem6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.listToolStripMenuItem6.Name = "listToolStripMenuItem6";
-            this.listToolStripMenuItem6.Size = new System.Drawing.Size(152, 46);
-            this.listToolStripMenuItem6.Text = "Add";
+            this.listToolStripMenuItem6.Size = new System.Drawing.Size(221, 46);
+            this.listToolStripMenuItem6.Text = "Add User";
             this.listToolStripMenuItem6.Click += new System.EventHandler(this.listToolStripMenuItem6_Click);
             // 
             // settingsToolStripMenuItem
             // 
-            this.settingsToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
+            this.settingsToolStripMenuItem.BackColor = System.Drawing.Color.White;
             this.settingsToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.UserInfoToolStripMenuItem,
             this.changePasswordToolStripMenuItem,
             this.applicationToolStripMenuItem,
             this.aboutToolStripMenuItem1});
-            this.settingsToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
+            this.settingsToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.settingsToolStripMenuItem.Name = "settingsToolStripMenuItem";
             this.settingsToolStripMenuItem.Padding = new System.Windows.Forms.Padding(12, 8, 12, 8);
             this.settingsToolStripMenuItem.Size = new System.Drawing.Size(157, 62);
@@ -266,6 +282,8 @@
             // 
             // UserInfoToolStripMenuItem
             // 
+            this.UserInfoToolStripMenuItem.BackColor = System.Drawing.Color.White;
+            this.UserInfoToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.UserInfoToolStripMenuItem.Name = "UserInfoToolStripMenuItem";
             this.UserInfoToolStripMenuItem.Size = new System.Drawing.Size(336, 46);
             this.UserInfoToolStripMenuItem.Text = "Current User Info";
@@ -273,6 +291,8 @@
             // 
             // changePasswordToolStripMenuItem
             // 
+            this.changePasswordToolStripMenuItem.BackColor = System.Drawing.Color.White;
+            this.changePasswordToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.changePasswordToolStripMenuItem.Name = "changePasswordToolStripMenuItem";
             this.changePasswordToolStripMenuItem.Size = new System.Drawing.Size(336, 46);
             this.changePasswordToolStripMenuItem.Text = "Change Password";
@@ -280,9 +300,11 @@
             // 
             // applicationToolStripMenuItem
             // 
+            this.applicationToolStripMenuItem.BackColor = System.Drawing.Color.White;
             this.applicationToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.databaseBackupToolStripMenuItem});
             this.applicationToolStripMenuItem.Enabled = false;
+            this.applicationToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.applicationToolStripMenuItem.Name = "applicationToolStripMenuItem";
             this.applicationToolStripMenuItem.Size = new System.Drawing.Size(336, 46);
             this.applicationToolStripMenuItem.Text = "Application";
@@ -296,6 +318,8 @@
             // 
             // aboutToolStripMenuItem1
             // 
+            this.aboutToolStripMenuItem1.BackColor = System.Drawing.Color.White;
+            this.aboutToolStripMenuItem1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.aboutToolStripMenuItem1.Name = "aboutToolStripMenuItem1";
             this.aboutToolStripMenuItem1.Size = new System.Drawing.Size(336, 46);
             this.aboutToolStripMenuItem1.Text = "About";
@@ -304,8 +328,8 @@
             // ExittoolStripMenu
             // 
             this.ExittoolStripMenu.Alignment = System.Windows.Forms.ToolStripItemAlignment.Right;
-            this.ExittoolStripMenu.BackColor = System.Drawing.SystemColors.Control;
-            this.ExittoolStripMenu.ForeColor = System.Drawing.Color.Black;
+            this.ExittoolStripMenu.BackColor = System.Drawing.Color.White;
+            this.ExittoolStripMenu.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.ExittoolStripMenu.MergeAction = System.Windows.Forms.MergeAction.Insert;
             this.ExittoolStripMenu.Name = "ExittoolStripMenu";
             this.ExittoolStripMenu.Padding = new System.Windows.Forms.Padding(12, 8, 12, 8);
@@ -315,8 +339,8 @@
             // 
             // logoutToolStripMenuItem
             // 
-            this.logoutToolStripMenuItem.BackColor = System.Drawing.SystemColors.Control;
-            this.logoutToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
+            this.logoutToolStripMenuItem.BackColor = System.Drawing.Color.White;
+            this.logoutToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.logoutToolStripMenuItem.Name = "logoutToolStripMenuItem";
             this.logoutToolStripMenuItem.Padding = new System.Windows.Forms.Padding(12, 8, 12, 8);
             this.logoutToolStripMenuItem.Size = new System.Drawing.Size(152, 62);
@@ -325,17 +349,23 @@
             // 
             // lblTitle
             // 
+            this.lblTitle.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
             this.lblTitle.AutoSize = true;
-            this.lblTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTitle.Font = new System.Drawing.Font("Segoe UI Semibold", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTitle.Location = new System.Drawing.Point(686, 690);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(636, 55);
+            this.lblTitle.Size = new System.Drawing.Size(627, 65);
             this.lblTitle.TabIndex = 2;
             this.lblTitle.Text = "Library Managment System";
             // 
             // pbLogo
             // 
-            this.pbLogo.Location = new System.Drawing.Point(702, 297);
+            this.pbLogo.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.pbLogo.Location = new System.Drawing.Point(696, 273);
             this.pbLogo.Name = "pbLogo";
             this.pbLogo.Size = new System.Drawing.Size(570, 414);
             this.pbLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -346,8 +376,8 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
-            this.ClientSize = new System.Drawing.Size(1000, 600);
+            this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
+            this.ClientSize = new System.Drawing.Size(1484, 756);
             this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.pbLogo);
             this.Controls.Add(this.menuStripMain);
