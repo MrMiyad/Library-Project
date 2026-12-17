@@ -224,22 +224,22 @@
     <Compile Include="obj\Debug\.NETFramework,Version=v4.8.AssemblyAttributes.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="settings\AboutForm.cs">
+    <Compile Include="Settings\AboutForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="settings\AboutForm.Designer.cs">
+    <Compile Include="Settings\AboutForm.Designer.cs">
       <DependentUpon>AboutForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="settings\LoanFineForm.cs">
+    <Compile Include="Settings\LoanFineForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="settings\LoanFineForm.Designer.cs">
+    <Compile Include="Settings\LoanFineForm.Designer.cs">
       <DependentUpon>LoanFineForm.cs</DependentUpon>
     </Compile>
-    <Compile Include="settings\SettingsForm.cs">
+    <Compile Include="Settings\SettingsForm.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="settings\SettingsForm.Designer.cs">
+    <Compile Include="Settings\SettingsForm.Designer.cs">
       <DependentUpon>SettingsForm.cs</DependentUpon>
     </Compile>
     <Compile Include="Users\Controls\UserInfoControl.cs">
@@ -358,13 +358,13 @@
       <SubType>Designer</SubType>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
-    <EmbeddedResource Include="settings\AboutForm.resx">
+    <EmbeddedResource Include="Settings\AboutForm.resx">
       <DependentUpon>AboutForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="settings\LoanFineForm.resx">
+    <EmbeddedResource Include="Settings\LoanFineForm.resx">
       <DependentUpon>LoanFineForm.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="settings\SettingsForm.resx">
+    <EmbeddedResource Include="Settings\SettingsForm.resx">
       <DependentUpon>SettingsForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Users\Controls\UserInfoControl.resx">

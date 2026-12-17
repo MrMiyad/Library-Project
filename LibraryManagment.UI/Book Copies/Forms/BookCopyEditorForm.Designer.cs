@@ -44,19 +44,25 @@
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
             this.btnSave = new System.Windows.Forms.Button();
             this.btnCancel = new System.Windows.Forms.Button();
+            this.pnlHeader = new System.Windows.Forms.Panel();
+            this.pnlContent = new System.Windows.Forms.Panel();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBookImage)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
+            this.pnlHeader.SuspendLayout();
+            this.pnlContent.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
             // lblTitle
             // 
-            this.lblTitle.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(35)))), ((int)(((byte)(75)))), ((int)(((byte)(130)))));
-            this.lblTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 22F);
-            this.lblTitle.ForeColor = System.Drawing.Color.Red;
-            this.lblTitle.Location = new System.Drawing.Point(-1, 0);
+            this.lblTitle.BackColor = System.Drawing.Color.Transparent;
+            this.lblTitle.Font = new System.Drawing.Font("Segoe UI Semibold", 29.25F, System.Drawing.FontStyle.Bold);
+            this.lblTitle.ForeColor = System.Drawing.Color.White;
+            this.lblTitle.Location = new System.Drawing.Point(127, 2);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(573, 41);
+            this.lblTitle.Size = new System.Drawing.Size(201, 55);
             this.lblTitle.TabIndex = 64;
             this.lblTitle.Text = "Editor Book";
             this.lblTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -74,23 +80,24 @@
             this.groupBox1.Controls.Add(this.label1);
             this.groupBox1.Controls.Add(this.label2);
             this.groupBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupBox1.Location = new System.Drawing.Point(7, 63);
+            this.groupBox1.Location = new System.Drawing.Point(40, 123);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(551, 295);
+            this.groupBox1.Size = new System.Drawing.Size(947, 407);
             this.groupBox1.TabIndex = 63;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Book Copy Info";
             // 
             // btnSelectBookID
             // 
-            this.btnSelectBookID.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(224)))), ((int)(((byte)(224)))), ((int)(((byte)(224)))));
+            this.btnSelectBookID.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this.btnSelectBookID.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnSelectBookID.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnSelectBookID.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold);
-            this.btnSelectBookID.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.btnSelectBookID.Location = new System.Drawing.Point(243, 108);
+            this.btnSelectBookID.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
+            this.btnSelectBookID.ForeColor = System.Drawing.Color.White;
+            this.btnSelectBookID.Location = new System.Drawing.Point(206, 98);
             this.btnSelectBookID.Margin = new System.Windows.Forms.Padding(2);
             this.btnSelectBookID.Name = "btnSelectBookID";
-            this.btnSelectBookID.Size = new System.Drawing.Size(132, 26);
+            this.btnSelectBookID.Size = new System.Drawing.Size(179, 39);
             this.btnSelectBookID.TabIndex = 1;
             this.btnSelectBookID.Text = "Select Book ID";
             this.btnSelectBookID.UseVisualStyleBackColor = false;
@@ -100,7 +107,7 @@
             // 
             this.lblBookID.AutoSize = true;
             this.lblBookID.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblBookID.Location = new System.Drawing.Point(158, 106);
+            this.lblBookID.Location = new System.Drawing.Point(129, 106);
             this.lblBookID.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblBookID.Name = "lblBookID";
             this.lblBookID.Size = new System.Drawing.Size(60, 25);
@@ -111,7 +118,7 @@
             // 
             this.cbStatus.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
             this.cbStatus.FormattingEnabled = true;
-            this.cbStatus.Location = new System.Drawing.Point(158, 237);
+            this.cbStatus.Location = new System.Drawing.Point(147, 234);
             this.cbStatus.Name = "cbStatus";
             this.cbStatus.Size = new System.Drawing.Size(217, 28);
             this.cbStatus.TabIndex = 87;
@@ -120,7 +127,7 @@
             // 
             this.lblCopyID.AutoSize = true;
             this.lblCopyID.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCopyID.Location = new System.Drawing.Point(158, 50);
+            this.lblCopyID.Location = new System.Drawing.Point(129, 50);
             this.lblCopyID.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblCopyID.Name = "lblCopyID";
             this.lblCopyID.Size = new System.Drawing.Size(60, 25);
@@ -130,7 +137,7 @@
             // txtBarcode
             // 
             this.txtBarcode.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
-            this.txtBarcode.Location = new System.Drawing.Point(158, 170);
+            this.txtBarcode.Location = new System.Drawing.Point(147, 171);
             this.txtBarcode.Name = "txtBarcode";
             this.txtBarcode.Size = new System.Drawing.Size(217, 26);
             this.txtBarcode.TabIndex = 2;
@@ -160,10 +167,11 @@
             // 
             // pbBookImage
             // 
-            this.pbBookImage.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.pbBookImage.Location = new System.Drawing.Point(415, 87);
+            this.pbBookImage.BackColor = System.Drawing.Color.Transparent;
+            this.pbBookImage.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pbBookImage.Location = new System.Drawing.Point(722, 28);
             this.pbBookImage.Name = "pbBookImage";
-            this.pbBookImage.Size = new System.Drawing.Size(122, 105);
+            this.pbBookImage.Size = new System.Drawing.Size(205, 246);
             this.pbBookImage.TabIndex = 63;
             this.pbBookImage.TabStop = false;
             // 
@@ -195,14 +203,15 @@
             // 
             // btnSave
             // 
-            this.btnSave.BackColor = System.Drawing.Color.ForestGreen;
+            this.btnSave.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this.btnSave.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnSave.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnSave.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnSave.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.btnSave.Location = new System.Drawing.Point(439, 366);
+            this.btnSave.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
+            this.btnSave.ForeColor = System.Drawing.Color.White;
+            this.btnSave.Location = new System.Drawing.Point(807, 535);
             this.btnSave.Margin = new System.Windows.Forms.Padding(2);
             this.btnSave.Name = "btnSave";
-            this.btnSave.Size = new System.Drawing.Size(119, 37);
+            this.btnSave.Size = new System.Drawing.Size(160, 53);
             this.btnSave.TabIndex = 3;
             this.btnSave.Text = "Save";
             this.btnSave.UseVisualStyleBackColor = false;
@@ -210,19 +219,53 @@
             // 
             // btnCancel
             // 
-            this.btnCancel.BackColor = System.Drawing.Color.Brown;
+            this.btnCancel.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
             this.btnCancel.DialogResult = System.Windows.Forms.DialogResult.Cancel;
+            this.btnCancel.FlatAppearance.BorderColor = System.Drawing.Color.Black;
             this.btnCancel.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnCancel.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnCancel.ForeColor = System.Drawing.SystemColors.ControlText;
-            this.btnCancel.Location = new System.Drawing.Point(297, 366);
+            this.btnCancel.Font = new System.Drawing.Font("Segoe UI Semibold", 13.25F, System.Drawing.FontStyle.Bold);
+            this.btnCancel.ForeColor = System.Drawing.Color.White;
+            this.btnCancel.Location = new System.Drawing.Point(900, 8);
             this.btnCancel.Margin = new System.Windows.Forms.Padding(2);
             this.btnCancel.Name = "btnCancel";
-            this.btnCancel.Size = new System.Drawing.Size(119, 37);
+            this.btnCancel.Size = new System.Drawing.Size(88, 49);
             this.btnCancel.TabIndex = 4;
-            this.btnCancel.Text = "Cancel";
+            this.btnCancel.Text = "Close";
             this.btnCancel.UseVisualStyleBackColor = false;
             this.btnCancel.Click += new System.EventHandler(this.btnCancel_Click);
+            // 
+            // pnlHeader
+            // 
+            this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
+            this.pnlHeader.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlHeader.Controls.Add(this.pictureBox1);
+            this.pnlHeader.Controls.Add(this.lblTitle);
+            this.pnlHeader.Controls.Add(this.btnCancel);
+            this.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlHeader.Location = new System.Drawing.Point(0, 0);
+            this.pnlHeader.Name = "pnlHeader";
+            this.pnlHeader.Size = new System.Drawing.Size(1000, 64);
+            this.pnlHeader.TabIndex = 65;
+            // 
+            // pnlContent
+            // 
+            this.pnlContent.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlContent.Controls.Add(this.groupBox1);
+            this.pnlContent.Controls.Add(this.btnSave);
+            this.pnlContent.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlContent.Location = new System.Drawing.Point(0, 0);
+            this.pnlContent.Name = "pnlContent";
+            this.pnlContent.Size = new System.Drawing.Size(1000, 600);
+            this.pnlContent.TabIndex = 66;
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Location = new System.Drawing.Point(11, 5);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(110, 52);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox1.TabIndex = 65;
+            this.pictureBox1.TabStop = false;
             // 
             // BookCopyEditorForm
             // 
@@ -231,12 +274,10 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.AutoSize = true;
             this.CancelButton = this.btnCancel;
-            this.ClientSize = new System.Drawing.Size(566, 415);
-            this.Controls.Add(this.btnSave);
-            this.Controls.Add(this.btnCancel);
-            this.Controls.Add(this.lblTitle);
-            this.Controls.Add(this.groupBox1);
-            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedToolWindow;
+            this.ClientSize = new System.Drawing.Size(1000, 600);
+            this.Controls.Add(this.pnlHeader);
+            this.Controls.Add(this.pnlContent);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
             this.Name = "BookCopyEditorForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "AddUpdateBookCopyForm";
@@ -245,6 +286,9 @@
             this.groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBookImage)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).EndInit();
+            this.pnlHeader.ResumeLayout(false);
+            this.pnlContent.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -265,5 +309,8 @@
         private System.Windows.Forms.Button btnCancel;
         private System.Windows.Forms.Label lblBookID;
         private System.Windows.Forms.Button btnSelectBookID;
+        private System.Windows.Forms.Panel pnlHeader;
+        private System.Windows.Forms.Panel pnlContent;
+        private System.Windows.Forms.PictureBox pictureBox1;
     }
 }

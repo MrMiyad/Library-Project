@@ -1,4 +1,5 @@
 ﻿using LibraryManagment.UI.Books.Controls;
+using LibraryManagment.UI.Global;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -18,6 +19,8 @@ namespace LibraryManagment.UI.Book_Copies.Forms
         {
             InitializeComponent();
             _BookCopyID = BookCopyID;
+            HeaderMovmentHelper MovementHelper = new HeaderMovmentHelper(this);
+            pnlHeader.MouseDown += MovementHelper.pnlContent_MouseDown;
         }
 
         private void btnCancel_Click(object sender, EventArgs e)

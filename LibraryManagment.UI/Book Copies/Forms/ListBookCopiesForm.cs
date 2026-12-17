@@ -1,6 +1,8 @@
 ﻿using LibraryManagment.BLL;
 using LibraryManagment.DTO.Enums;
 using LibraryManagment.UI.Books.Forms;
+using LibraryManagment.UI.Global;
+using LibraryManagment.UI.Global_Classes;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -20,6 +22,8 @@ namespace LibraryManagment.UI.Book_Copies.Forms
         public ListBookCopiesForm()
         {
             InitializeComponent();
+            HeaderMovmentHelper MovementHelper = new HeaderMovmentHelper(this);
+            pnlHeader.MouseDown += MovementHelper.pnlContent_MouseDown;
         }
 
         private void frmListBookCopies_Load(object sender, EventArgs e)
@@ -50,7 +54,7 @@ namespace LibraryManagment.UI.Book_Copies.Forms
 
                 dgvListBookCopies.Columns[4].HeaderText = "ISBN";
                 dgvListBookCopies.Columns[4].Width = 180;
-
+                clsStyle.StyleDataGridView(dgvListBookCopies);
             }
         }
 
@@ -143,22 +147,6 @@ namespace LibraryManagment.UI.Book_Copies.Forms
             this.Close();
         }
 
-        private void pbAddBookCopy_Click(object sender, EventArgs e)
-        {
-            if (dgvListBookCopies.CurrentRow == null)
-            {
-                MessageBox.Show("Please select a book copy first.");
-                return;
-            }
-            else
-            {
-
-                BookCopyEditorForm frm = new BookCopyEditorForm();
-                frm.ShowDialog();
-
-                _RefreshBookCopiesList();
-            }
-        }
 
         private void AddTSMI_Click(object sender, EventArgs e)
         {
@@ -248,6 +236,23 @@ namespace LibraryManagment.UI.Book_Copies.Forms
            
             BookCopyInfoForm frm = new BookCopyInfoForm(BookCopyID);
             frm.ShowDialog();
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            if (dgvListBookCopies.CurrentRow == null)
+            {
+                MessageBox.Show("Please select a book copy first.");
+                return;
+            }
+            else
+            {
+
+                BookCopyEditorForm frm = new BookCopyEditorForm();
+                frm.ShowDialog();
+
+                _RefreshBookCopiesList();
+            }
         }
     }
 }

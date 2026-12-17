@@ -1,6 +1,7 @@
 ﻿using LibraryManagment.BLL;
 using LibraryManagment.DTO;
 using LibraryManagment.UI.Books;
+using LibraryManagment.UI.Global;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -185,6 +186,9 @@ namespace LibraryManagment.UI.Book_Copies.Forms
 
         private void BookCopyEditorForm_Load(object sender, EventArgs e)
         {
+            HeaderMovmentHelper MovementHelper = new HeaderMovmentHelper(this);
+            pnlHeader.MouseDown += MovementHelper.pnlContent_MouseDown;
+
             _ResetDefualtValues();
 
             if (_Mode == enMode.Update)

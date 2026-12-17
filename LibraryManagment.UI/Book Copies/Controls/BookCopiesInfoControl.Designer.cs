@@ -59,7 +59,7 @@
             this.groupBox1.Margin = new System.Windows.Forms.Padding(2);
             this.groupBox1.Name = "groupBox1";
             this.groupBox1.Padding = new System.Windows.Forms.Padding(2);
-            this.groupBox1.Size = new System.Drawing.Size(516, 263);
+            this.groupBox1.Size = new System.Drawing.Size(933, 346);
             this.groupBox1.TabIndex = 14;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Book Copy Info";
@@ -68,7 +68,7 @@
             // 
             this.lblCopyID.AutoSize = true;
             this.lblCopyID.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblCopyID.Location = new System.Drawing.Point(121, 53);
+            this.lblCopyID.Location = new System.Drawing.Point(193, 78);
             this.lblCopyID.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblCopyID.Name = "lblCopyID";
             this.lblCopyID.Size = new System.Drawing.Size(60, 25);
@@ -79,7 +79,7 @@
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(6, 53);
+            this.label3.Location = new System.Drawing.Point(78, 78);
             this.label3.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(94, 25);
@@ -90,7 +90,7 @@
             // 
             this.lblBarcode.AutoSize = true;
             this.lblBarcode.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblBarcode.Location = new System.Drawing.Point(119, 162);
+            this.lblBarcode.Location = new System.Drawing.Point(191, 187);
             this.lblBarcode.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblBarcode.Name = "lblBarcode";
             this.lblBarcode.Size = new System.Drawing.Size(60, 25);
@@ -101,7 +101,7 @@
             // 
             this.lbl4.AutoSize = true;
             this.lbl4.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbl4.Location = new System.Drawing.Point(6, 161);
+            this.lbl4.Location = new System.Drawing.Point(78, 186);
             this.lbl4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lbl4.Name = "lbl4";
             this.lbl4.Size = new System.Drawing.Size(98, 25);
@@ -112,7 +112,7 @@
             // 
             this.lblStatus.AutoSize = true;
             this.lblStatus.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblStatus.Location = new System.Drawing.Point(119, 222);
+            this.lblStatus.Location = new System.Drawing.Point(191, 247);
             this.lblStatus.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblStatus.Name = "lblStatus";
             this.lblStatus.Size = new System.Drawing.Size(60, 25);
@@ -123,7 +123,7 @@
             // 
             this.label10.AutoSize = true;
             this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.Location = new System.Drawing.Point(6, 221);
+            this.label10.Location = new System.Drawing.Point(78, 246);
             this.label10.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(79, 25);
@@ -134,7 +134,7 @@
             // 
             this.lblBookID.AutoSize = true;
             this.lblBookID.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblBookID.Location = new System.Drawing.Point(119, 108);
+            this.lblBookID.Location = new System.Drawing.Point(191, 133);
             this.lblBookID.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lblBookID.Name = "lblBookID";
             this.lblBookID.Size = new System.Drawing.Size(60, 25);
@@ -143,10 +143,11 @@
             // 
             // pbBookCopyImage
             // 
-            this.pbBookCopyImage.BackColor = System.Drawing.SystemColors.ControlDark;
-            this.pbBookCopyImage.Location = new System.Drawing.Point(368, 53);
+            this.pbBookCopyImage.BackColor = System.Drawing.Color.White;
+            this.pbBookCopyImage.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pbBookCopyImage.Location = new System.Drawing.Point(675, 39);
             this.pbBookCopyImage.Name = "pbBookCopyImage";
-            this.pbBookCopyImage.Size = new System.Drawing.Size(117, 102);
+            this.pbBookCopyImage.Size = new System.Drawing.Size(234, 272);
             this.pbBookCopyImage.TabIndex = 12;
             this.pbBookCopyImage.TabStop = false;
             // 
@@ -154,7 +155,7 @@
             // 
             this.label2.AutoSize = true;
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(6, 108);
+            this.label2.Location = new System.Drawing.Point(78, 133);
             this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(93, 25);
@@ -168,7 +169,7 @@
             this.BackColor = System.Drawing.Color.White;
             this.Controls.Add(this.groupBox1);
             this.Name = "BookCopiesInfoControl";
-            this.Size = new System.Drawing.Size(532, 285);
+            this.Size = new System.Drawing.Size(950, 369);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbBookCopyImage)).EndInit();
