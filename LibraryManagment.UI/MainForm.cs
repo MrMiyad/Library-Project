@@ -158,5 +158,11 @@ namespace LibraryManagment.UI
         {
             Application.Exit();
         }
+
+        private void listAllBooksToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            AllBooksForm frm = new AllBooksForm();
+            frm.ShowDialog();
+        }
     }
 }

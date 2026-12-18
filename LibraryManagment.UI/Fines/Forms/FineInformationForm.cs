@@ -1,4 +1,5 @@
-﻿using System;
+﻿using LibraryManagment.DTO.Enums;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -52,7 +53,7 @@ namespace LibraryManagment.UI.Fines.Forms
 
 
             lblFineDate.Text=FineData.CreatedAt.ToShortDateString();
-            lblFineStatus.Text = DTO.Enums.FineStatusGetter.GetFineStatusByID((byte)FineData.FineStatus);
+            lblFineStatus.Text = EnumHelper.GetFineStatusByID((byte)FineData.FineStatus);
             lblAmount.Text = FineData.Amount.ToString();
             lblPayDate.Text = FineData.PayDate.HasValue?FineData.PayDate.Value.ToShortDateString():"Not Paid";
             lblUserID.Text = FineData.PaidUserID?.ToString() ?? "Not Paid";

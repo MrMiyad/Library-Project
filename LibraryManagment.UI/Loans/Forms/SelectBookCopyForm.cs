@@ -30,7 +30,6 @@ namespace LibraryManagment.UI.Loans.Forms
 
         private void SelectBookCopyForm_Load(object sender, EventArgs e)
         {
-            cmbSearch.SelectedIndex= 0;
             dtbooks =  BLL.BookCopyService.GetAllBookCopies_View();
             dgvCopies.DataSource = dtbooks;
 
@@ -39,6 +38,11 @@ namespace LibraryManagment.UI.Loans.Forms
 
             clsStyle.StyleDataGridView(dgvCopies);
             dgvCopies.DefaultCellStyle.NullValue = "N/A";
+
+            if (string.IsNullOrEmpty(txtSearch.Text))
+                cmbSearch.SelectedIndex = 0;
+            else
+                txtSearch_TextChanged(null, null);
 
         }
 
@@ -67,6 +71,8 @@ namespace LibraryManagment.UI.Loans.Forms
 
         private void txtSearch_TextChanged(object sender, EventArgs e)
         {
+            if (dtbooks == null) return;
+
            string column=cmbSearch.Text;
            string value=txtSearch.Text.Trim();
             
@@ -84,5 +90,12 @@ namespace LibraryManagment.UI.Loans.Forms
             }
 
         }
+
+        public void SetSerach(string Search,int index)
+        {
+            cmbSearch.SelectedIndex = index;
+            txtSearch.Text=Search;
+        }
+
     }
 }

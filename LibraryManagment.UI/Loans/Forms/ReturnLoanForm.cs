@@ -106,7 +106,13 @@ namespace LibraryManagment.UI.Loans.Forms
                 MessageBoxButtons.YesNo,MessageBoxIcon.Question)==DialogResult.No)
                   return;
 
-            _LoanData.ReturnDate = cbIsDateManual.Checked ? DateTime.Now : dtpReturnDate.Value;
+            _LoanData.ReturnDate = cbIsDateManual.Checked ? dtpReturnDate.Value :DateTime.Now;
+
+            if(_LoanData.ReturnDate < _LoanData.BorrowDate  )
+            {
+                MessageBox.Show("Please Set Return Date To Be After BorrowDate", "Invalid Date", MessageBoxButtons.OK, MessageBoxIcon.Warning );
+                return;
+            }
 
             if(BLL.LoanService.UpdateLoan(_LoanData))
             {

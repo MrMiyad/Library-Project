@@ -20,10 +20,10 @@ namespace LibraryManagment.UI
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            //Application.Run(new LoginForm());
+            Application.Run(new LoginForm());
 
-            clsGlobal.CurrentUser = BLL.UserService.GetUserByID(1);
-            Application.Run(new MainForm());
+            //clsGlobal.CurrentUser = BLL.UserService.GetUserByID(1);
+            //Application.Run(new MainForm());
 
 
         }

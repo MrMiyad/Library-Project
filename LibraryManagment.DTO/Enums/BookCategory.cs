@@ -19,4 +19,6 @@ namespace LibraryManagment.DTO.Enums
         Business = 9,
         Other = 10
     }
+
+
 }

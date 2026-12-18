@@ -86,7 +86,7 @@
             this.llRemoveImage.AutoSize = true;
             this.llRemoveImage.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(254)));
             this.llRemoveImage.LinkColor = System.Drawing.Color.Red;
-            this.llRemoveImage.Location = new System.Drawing.Point(759, 245);
+            this.llRemoveImage.Location = new System.Drawing.Point(750, 245);
             this.llRemoveImage.Name = "llRemoveImage";
             this.llRemoveImage.Size = new System.Drawing.Size(68, 20);
             this.llRemoveImage.TabIndex = 34;
@@ -281,6 +281,7 @@
             this.pbBookImage.Location = new System.Drawing.Point(737, 25);
             this.pbBookImage.Name = "pbBookImage";
             this.pbBookImage.Size = new System.Drawing.Size(197, 214);
+            this.pbBookImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pbBookImage.TabIndex = 63;
             this.pbBookImage.TabStop = false;
             // 

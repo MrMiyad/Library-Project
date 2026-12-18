@@ -46,6 +46,7 @@
     <Compile Include="Customers\CustomerDTO.cs" />
     <Compile Include="Enums\BookCategory.cs" />
     <Compile Include="Enums\BookStatus.cs" />
+    <Compile Include="Enums\EnumHelper.cs" />
     <Compile Include="Fines\FineDTO.cs" />
     <Compile Include="Enums\FineStatus.cs" />
     <Compile Include="Loans\LoanDTO.cs" />

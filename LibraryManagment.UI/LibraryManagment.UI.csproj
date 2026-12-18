@@ -75,11 +75,23 @@
     <Compile Include="Book Copies\Forms\ListBookCopiesForm.Designer.cs">
       <DependentUpon>ListBookCopiesForm.cs</DependentUpon>
     </Compile>
+    <Compile Include="Books\Controls\BookControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Books\Controls\BookControl.Designer.cs">
+      <DependentUpon>BookControl.cs</DependentUpon>
+    </Compile>
     <Compile Include="Books\Controls\BookInfoControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="Books\Controls\BookInfoControl.Designer.cs">
       <DependentUpon>BookInfoControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Books\Forms\AllBooksForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Books\Forms\AllBooksForm.Designer.cs">
+      <DependentUpon>AllBooksForm.cs</DependentUpon>
     </Compile>
     <Compile Include="Books\Forms\BookEditorForm.cs">
       <SubType>Form</SubType>
@@ -275,8 +287,14 @@
     <EmbeddedResource Include="Book Copies\Forms\ListBookCopiesForm.resx">
       <DependentUpon>ListBookCopiesForm.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Books\Controls\BookControl.resx">
+      <DependentUpon>BookControl.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Books\Controls\BookInfoControl.resx">
       <DependentUpon>BookInfoControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Books\Forms\AllBooksForm.resx">
+      <DependentUpon>AllBooksForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Books\Forms\BookEditorForm.resx">
       <DependentUpon>BookEditorForm.cs</DependentUpon>
@@ -408,6 +426,9 @@
     <Folder Include="bin\Debug\" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Resources\wp3272413-wallpaper-hd-dark-blue.jpg" />
+    <None Include="Resources\wp15251614-simple-blue-desktop-wallpapers.jpg" />
+    <None Include="Resources\14731307_rm218-bb-07.jpg" />
     <Content Include="Resources\application_5958740.png" />
     <None Include="Resources\icons8-book-501.png" />
     <Content Include="Resources\ProjectLogo_Placeholder.png" />

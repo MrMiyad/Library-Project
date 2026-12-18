@@ -5,6 +5,8 @@ using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
 using System.Linq;
+using System.Net;
+using System.Security.Policy;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -127,6 +129,57 @@ namespace LibraryManagment.DAL
             }
             return dtAllBook;
         }
+
+
+        public static List<BookCardDTO> GetAllCards()
+        {
+            List<BookCardDTO> list= new List<BookCardDTO>();
+
+
+            using (SqlConnection connection = new SqlConnection(DataAccessSettings.ConnectionString))
+            {
+                string query = @"SELECT Books.BookID,Books.Title,Books.Category,Books.PublicationYear,Books.ImagePath
+                                    FROM Books;";
+
+                using (SqlCommand command = new SqlCommand(query, connection))
+                {
+                    
+
+                    try
+                    {
+                        connection.Open();
+
+                        using (SqlDataReader reader = command.ExecuteReader())
+                        {
+                             while(reader.Read())
+                             {
+                                BookCardDTO bookCard= new BookCardDTO();
+                                bookCard.BookID = (int)reader["BookID"];
+                                bookCard.Title = (string)reader["Title"];
+                                bookCard.Category = (BookCategory)(byte)reader["Category"];
+                                bookCard.PublicationYear = reader["PublicationYear"] == DBNull.Value ? (short?)null : (short)reader["PublicationYear"];
+                                bookCard.ImagePath = reader["ImagePath"] == DBNull.Value ? null : (string)reader["ImagePath"];
+
+                                list.Add(bookCard);
+                                
+                             }
+
+                        }
+                    }
+                    catch (Exception ex)
+                    {
+                        clsLogEvent.Log($"Error in GetAll: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
+                        throw;
+                    }
+
+                }
+
+            }
+            return list;
+        }
+
+  
+
 
         public static int? Add(BookDTO Book)
         {

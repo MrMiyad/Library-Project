@@ -51,11 +51,11 @@ namespace LibraryManagment.UI.Users.Forms
         {
 
             if (string.IsNullOrEmpty(txtCurrentPassword.Text))
-                errorProvider1.SetError(txtCurrentPassword, "Current password is required.");             
+                errorProvider1.SetError(txtCurrentPassword, "Current password is required.");
             else
                 errorProvider1.SetError(txtCurrentPassword, null);
 
-            if(User.PasswordHash !=clsGlobal.ComputeHash(txtCurrentPassword.Text))
+            if (User.PasswordHash != clsGlobal.ComputeHash(txtCurrentPassword.Text))
                 errorProvider1.SetError(txtCurrentPassword, "The password is incorrect.");
             else
                 errorProvider1.SetError(txtCurrentPassword, null);

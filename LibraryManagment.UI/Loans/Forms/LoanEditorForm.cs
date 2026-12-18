@@ -25,7 +25,6 @@ namespace LibraryManagment.UI.Loans.Forms
 
         private int? CopyID = null;
 
-
         public LoanEditorForm(int? customerID = null)
         {
             InitializeComponent();
@@ -46,6 +45,18 @@ namespace LibraryManagment.UI.Loans.Forms
             _LoanID = LoanID;
         }
 
+        public LoanEditorForm(int BookID,bool IsBook)
+        {
+            InitializeComponent();
+            HeaderMovmentHelper movmentHelper = new HeaderMovmentHelper(this);
+            pnlHeader.MouseDown += movmentHelper.pnlContent_MouseDown;
+            _Mode = enFormMode.enAddNew;
+            if(IsBook)
+            {
+                OpenBookCopySelector(BookID);
+            }
+        }
+
 
         private void btnClose_Click(object sender, EventArgs e)
         {
@@ -63,6 +74,12 @@ namespace LibraryManagment.UI.Loans.Forms
             if (_Mode == enFormMode.enAddNew)
             {
                 _ResetForm();
+
+                if (CopyID != 0 && CopyID != null)
+                {
+                    lblBookInfo.Visible = true;
+                    lblBookInfo.Text = $"Selected With ID {CopyID}";
+                }
                 return;
             }
 
@@ -185,6 +202,28 @@ namespace LibraryManagment.UI.Loans.Forms
             }
 
 
+        }
+
+
+        private void OpenBookCopySelector(int BookID)
+        {
+            using (SelectBookCopyForm frm = new SelectBookCopyForm())
+            {
+                frm.SetSerach(BookID.ToString(), 1);
+                frm.ShowDialog();
+
+                if (frm.SelectedBookCopyID != null && frm.SelectedBookCopyID > 0)
+                {
+                    if (!string.IsNullOrEmpty(frm.SelectedBookInfo))
+                    {
+                        CopyID = frm.SelectedBookCopyID;
+                        lblBookInfo.Text = $"{frm.SelectedBookInfo}";
+                        lblBookInfo.Visible = true;
+                    }
+                }
+                else
+                    lblBookInfo.Visible = false;
+            }
         }
 
         private void btnSelectCustomer_Click(object sender, EventArgs e)

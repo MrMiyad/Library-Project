@@ -13,10 +13,10 @@ namespace LibraryManagment
 
         public static void Log(string Message, EventLogEntryType logType)
         {
-            if (!EventLog.SourceExists(AppName))
-            {
-                EventLog.CreateEventSource(AppName, "Application");
-            }
+            //if (!EventLog.SourceExists(AppName))
+            //{
+            //    EventLog.CreateEventSource(AppName, "Application");
+            //}
             EventLog.WriteEntry(AppName, Message, logType);
         }
 

@@ -51,6 +51,11 @@ namespace LibraryManagment.BLL
             return BookRepository.GetAll();
         }
 
+        public static List<BookCardDTO> GetAllBookCards()
+        {
+            return BookRepository.GetAllCards();
+        }
+
 
     }
 }

@@ -23,5 +23,17 @@ namespace LibraryManagment.DTO
 
 
     }
+
+
+    public class BookCardDTO
+    {
+
+        public int BookID { get; set; }
+        public string Title { get; set; } = string.Empty;
+        public BookCategory Category { get; set; }
+        public short? PublicationYear { get; set; }
+        public string ImagePath { get; set; }
+
+    }
 }
 

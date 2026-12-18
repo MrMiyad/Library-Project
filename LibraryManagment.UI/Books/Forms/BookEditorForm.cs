@@ -168,7 +168,7 @@ namespace LibraryManagment.UI.Books.Forms
         {
             if (_Book.ImagePath != pbBookImage.ImageLocation)
             {
-                if (_Book.ImagePath != "")
+                if (!string.IsNullOrEmpty(_Book.ImagePath ))
                 {
                     //first we delete the old image from the folder in case there is any.
 

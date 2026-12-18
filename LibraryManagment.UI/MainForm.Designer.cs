@@ -39,6 +39,7 @@
             this.BookCopiesTSMI = new System.Windows.Forms.ToolStripMenuItem();
             this.AddCopiesTSMI = new System.Windows.Forms.ToolStripMenuItem();
             this.listTMSI = new System.Windows.Forms.ToolStripMenuItem();
+            this.listAllBooksToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.customersToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.listToolStripMenuItem4 = new System.Windows.Forms.ToolStripMenuItem();
             this.addToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
@@ -122,7 +123,8 @@
             this.bookToolStripMenuItem.BackColor = System.Drawing.Color.White;
             this.bookToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.BooksTSMI,
-            this.BookCopiesTSMI});
+            this.BookCopiesTSMI,
+            this.listAllBooksToolStripMenuItem});
             this.bookToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.bookToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_Books;
             this.bookToolStripMenuItem.ImageScaling = System.Windows.Forms.ToolStripItemImageScaling.None;
@@ -140,7 +142,7 @@
             this.BooksTSMI.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.BooksTSMI.Image = global::LibraryManagment.UI.Properties.Resources.icon_Books;
             this.BooksTSMI.Name = "BooksTSMI";
-            this.BooksTSMI.Size = new System.Drawing.Size(269, 46);
+            this.BooksTSMI.Size = new System.Drawing.Size(281, 46);
             this.BooksTSMI.Text = "Books";
             // 
             // AddBookTSMI
@@ -168,7 +170,7 @@
             this.BookCopiesTSMI.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.BookCopiesTSMI.Image = global::LibraryManagment.UI.Properties.Resources.icon_book2;
             this.BookCopiesTSMI.Name = "BookCopiesTSMI";
-            this.BookCopiesTSMI.Size = new System.Drawing.Size(269, 46);
+            this.BookCopiesTSMI.Size = new System.Drawing.Size(281, 46);
             this.BookCopiesTSMI.Text = "Book Copies";
             // 
             // AddCopiesTSMI
@@ -186,6 +188,14 @@
             this.listTMSI.Size = new System.Drawing.Size(313, 46);
             this.listTMSI.Text = "All Book Copies";
             this.listTMSI.Click += new System.EventHandler(this.ListCopiesTSMI_Click);
+            // 
+            // listAllBooksToolStripMenuItem
+            // 
+            this.listAllBooksToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.transaction_history;
+            this.listAllBooksToolStripMenuItem.Name = "listAllBooksToolStripMenuItem";
+            this.listAllBooksToolStripMenuItem.Size = new System.Drawing.Size(281, 46);
+            this.listAllBooksToolStripMenuItem.Text = "List All Books";
+            this.listAllBooksToolStripMenuItem.Click += new System.EventHandler(this.listAllBooksToolStripMenuItem_Click);
             // 
             // customersToolStripMenuItem
             // 
@@ -387,7 +397,9 @@
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblTitle.AutoSize = true;
+            this.lblTitle.BackColor = System.Drawing.Color.Transparent;
             this.lblTitle.Font = new System.Drawing.Font("Segoe UI Semibold", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTitle.ForeColor = System.Drawing.Color.White;
             this.lblTitle.Location = new System.Drawing.Point(689, 672);
             this.lblTitle.Name = "lblTitle";
             this.lblTitle.Size = new System.Drawing.Size(627, 65);
@@ -397,6 +409,7 @@
             // pbLogo
             // 
             this.pbLogo.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.pbLogo.BackColor = System.Drawing.Color.Transparent;
             this.pbLogo.Image = global::LibraryManagment.UI.Properties.Resources.Project_Icon;
             this.pbLogo.Location = new System.Drawing.Point(570, 252);
             this.pbLogo.Name = "pbLogo";
@@ -410,6 +423,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
+            this.BackgroundImage = global::LibraryManagment.UI.Properties.Resources.wp3272413_wallpaper_hd_dark_blue;
             this.ClientSize = new System.Drawing.Size(1484, 756);
             this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.pbLogo);
@@ -462,6 +476,7 @@
         private System.Windows.Forms.ToolStripMenuItem listTMSI;
         private System.Windows.Forms.ToolStripMenuItem ExittoolStripMenu;
         private System.Windows.Forms.Label lblTitle;
+        private System.Windows.Forms.ToolStripMenuItem listAllBooksToolStripMenuItem;
     }
 }
 

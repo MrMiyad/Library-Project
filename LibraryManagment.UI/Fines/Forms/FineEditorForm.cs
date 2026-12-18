@@ -1,4 +1,5 @@
 ﻿using LibraryManagment.DTO;
+using LibraryManagment.DTO.Enums;
 using LibraryManagment.UI.Global;
 using System;
 using System.Collections.Generic;
@@ -56,7 +57,7 @@ namespace LibraryManagment.UI.Fines.Forms
         {
             dtpFineDate.Value = DateTime.Now;
             dtpPayDate.Value = DateTime.Now;
-            cmbStatus.DataSource =new BindingSource(DTO.Enums.FineStatusGetter.GetAllFineStatus(),null);
+            cmbStatus.DataSource =new BindingSource(EnumHelper.GetAllFineStatus(),null);
             cmbStatus.DisplayMember = "Value";
             cmbStatus.ValueMember= "Key";
 

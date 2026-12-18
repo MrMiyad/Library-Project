@@ -62,14 +62,14 @@ namespace LibraryManagment.UI.Global_Classes
             // project images foldr after renaming it
             // with GUID with the same extention, then it will update the sourceFileName with the new name.
 
-            string DestinationFolder = ConfigurationManager.AppSettings["ImagesFolderPath"];
+            string DestinationFolder = Application.StartupPath+"//BookImages";
 
             if (!CreateFolderIfDoesNotExist(DestinationFolder))
             {
                 return false;
             }
 
-            string destinationFile = DestinationFolder + ReplaceFileNameWithGUID(sourceFile);
+            string destinationFile = DestinationFolder +"//"+ ReplaceFileNameWithGUID(sourceFile);
             try
             {
                 File.Copy(sourceFile, destinationFile, true);

@@ -12,4 +12,6 @@ namespace LibraryManagment.DTO.Enums
         Borrowed = 2,
         Maintenance = 3
     }
+
+
 }
