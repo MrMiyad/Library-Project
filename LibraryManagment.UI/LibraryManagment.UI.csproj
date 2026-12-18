@@ -420,18 +420,12 @@
     </ProjectReference>
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\ImageLogin.png" />
-  </ItemGroup>
-  <ItemGroup>
     <Folder Include="bin\Debug\" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\wp3272413-wallpaper-hd-dark-blue.jpg" />
     <None Include="Resources\wp15251614-simple-blue-desktop-wallpapers.jpg" />
     <None Include="Resources\14731307_rm218-bb-07.jpg" />
-    <Content Include="Resources\application_5958740.png" />
-    <None Include="Resources\icons8-book-501.png" />
-    <Content Include="Resources\ProjectLogo_Placeholder.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

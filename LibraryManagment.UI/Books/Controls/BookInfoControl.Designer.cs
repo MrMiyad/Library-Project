@@ -241,6 +241,7 @@
             this.pbBookImage.Location = new System.Drawing.Point(684, 18);
             this.pbBookImage.Name = "pbBookImage";
             this.pbBookImage.Size = new System.Drawing.Size(225, 256);
+            this.pbBookImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pbBookImage.TabIndex = 12;
             this.pbBookImage.TabStop = false;
             // 

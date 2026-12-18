@@ -22,9 +22,6 @@ namespace LibraryManagment.UI
             Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(new LoginForm());
 
-            //clsGlobal.CurrentUser = BLL.UserService.GetUserByID(1);
-            //Application.Run(new MainForm());
-
 
         }
     }
