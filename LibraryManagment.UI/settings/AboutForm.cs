@@ -20,7 +20,7 @@ namespace LibraryManagment.UI.settings
             pnlHeader.MouseDown += MovementHelper.pnlContent_MouseDown;
         }
 
-        private void btnOK_Click(object sender, EventArgs e)
+        private void btnClose_Click(object sender, EventArgs e)
         {
             this.Close();
         }

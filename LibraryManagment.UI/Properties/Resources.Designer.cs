@@ -63,16 +63,6 @@ namespace LibraryManagment.UI.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap _14731307_rm218_bb_07 {
-            get {
-                object obj = ResourceManager.GetObject("14731307_rm218-bb-07", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
         internal static System.Drawing.Bitmap icon_active_user {
             get {
                 object obj = ResourceManager.GetObject("icon_active-user", resourceCulture);
@@ -276,16 +266,6 @@ namespace LibraryManagment.UI.Properties {
         internal static System.Drawing.Bitmap transaction_history {
             get {
                 object obj = ResourceManager.GetObject("transaction-history", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap wp15251614_simple_blue_desktop_wallpapers {
-            get {
-                object obj = ResourceManager.GetObject("wp15251614-simple-blue-desktop-wallpapers", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

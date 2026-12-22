@@ -131,7 +131,7 @@ namespace LibraryManagment.UI.Loans.Forms
             }      
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void AddFine_Click(object sender, EventArgs e)
         {
             using (Form frm=new Fines.Forms.FineEditorForm(_LoanID,true))
             {

@@ -29,8 +29,8 @@ namespace LibraryManagment.UI.Loans.Forms
         }
 
         private void SelectBookCopyForm_Load(object sender, EventArgs e)
-        {
-            dtbooks =  BLL.BookCopyService.GetAllBookCopies_View();
+        {      
+            dtbooks =  BLL.BookCopyService.GetAllAvailableCopies();
             dgvCopies.DataSource = dtbooks;
 
 

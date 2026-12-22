@@ -29,19 +29,19 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            this.btnClose = new System.Windows.Forms.Button();
             this.lblTitle = new System.Windows.Forms.Label();
             this.pnlHeader = new System.Windows.Forms.Panel();
+            this.btnClose = new Guna.UI2.WinForms.Guna2Button();
+            this.pbIcon = new System.Windows.Forms.PictureBox();
             this.lblTitleSelectCustomer = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
-            this.btnSelectCustomer = new System.Windows.Forms.Button();
-            this.btnSelectBookCopy = new System.Windows.Forms.Button();
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.pnlContent = new System.Windows.Forms.Panel();
+            this.btnSave = new Guna.UI2.WinForms.Guna2Button();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.btnSave = new System.Windows.Forms.Button();
+            this.loanSummeryControl = new LibraryManagment.UI.Loans.Controls.LoanSummeryControl();
             this.pnlInput = new System.Windows.Forms.Panel();
             this.lblBookInfo = new System.Windows.Forms.Label();
             this.txtLoanFee = new System.Windows.Forms.TextBox();
@@ -49,30 +49,15 @@
             this.dtpDueDate = new System.Windows.Forms.DateTimePicker();
             this.dtpBorrowDate = new System.Windows.Forms.DateTimePicker();
             this.errorProvider = new System.Windows.Forms.ErrorProvider(this.components);
-            this.loanSummeryControl = new LibraryManagment.UI.Loans.Controls.LoanSummeryControl();
-            this.pbIcon = new System.Windows.Forms.PictureBox();
+            this.btnSelectCustomer = new Guna.UI2.WinForms.Guna2Button();
+            this.btnSelectBookCopy = new Guna.UI2.WinForms.Guna2Button();
             this.pnlHeader.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).BeginInit();
             this.pnlContent.SuspendLayout();
             this.panel1.SuspendLayout();
             this.pnlInput.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).BeginInit();
             this.SuspendLayout();
-            // 
-            // btnClose
-            // 
-            this.btnClose.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
-            this.btnClose.FlatAppearance.BorderColor = System.Drawing.Color.Black;
-            this.btnClose.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnClose.Font = new System.Drawing.Font("Segoe UI Semibold", 13.25F, System.Drawing.FontStyle.Bold);
-            this.btnClose.ForeColor = System.Drawing.Color.White;
-            this.btnClose.Location = new System.Drawing.Point(903, 9);
-            this.btnClose.Name = "btnClose";
-            this.btnClose.Size = new System.Drawing.Size(84, 50);
-            this.btnClose.TabIndex = 2;
-            this.btnClose.Text = "Close";
-            this.btnClose.UseVisualStyleBackColor = false;
-            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
             // 
             // lblTitle
             // 
@@ -89,14 +74,41 @@
             // 
             this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.pnlHeader.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlHeader.Controls.Add(this.pbIcon);
             this.pnlHeader.Controls.Add(this.btnClose);
+            this.pnlHeader.Controls.Add(this.pbIcon);
             this.pnlHeader.Controls.Add(this.lblTitle);
             this.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnlHeader.Location = new System.Drawing.Point(0, 0);
             this.pnlHeader.Name = "pnlHeader";
             this.pnlHeader.Size = new System.Drawing.Size(1000, 67);
             this.pnlHeader.TabIndex = 1;
+            // 
+            // btnClose
+            // 
+            this.btnClose.BorderRadius = 20;
+            this.btnClose.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnClose.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnClose.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnClose.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnClose.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
+            this.btnClose.Font = new System.Drawing.Font("Segoe UI Semibold", 13.25F, System.Drawing.FontStyle.Bold);
+            this.btnClose.ForeColor = System.Drawing.Color.White;
+            this.btnClose.Location = new System.Drawing.Point(838, 7);
+            this.btnClose.Name = "btnClose";
+            this.btnClose.Size = new System.Drawing.Size(149, 52);
+            this.btnClose.TabIndex = 74;
+            this.btnClose.Text = "Close";
+            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
+            // 
+            // pbIcon
+            // 
+            this.pbIcon.Image = global::LibraryManagment.UI.Properties.Resources.icon_edit;
+            this.pbIcon.Location = new System.Drawing.Point(11, 7);
+            this.pbIcon.Name = "pbIcon";
+            this.pbIcon.Size = new System.Drawing.Size(110, 52);
+            this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbIcon.TabIndex = 4;
+            this.pbIcon.TabStop = false;
             // 
             // lblTitleSelectCustomer
             // 
@@ -117,32 +129,6 @@
             this.label1.Size = new System.Drawing.Size(213, 32);
             this.label1.TabIndex = 3;
             this.label1.Text = "Select Book Copy :";
-            // 
-            // btnSelectCustomer
-            // 
-            this.btnSelectCustomer.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
-            this.btnSelectCustomer.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
-            this.btnSelectCustomer.ForeColor = System.Drawing.Color.White;
-            this.btnSelectCustomer.Location = new System.Drawing.Point(263, 10);
-            this.btnSelectCustomer.Name = "btnSelectCustomer";
-            this.btnSelectCustomer.Size = new System.Drawing.Size(197, 45);
-            this.btnSelectCustomer.TabIndex = 4;
-            this.btnSelectCustomer.Text = "Select";
-            this.btnSelectCustomer.UseVisualStyleBackColor = false;
-            this.btnSelectCustomer.Click += new System.EventHandler(this.btnSelectCustomer_Click);
-            // 
-            // btnSelectBookCopy
-            // 
-            this.btnSelectBookCopy.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
-            this.btnSelectBookCopy.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
-            this.btnSelectBookCopy.ForeColor = System.Drawing.Color.White;
-            this.btnSelectBookCopy.Location = new System.Drawing.Point(263, 129);
-            this.btnSelectBookCopy.Name = "btnSelectBookCopy";
-            this.btnSelectBookCopy.Size = new System.Drawing.Size(197, 45);
-            this.btnSelectBookCopy.TabIndex = 5;
-            this.btnSelectBookCopy.Text = "Select";
-            this.btnSelectBookCopy.UseVisualStyleBackColor = false;
-            this.btnSelectBookCopy.Click += new System.EventHandler(this.btnSelectBookCopy_Click);
             // 
             // label2
             // 
@@ -177,14 +163,32 @@
             // pnlContent
             // 
             this.pnlContent.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlContent.Controls.Add(this.panel1);
             this.pnlContent.Controls.Add(this.btnSave);
+            this.pnlContent.Controls.Add(this.panel1);
             this.pnlContent.Controls.Add(this.pnlInput);
             this.pnlContent.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnlContent.Location = new System.Drawing.Point(0, 0);
             this.pnlContent.Name = "pnlContent";
             this.pnlContent.Size = new System.Drawing.Size(1000, 600);
             this.pnlContent.TabIndex = 10;
+            // 
+            // btnSave
+            // 
+            this.btnSave.BackColor = System.Drawing.Color.Transparent;
+            this.btnSave.BorderRadius = 20;
+            this.btnSave.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnSave.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnSave.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnSave.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnSave.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this.btnSave.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
+            this.btnSave.ForeColor = System.Drawing.Color.White;
+            this.btnSave.Location = new System.Drawing.Point(796, 532);
+            this.btnSave.Name = "btnSave";
+            this.btnSave.Size = new System.Drawing.Size(192, 55);
+            this.btnSave.TabIndex = 92;
+            this.btnSave.Text = "Confirm";
+            this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
             // 
             // panel1
             // 
@@ -195,27 +199,24 @@
             this.panel1.Size = new System.Drawing.Size(976, 209);
             this.panel1.TabIndex = 15;
             // 
-            // btnSave
+            // loanSummeryControl
             // 
-            this.btnSave.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
-            this.btnSave.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
-            this.btnSave.ForeColor = System.Drawing.Color.White;
-            this.btnSave.Location = new System.Drawing.Point(757, 526);
-            this.btnSave.Name = "btnSave";
-            this.btnSave.Size = new System.Drawing.Size(230, 61);
-            this.btnSave.TabIndex = 9;
-            this.btnSave.Text = "Confirm";
-            this.btnSave.UseVisualStyleBackColor = false;
-            this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
+            this.loanSummeryControl.LoanData = null;
+            this.loanSummeryControl.Location = new System.Drawing.Point(-1, -1);
+            this.loanSummeryControl.Margin = new System.Windows.Forms.Padding(4);
+            this.loanSummeryControl.Name = "loanSummeryControl";
+            this.loanSummeryControl.Size = new System.Drawing.Size(976, 209);
+            this.loanSummeryControl.TabIndex = 0;
+            this.loanSummeryControl.Visible = false;
             // 
             // pnlInput
             // 
+            this.pnlInput.Controls.Add(this.btnSelectBookCopy);
+            this.pnlInput.Controls.Add(this.btnSelectCustomer);
             this.pnlInput.Controls.Add(this.lblTitleSelectCustomer);
             this.pnlInput.Controls.Add(this.label1);
-            this.pnlInput.Controls.Add(this.btnSelectBookCopy);
             this.pnlInput.Controls.Add(this.lblBookInfo);
             this.pnlInput.Controls.Add(this.txtLoanFee);
-            this.pnlInput.Controls.Add(this.btnSelectCustomer);
             this.pnlInput.Controls.Add(this.lblCustomerInfo);
             this.pnlInput.Controls.Add(this.label3);
             this.pnlInput.Controls.Add(this.label2);
@@ -231,7 +232,7 @@
             // 
             this.lblBookInfo.AutoSize = true;
             this.lblBookInfo.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.lblBookInfo.Location = new System.Drawing.Point(260, 176);
+            this.lblBookInfo.Location = new System.Drawing.Point(262, 179);
             this.lblBookInfo.Name = "lblBookInfo";
             this.lblBookInfo.Size = new System.Drawing.Size(68, 17);
             this.lblBookInfo.TabIndex = 12;
@@ -251,7 +252,7 @@
             // 
             this.lblCustomerInfo.AutoSize = true;
             this.lblCustomerInfo.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F);
-            this.lblCustomerInfo.Location = new System.Drawing.Point(260, 58);
+            this.lblCustomerInfo.Location = new System.Drawing.Point(260, 62);
             this.lblCustomerInfo.Name = "lblCustomerInfo";
             this.lblCustomerInfo.Size = new System.Drawing.Size(96, 17);
             this.lblCustomerInfo.TabIndex = 11;
@@ -282,25 +283,41 @@
             // 
             this.errorProvider.ContainerControl = this;
             // 
-            // loanSummeryControl
+            // btnSelectCustomer
             // 
-            this.loanSummeryControl.LoanData = null;
-            this.loanSummeryControl.Location = new System.Drawing.Point(-1, -1);
-            this.loanSummeryControl.Margin = new System.Windows.Forms.Padding(4);
-            this.loanSummeryControl.Name = "loanSummeryControl";
-            this.loanSummeryControl.Size = new System.Drawing.Size(976, 209);
-            this.loanSummeryControl.TabIndex = 0;
-            this.loanSummeryControl.Visible = false;
+            this.btnSelectCustomer.BackColor = System.Drawing.Color.Transparent;
+            this.btnSelectCustomer.BorderRadius = 20;
+            this.btnSelectCustomer.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnSelectCustomer.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnSelectCustomer.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnSelectCustomer.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnSelectCustomer.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this.btnSelectCustomer.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
+            this.btnSelectCustomer.ForeColor = System.Drawing.Color.White;
+            this.btnSelectCustomer.Location = new System.Drawing.Point(250, 14);
+            this.btnSelectCustomer.Name = "btnSelectCustomer";
+            this.btnSelectCustomer.Size = new System.Drawing.Size(180, 45);
+            this.btnSelectCustomer.TabIndex = 92;
+            this.btnSelectCustomer.Text = "Select";
+            this.btnSelectCustomer.Click += new System.EventHandler(this.btnSelectCustomer_Click);
             // 
-            // pbIcon
+            // btnSelectBookCopy
             // 
-            this.pbIcon.Image = global::LibraryManagment.UI.Properties.Resources.icon_edit;
-            this.pbIcon.Location = new System.Drawing.Point(11, 7);
-            this.pbIcon.Name = "pbIcon";
-            this.pbIcon.Size = new System.Drawing.Size(110, 52);
-            this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbIcon.TabIndex = 4;
-            this.pbIcon.TabStop = false;
+            this.btnSelectBookCopy.BackColor = System.Drawing.Color.Transparent;
+            this.btnSelectBookCopy.BorderRadius = 20;
+            this.btnSelectBookCopy.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnSelectBookCopy.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnSelectBookCopy.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnSelectBookCopy.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnSelectBookCopy.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this.btnSelectBookCopy.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
+            this.btnSelectBookCopy.ForeColor = System.Drawing.Color.White;
+            this.btnSelectBookCopy.Location = new System.Drawing.Point(250, 129);
+            this.btnSelectBookCopy.Name = "btnSelectBookCopy";
+            this.btnSelectBookCopy.Size = new System.Drawing.Size(180, 45);
+            this.btnSelectBookCopy.TabIndex = 93;
+            this.btnSelectBookCopy.Text = "Select";
+            this.btnSelectBookCopy.Click += new System.EventHandler(this.btnSelectBookCopy_Click);
             // 
             // LoanEditorForm
             // 
@@ -317,25 +334,21 @@
             this.Load += new System.EventHandler(this.LoanEditorForm_Load);
             this.pnlHeader.ResumeLayout(false);
             this.pnlHeader.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).EndInit();
             this.pnlContent.ResumeLayout(false);
             this.panel1.ResumeLayout(false);
             this.pnlInput.ResumeLayout(false);
             this.pnlInput.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).EndInit();
             this.ResumeLayout(false);
 
         }
 
         #endregion
-
-        private System.Windows.Forms.Button btnClose;
         private System.Windows.Forms.Label lblTitle;
         private System.Windows.Forms.Panel pnlHeader;
         private System.Windows.Forms.Label lblTitleSelectCustomer;
         private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Button btnSelectCustomer;
-        private System.Windows.Forms.Button btnSelectBookCopy;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
@@ -349,7 +362,10 @@
         private System.Windows.Forms.ErrorProvider errorProvider;
         private Controls.LoanSummeryControl loanSummeryControl;
         private System.Windows.Forms.Panel pnlInput;
-        private System.Windows.Forms.Button btnSave;
         private System.Windows.Forms.PictureBox pbIcon;
+        private Guna.UI2.WinForms.Guna2Button btnClose;
+        private Guna.UI2.WinForms.Guna2Button btnSave;
+        private Guna.UI2.WinForms.Guna2Button btnSelectBookCopy;
+        private Guna.UI2.WinForms.Guna2Button btnSelectCustomer;
     }
 }

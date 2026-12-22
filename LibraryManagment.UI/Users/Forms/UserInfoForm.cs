@@ -24,12 +24,16 @@ namespace LibraryManagment.UI.Users.Forms
 
         private void btnLogin_Click(object sender, EventArgs e)
         {
-            this.Close();
         }
 
         private void UserInfoForm_Load(object sender, EventArgs e)
         {
             userInfoControl1.LoadUserInfo(userID);
+        }
+
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
 }

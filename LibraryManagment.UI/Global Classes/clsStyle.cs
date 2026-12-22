@@ -23,7 +23,7 @@ namespace LibraryManagment.UI.Global_Classes
             d.AllowUserToResizeRows = false;
             d.MultiSelect = false;
             d.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            d.CellBorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
+            d.CellBorderStyle = DataGridViewCellBorderStyle.Single;
             d.EnableHeadersVisualStyles = false;
             d.ColumnHeadersDefaultCellStyle.BackColor = Color.FromArgb(35, 45, 65);
             d.ColumnHeadersDefaultCellStyle.ForeColor = Color.White;
@@ -31,7 +31,7 @@ namespace LibraryManagment.UI.Global_Classes
             d.ColumnHeadersHeight = 40;
             d.RowTemplate.Height = 35;
             d.DefaultCellStyle.Font = new Font("Segoe UI", 14);
-            d.DefaultCellStyle.SelectionBackColor = Color.FromArgb(220, 235, 250);
+            d.DefaultCellStyle.SelectionBackColor = Color.LightBlue;
             d.DefaultCellStyle.SelectionForeColor = Color.Black;
             d.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
 

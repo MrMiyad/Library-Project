@@ -80,7 +80,7 @@
             this.menuStripMain.Location = new System.Drawing.Point(0, 0);
             this.menuStripMain.Name = "menuStripMain";
             this.menuStripMain.Padding = new System.Windows.Forms.Padding(8, 5, 8, 5);
-            this.menuStripMain.Size = new System.Drawing.Size(1484, 72);
+            this.menuStripMain.Size = new System.Drawing.Size(1386, 72);
             this.menuStripMain.TabIndex = 0;
             this.menuStripMain.Text = "menuStrip1";
             // 
@@ -400,7 +400,7 @@
             this.lblTitle.BackColor = System.Drawing.Color.Transparent;
             this.lblTitle.Font = new System.Drawing.Font("Segoe UI Semibold", 36F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTitle.ForeColor = System.Drawing.Color.White;
-            this.lblTitle.Location = new System.Drawing.Point(689, 672);
+            this.lblTitle.Location = new System.Drawing.Point(660, 667);
             this.lblTitle.Name = "lblTitle";
             this.lblTitle.Size = new System.Drawing.Size(627, 65);
             this.lblTitle.TabIndex = 2;
@@ -411,7 +411,7 @@
             this.pbLogo.Anchor = System.Windows.Forms.AnchorStyles.None;
             this.pbLogo.BackColor = System.Drawing.Color.Transparent;
             this.pbLogo.Image = global::LibraryManagment.UI.Properties.Resources.Project_Icon;
-            this.pbLogo.Location = new System.Drawing.Point(570, 252);
+            this.pbLogo.Location = new System.Drawing.Point(521, 252);
             this.pbLogo.Name = "pbLogo";
             this.pbLogo.Size = new System.Drawing.Size(395, 280);
             this.pbLogo.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -424,7 +424,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(247)))), ((int)(((byte)(250)))));
             this.BackgroundImage = global::LibraryManagment.UI.Properties.Resources.wp3272413_wallpaper_hd_dark_blue;
-            this.ClientSize = new System.Drawing.Size(1484, 756);
+            this.ClientSize = new System.Drawing.Size(1386, 756);
             this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.pbLogo);
             this.Controls.Add(this.menuStripMain);

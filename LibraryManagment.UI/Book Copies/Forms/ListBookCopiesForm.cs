@@ -54,6 +54,7 @@ namespace LibraryManagment.UI.Book_Copies.Forms
 
                 dgvListBookCopies.Columns[4].HeaderText = "ISBN";
                 dgvListBookCopies.Columns[4].Width = 180;
+              
                 clsStyle.StyleDataGridView(dgvListBookCopies);
             }
         }
@@ -238,7 +239,7 @@ namespace LibraryManagment.UI.Book_Copies.Forms
             frm.ShowDialog();
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void btnAdd_Click(object sender, EventArgs e)
         {
             if (dgvListBookCopies.CurrentRow == null)
             {

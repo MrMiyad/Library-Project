@@ -23,14 +23,16 @@ namespace LibraryManagment.UI.Book_Copies.Forms
             pnlHeader.MouseDown += MovementHelper.pnlContent_MouseDown;
         }
 
-        private void btnCancel_Click(object sender, EventArgs e)
-        {
-            this.Close();
-        }
-
+     
         private void BookCopyInfoForm_Load(object sender, EventArgs e)
         {
             bookCopiesInfoControl1.LoadInfo(_BookCopyID);
+
+        }
+
+        private void btnCancel_Click(object sender, EventArgs e)
+        {
+            this.Close();
 
         }
     }
