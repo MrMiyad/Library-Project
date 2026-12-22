@@ -30,10 +30,10 @@
         {
             this.components = new System.ComponentModel.Container();
             this.pnlHeader = new System.Windows.Forms.Panel();
-            this.btnClose = new System.Windows.Forms.Button();
+            this.btnClose = new Guna.UI2.WinForms.Guna2Button();
+            this.pbIcon = new System.Windows.Forms.PictureBox();
             this.lblTitle = new System.Windows.Forms.Label();
             this.pnlContent = new System.Windows.Forms.Panel();
-            this.btnSave = new System.Windows.Forms.Button();
             this.pnlInput = new System.Windows.Forms.Panel();
             this.lblPayDateTitle = new System.Windows.Forms.Label();
             this.dtpPayDate = new System.Windows.Forms.DateTimePicker();
@@ -43,26 +43,26 @@
             this.label1 = new System.Windows.Forms.Label();
             this.lblTitleSelectCustomer = new System.Windows.Forms.Label();
             this.txtAmount = new System.Windows.Forms.TextBox();
-            this.btnSelectLoan = new System.Windows.Forms.Button();
             this.lblLoanInfo = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.dtpFineDate = new System.Windows.Forms.DateTimePicker();
             this.errorProvider = new System.Windows.Forms.ErrorProvider(this.components);
-            this.pbIcon = new System.Windows.Forms.PictureBox();
+            this.btnSave = new Guna.UI2.WinForms.Guna2Button();
+            this.btnSelectLoan = new Guna.UI2.WinForms.Guna2Button();
             this.pnlHeader.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).BeginInit();
             this.pnlContent.SuspendLayout();
             this.pnlInput.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).BeginInit();
             this.SuspendLayout();
             // 
             // pnlHeader
             // 
             this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.pnlHeader.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlHeader.Controls.Add(this.pbIcon);
             this.pnlHeader.Controls.Add(this.btnClose);
+            this.pnlHeader.Controls.Add(this.pbIcon);
             this.pnlHeader.Controls.Add(this.lblTitle);
             this.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnlHeader.Font = new System.Drawing.Font("Segoe UI Semibold", 29.25F, System.Drawing.FontStyle.Bold);
@@ -73,18 +73,30 @@
             // 
             // btnClose
             // 
-            this.btnClose.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
-            this.btnClose.FlatAppearance.BorderColor = System.Drawing.Color.Black;
-            this.btnClose.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnClose.BorderRadius = 20;
+            this.btnClose.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnClose.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnClose.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnClose.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnClose.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
             this.btnClose.Font = new System.Drawing.Font("Segoe UI Semibold", 13.25F, System.Drawing.FontStyle.Bold);
             this.btnClose.ForeColor = System.Drawing.Color.White;
-            this.btnClose.Location = new System.Drawing.Point(898, 9);
+            this.btnClose.Location = new System.Drawing.Point(838, 7);
             this.btnClose.Name = "btnClose";
-            this.btnClose.Size = new System.Drawing.Size(89, 50);
-            this.btnClose.TabIndex = 2;
+            this.btnClose.Size = new System.Drawing.Size(149, 52);
+            this.btnClose.TabIndex = 71;
             this.btnClose.Text = "Close";
-            this.btnClose.UseVisualStyleBackColor = false;
             this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
+            // 
+            // pbIcon
+            // 
+            this.pbIcon.Image = global::LibraryManagment.UI.Properties.Resources.icon_edit;
+            this.pbIcon.Location = new System.Drawing.Point(11, 7);
+            this.pbIcon.Name = "pbIcon";
+            this.pbIcon.Size = new System.Drawing.Size(110, 52);
+            this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbIcon.TabIndex = 4;
+            this.pbIcon.TabStop = false;
             // 
             // lblTitle
             // 
@@ -108,23 +120,9 @@
             this.pnlContent.Size = new System.Drawing.Size(1000, 600);
             this.pnlContent.TabIndex = 12;
             // 
-            // btnSave
-            // 
-            this.btnSave.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
-            this.btnSave.FlatAppearance.BorderColor = System.Drawing.Color.Black;
-            this.btnSave.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnSave.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
-            this.btnSave.ForeColor = System.Drawing.Color.White;
-            this.btnSave.Location = new System.Drawing.Point(757, 526);
-            this.btnSave.Name = "btnSave";
-            this.btnSave.Size = new System.Drawing.Size(230, 61);
-            this.btnSave.TabIndex = 9;
-            this.btnSave.Text = "Confirm";
-            this.btnSave.UseVisualStyleBackColor = false;
-            this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
-            // 
             // pnlInput
             // 
+            this.pnlInput.Controls.Add(this.btnSelectLoan);
             this.pnlInput.Controls.Add(this.lblPayDateTitle);
             this.pnlInput.Controls.Add(this.dtpPayDate);
             this.pnlInput.Controls.Add(this.label2);
@@ -133,7 +131,6 @@
             this.pnlInput.Controls.Add(this.label1);
             this.pnlInput.Controls.Add(this.lblTitleSelectCustomer);
             this.pnlInput.Controls.Add(this.txtAmount);
-            this.pnlInput.Controls.Add(this.btnSelectLoan);
             this.pnlInput.Controls.Add(this.lblLoanInfo);
             this.pnlInput.Controls.Add(this.label3);
             this.pnlInput.Controls.Add(this.label4);
@@ -146,10 +143,10 @@
             // lblPayDateTitle
             // 
             this.lblPayDateTitle.AutoSize = true;
-            this.lblPayDateTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 12.25F);
+            this.lblPayDateTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F);
             this.lblPayDateTitle.Location = new System.Drawing.Point(443, 100);
             this.lblPayDateTitle.Name = "lblPayDateTitle";
-            this.lblPayDateTitle.Size = new System.Drawing.Size(88, 20);
+            this.lblPayDateTitle.Size = new System.Drawing.Size(121, 29);
             this.lblPayDateTitle.TabIndex = 3;
             this.lblPayDateTitle.Text = "Pay Date :";
             this.lblPayDateTitle.Visible = false;
@@ -160,7 +157,7 @@
             this.dtpPayDate.CalendarFont = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.dtpPayDate.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.dtpPayDate.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpPayDate.Location = new System.Drawing.Point(447, 123);
+            this.dtpPayDate.Location = new System.Drawing.Point(577, 102);
             this.dtpPayDate.Name = "dtpPayDate";
             this.dtpPayDate.Size = new System.Drawing.Size(270, 26);
             this.dtpPayDate.TabIndex = 23;
@@ -227,21 +224,6 @@
             this.txtAmount.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtAmount_KeyPress);
             this.txtAmount.Validating += new System.ComponentModel.CancelEventHandler(this.txtAmount_Validating);
             // 
-            // btnSelectLoan
-            // 
-            this.btnSelectLoan.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
-            this.btnSelectLoan.FlatAppearance.BorderColor = System.Drawing.Color.Black;
-            this.btnSelectLoan.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnSelectLoan.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
-            this.btnSelectLoan.ForeColor = System.Drawing.Color.White;
-            this.btnSelectLoan.Location = new System.Drawing.Point(193, 10);
-            this.btnSelectLoan.Name = "btnSelectLoan";
-            this.btnSelectLoan.Size = new System.Drawing.Size(197, 45);
-            this.btnSelectLoan.TabIndex = 4;
-            this.btnSelectLoan.Text = "Select";
-            this.btnSelectLoan.UseVisualStyleBackColor = false;
-            this.btnSelectLoan.Click += new System.EventHandler(this.btnSelectLoan_Click);
-            // 
             // lblLoanInfo
             // 
             this.lblLoanInfo.AutoSize = true;
@@ -287,15 +269,41 @@
             // 
             this.errorProvider.ContainerControl = this;
             // 
-            // pbIcon
+            // btnSave
             // 
-            this.pbIcon.Image = global::LibraryManagment.UI.Properties.Resources.icon_edit;
-            this.pbIcon.Location = new System.Drawing.Point(11, 7);
-            this.pbIcon.Name = "pbIcon";
-            this.pbIcon.Size = new System.Drawing.Size(110, 52);
-            this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbIcon.TabIndex = 4;
-            this.pbIcon.TabStop = false;
+            this.btnSave.BackColor = System.Drawing.Color.Transparent;
+            this.btnSave.BorderRadius = 20;
+            this.btnSave.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnSave.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnSave.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnSave.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnSave.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this.btnSave.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
+            this.btnSave.ForeColor = System.Drawing.Color.White;
+            this.btnSave.Location = new System.Drawing.Point(794, 532);
+            this.btnSave.Name = "btnSave";
+            this.btnSave.Size = new System.Drawing.Size(192, 55);
+            this.btnSave.TabIndex = 92;
+            this.btnSave.Text = "Confirm";
+            this.btnSave.Click += new System.EventHandler(this.btnSave_Click);
+            // 
+            // btnSelectLoan
+            // 
+            this.btnSelectLoan.BackColor = System.Drawing.Color.Transparent;
+            this.btnSelectLoan.BorderRadius = 20;
+            this.btnSelectLoan.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnSelectLoan.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnSelectLoan.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnSelectLoan.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnSelectLoan.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this.btnSelectLoan.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
+            this.btnSelectLoan.ForeColor = System.Drawing.Color.White;
+            this.btnSelectLoan.Location = new System.Drawing.Point(184, 12);
+            this.btnSelectLoan.Name = "btnSelectLoan";
+            this.btnSelectLoan.Size = new System.Drawing.Size(180, 45);
+            this.btnSelectLoan.TabIndex = 91;
+            this.btnSelectLoan.Text = "Select";
+            this.btnSelectLoan.Click += new System.EventHandler(this.btnSelectLoan_Click);
             // 
             // FineEditorForm
             // 
@@ -312,11 +320,11 @@
             this.Load += new System.EventHandler(this.FineEditorForm_Load);
             this.pnlHeader.ResumeLayout(false);
             this.pnlHeader.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).EndInit();
             this.pnlContent.ResumeLayout(false);
             this.pnlInput.ResumeLayout(false);
             this.pnlInput.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -324,14 +332,11 @@
         #endregion
 
         private System.Windows.Forms.Panel pnlHeader;
-        private System.Windows.Forms.Button btnClose;
         private System.Windows.Forms.Label lblTitle;
         private System.Windows.Forms.Panel pnlContent;
-        private System.Windows.Forms.Button btnSave;
         private System.Windows.Forms.Panel pnlInput;
         private System.Windows.Forms.Label lblTitleSelectCustomer;
         private System.Windows.Forms.TextBox txtAmount;
-        private System.Windows.Forms.Button btnSelectLoan;
         private System.Windows.Forms.Label lblLoanInfo;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label4;
@@ -344,5 +349,8 @@
         private System.Windows.Forms.ErrorProvider errorProvider;
         private System.Windows.Forms.Label lblPayDateTitle;
         private System.Windows.Forms.PictureBox pbIcon;
+        private Guna.UI2.WinForms.Guna2Button btnClose;
+        private Guna.UI2.WinForms.Guna2Button btnSave;
+        private Guna.UI2.WinForms.Guna2Button btnSelectLoan;
     }
 }

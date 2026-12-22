@@ -51,7 +51,7 @@ namespace LibraryManagment.UI.Fines.Forms
 
 
 
-        private void button1_Click(object sender, EventArgs e)
+        private void btnAdd_Click(object sender, EventArgs e)
         {
             using (FineEditorForm frm=new FineEditorForm())
             {
