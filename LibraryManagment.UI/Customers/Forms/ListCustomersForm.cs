@@ -60,12 +60,13 @@ namespace LibraryManagment.UI.Customers.Forms
             lRecordCustomers.Text = dgvListCustomers.Rows.Count.ToString();
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void btnAdd_Click(object sender, EventArgs e)
         {
             AddUpdateCustomerForm addCustomerForm = new AddUpdateCustomerForm();
             addCustomerForm.ShowDialog();
             ListCustomersForm_Load(null, null);
         }
+
 
         private void cbFilter_SelectedIndexChanged(object sender, EventArgs e)
         {
@@ -244,5 +245,11 @@ namespace LibraryManagment.UI.Customers.Forms
             CustomerInfoForm customerInfoForm = new CustomerInfoForm(CustomerID);
             customerInfoForm.ShowDialog();
         }
+
+        private void btnCancel_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
     }
 }
