@@ -144,6 +144,33 @@ namespace LibraryManagment.DAL
             }
         }
 
+        public static DataTable GetAllAvailable()
+        {
+            DataTable dtBookCopyAvailable = new DataTable();
+
+            using (SqlConnection connection = new SqlConnection(DataAccessSettings.ConnectionString))
+            {
+                using (SqlCommand command = new SqlCommand("SP_BookCopy_GetAllAvailable", connection))
+                {
+                    command.CommandType = CommandType.StoredProcedure;
+                    try
+                    {
+                        connection.Open();
+                        using (SqlDataReader reader = command.ExecuteReader())
+                        {
+                            dtBookCopyAvailable.Load(reader);
+                        }
+                    }
+                    catch (Exception ex)
+                    {
+                        clsLogEvent.Log($"Error in GetAll_Available: {ex.Message}", System.Diagnostics.EventLogEntryType.Error);
+                        throw;
+                    }
+                }
+
+                return dtBookCopyAvailable;
+            }
+        }
         public static int? Add(BookCopyDTO bookCopy)
         {
             int? BookCopyID = null;
