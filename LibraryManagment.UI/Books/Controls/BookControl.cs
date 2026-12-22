@@ -45,6 +45,7 @@ namespace LibraryManagment.UI.Books.Controls
             {
                 pbImage.Image = Resources.icon_defaultBook;
             }
+
             lblCategory.Text = EnumHelper.GetBookCategory(BookData.Category);
             btnAddLoan.Enabled = true;
             btnInfo.Enabled = true;
@@ -54,7 +55,7 @@ namespace LibraryManagment.UI.Books.Controls
 
         private void btnInfo_Click(object sender, EventArgs e)
         {
-            using (BookInfoForm frm=new BookInfoForm(BookData.BookID))
+            using (BookInfoForm frm = new BookInfoForm(BookData.BookID))
             {
                 frm.ShowDialog();
             }
