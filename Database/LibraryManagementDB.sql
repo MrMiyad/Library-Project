@@ -186,3 +186,15 @@ SELECT UserID, FullName, Username, Role, IsActive FROM dbo.Users;
 SELECT BookID, Title, ISBN, Category, AuthorName FROM dbo.Books;
 SELECT CopyID, BookID, Barcode, BookStatus FROM dbo.BookCopies;
 GO
+
+
+Select definition 
+from sys.check_constraints
+where name = 'CK_Users_Role'
+
+Alter table dbo.Users Drop Constraint CK_Users_Role;
+
+Alter Table dbo.Users
+Add Constraint CK_Users_Role
+Check (Role In ('Admin', 'Libraian', 'User'))
+Go

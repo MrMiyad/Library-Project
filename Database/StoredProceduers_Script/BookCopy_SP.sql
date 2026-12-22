@@ -103,7 +103,19 @@ END
 GO
 -----------------------------------------------------
 
+--Create Get All Available
+Create Procedure [dbo].[SP_BookCopy_GetAllAvailable]
+As
+BEGIN
 
+Select c.BookID, c.Barcode, b.Title, b.ISBN
+From BookCopies c Inner Join Books b
+ON c.BookID = b.BookID
+
+Where c.CopyID Not In(Select CopyID From Loans Where ReturnDate Is Null);
+
+END
+GO
 
 
 
