@@ -34,26 +34,26 @@
             this.cbFilter = new System.Windows.Forms.ComboBox();
             this.lRecordUsers = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
-            this.btnAddUser = new System.Windows.Forms.Button();
             this.IsActiveToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.addCustomerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.editCustomerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator1 = new System.Windows.Forms.ToolStripSeparator();
+            this.showDetailsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.sendEmailToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.dgvListUsers = new System.Windows.Forms.DataGridView();
-            this.btnLogin = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
             this.lbFilterby = new System.Windows.Forms.Label();
             this.pnlHeader = new System.Windows.Forms.Panel();
-            this.pnlContent = new System.Windows.Forms.Panel();
+            this.btnClose = new Guna.UI2.WinForms.Guna2Button();
             this.pbIcon = new System.Windows.Forms.PictureBox();
-            this.addCustomerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.editCustomerToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.showDetailsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.sendEmailToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.pnlContent = new System.Windows.Forms.Panel();
+            this.btnAddUser = new Guna.UI2.WinForms.Guna2Button();
             this.contextMenuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvListUsers)).BeginInit();
             this.pnlHeader.SuspendLayout();
-            this.pnlContent.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).BeginInit();
+            this.pnlContent.SuspendLayout();
             this.SuspendLayout();
             // 
             // cbIsActive
@@ -65,7 +65,7 @@
             "All",
             "Yes",
             "No"});
-            this.cbIsActive.Location = new System.Drawing.Point(222, 101);
+            this.cbIsActive.Location = new System.Drawing.Point(222, 100);
             this.cbIsActive.Margin = new System.Windows.Forms.Padding(2);
             this.cbIsActive.Name = "cbIsActive";
             this.cbIsActive.Size = new System.Drawing.Size(118, 28);
@@ -93,7 +93,7 @@
             "Full Name",
             "User Name",
             "Is Active"});
-            this.cbFilter.Location = new System.Drawing.Point(90, 101);
+            this.cbFilter.Location = new System.Drawing.Point(90, 100);
             this.cbFilter.Margin = new System.Windows.Forms.Padding(2);
             this.cbFilter.Name = "cbFilter";
             this.cbFilter.Size = new System.Drawing.Size(128, 28);
@@ -122,22 +122,6 @@
             this.label2.TabIndex = 47;
             this.label2.Text = "Total Records :";
             // 
-            // btnAddUser
-            // 
-            this.btnAddUser.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
-            this.btnAddUser.FlatAppearance.BorderColor = System.Drawing.Color.Black;
-            this.btnAddUser.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnAddUser.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
-            this.btnAddUser.ForeColor = System.Drawing.Color.White;
-            this.btnAddUser.Location = new System.Drawing.Point(797, 82);
-            this.btnAddUser.Margin = new System.Windows.Forms.Padding(2);
-            this.btnAddUser.Name = "btnAddUser";
-            this.btnAddUser.Size = new System.Drawing.Size(191, 45);
-            this.btnAddUser.TabIndex = 46;
-            this.btnAddUser.Text = "Add";
-            this.btnAddUser.UseVisualStyleBackColor = false;
-            this.btnAddUser.Click += new System.EventHandler(this.btnAddUser_Click);
-            // 
             // IsActiveToolStripMenuItem
             // 
             this.IsActiveToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_active_user;
@@ -161,10 +145,41 @@
             this.contextMenuStrip1.Size = new System.Drawing.Size(191, 160);
             this.contextMenuStrip1.Opening += new System.ComponentModel.CancelEventHandler(this.contextMenuStrip1_Opening);
             // 
+            // addCustomerToolStripMenuItem
+            // 
+            this.addCustomerToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_add;
+            this.addCustomerToolStripMenuItem.Name = "addCustomerToolStripMenuItem";
+            this.addCustomerToolStripMenuItem.Size = new System.Drawing.Size(190, 30);
+            this.addCustomerToolStripMenuItem.Text = "Add User";
+            this.addCustomerToolStripMenuItem.Click += new System.EventHandler(this.addCustomerToolStripMenuItem_Click);
+            // 
+            // editCustomerToolStripMenuItem
+            // 
+            this.editCustomerToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_edit;
+            this.editCustomerToolStripMenuItem.Name = "editCustomerToolStripMenuItem";
+            this.editCustomerToolStripMenuItem.Size = new System.Drawing.Size(190, 30);
+            this.editCustomerToolStripMenuItem.Text = "Edit User";
+            this.editCustomerToolStripMenuItem.Click += new System.EventHandler(this.editCustomerToolStripMenuItem_Click);
+            // 
             // toolStripSeparator1
             // 
             this.toolStripSeparator1.Name = "toolStripSeparator1";
             this.toolStripSeparator1.Size = new System.Drawing.Size(187, 6);
+            // 
+            // showDetailsToolStripMenuItem
+            // 
+            this.showDetailsToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_info;
+            this.showDetailsToolStripMenuItem.Name = "showDetailsToolStripMenuItem";
+            this.showDetailsToolStripMenuItem.Size = new System.Drawing.Size(190, 30);
+            this.showDetailsToolStripMenuItem.Text = "Show Details";
+            this.showDetailsToolStripMenuItem.Click += new System.EventHandler(this.showDetailsToolStripMenuItem_Click);
+            // 
+            // sendEmailToolStripMenuItem
+            // 
+            this.sendEmailToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_mail;
+            this.sendEmailToolStripMenuItem.Name = "sendEmailToolStripMenuItem";
+            this.sendEmailToolStripMenuItem.Size = new System.Drawing.Size(190, 30);
+            this.sendEmailToolStripMenuItem.Text = "Send Email";
             // 
             // dgvListUsers
             // 
@@ -184,22 +199,6 @@
             this.dgvListUsers.Size = new System.Drawing.Size(981, 431);
             this.dgvListUsers.TabIndex = 45;
             // 
-            // btnLogin
-            // 
-            this.btnLogin.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
-            this.btnLogin.FlatAppearance.BorderColor = System.Drawing.Color.Black;
-            this.btnLogin.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnLogin.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnLogin.ForeColor = System.Drawing.Color.White;
-            this.btnLogin.Location = new System.Drawing.Point(899, 7);
-            this.btnLogin.Margin = new System.Windows.Forms.Padding(2);
-            this.btnLogin.Name = "btnLogin";
-            this.btnLogin.Size = new System.Drawing.Size(89, 52);
-            this.btnLogin.TabIndex = 43;
-            this.btnLogin.Text = "Close";
-            this.btnLogin.UseVisualStyleBackColor = false;
-            this.btnLogin.Click += new System.EventHandler(this.btnLogin_Click);
-            // 
             // label1
             // 
             this.label1.AutoSize = true;
@@ -217,7 +216,7 @@
             this.lbFilterby.AutoSize = true;
             this.lbFilterby.Font = new System.Drawing.Font("Segoe UI Semibold", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbFilterby.ForeColor = System.Drawing.Color.Black;
-            this.lbFilterby.Location = new System.Drawing.Point(13, 108);
+            this.lbFilterby.Location = new System.Drawing.Point(13, 103);
             this.lbFilterby.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
             this.lbFilterby.Name = "lbFilterby";
             this.lbFilterby.Size = new System.Drawing.Size(73, 21);
@@ -228,9 +227,9 @@
             // 
             this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.pnlHeader.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlHeader.Controls.Add(this.btnClose);
             this.pnlHeader.Controls.Add(this.pbIcon);
             this.pnlHeader.Controls.Add(this.label1);
-            this.pnlHeader.Controls.Add(this.btnLogin);
             this.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnlHeader.Location = new System.Drawing.Point(0, 0);
             this.pnlHeader.Margin = new System.Windows.Forms.Padding(2);
@@ -238,22 +237,22 @@
             this.pnlHeader.Size = new System.Drawing.Size(1000, 68);
             this.pnlHeader.TabIndex = 44;
             // 
-            // pnlContent
+            // btnClose
             // 
-            this.pnlContent.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlContent.Controls.Add(this.cbIsActive);
-            this.pnlContent.Controls.Add(this.label2);
-            this.pnlContent.Controls.Add(this.cbFilter);
-            this.pnlContent.Controls.Add(this.txtFilter);
-            this.pnlContent.Controls.Add(this.lbFilterby);
-            this.pnlContent.Controls.Add(this.lRecordUsers);
-            this.pnlContent.Controls.Add(this.dgvListUsers);
-            this.pnlContent.Controls.Add(this.btnAddUser);
-            this.pnlContent.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.pnlContent.Location = new System.Drawing.Point(0, 0);
-            this.pnlContent.Name = "pnlContent";
-            this.pnlContent.Size = new System.Drawing.Size(1000, 600);
-            this.pnlContent.TabIndex = 54;
+            this.btnClose.BorderRadius = 20;
+            this.btnClose.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnClose.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnClose.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnClose.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnClose.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
+            this.btnClose.Font = new System.Drawing.Font("Segoe UI Semibold", 13.25F, System.Drawing.FontStyle.Bold);
+            this.btnClose.ForeColor = System.Drawing.Color.White;
+            this.btnClose.Location = new System.Drawing.Point(839, 8);
+            this.btnClose.Name = "btnClose";
+            this.btnClose.Size = new System.Drawing.Size(149, 52);
+            this.btnClose.TabIndex = 79;
+            this.btnClose.Text = "Close";
+            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
             // 
             // pbIcon
             // 
@@ -265,36 +264,40 @@
             this.pbIcon.TabIndex = 44;
             this.pbIcon.TabStop = false;
             // 
-            // addCustomerToolStripMenuItem
+            // pnlContent
             // 
-            this.addCustomerToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_add;
-            this.addCustomerToolStripMenuItem.Name = "addCustomerToolStripMenuItem";
-            this.addCustomerToolStripMenuItem.Size = new System.Drawing.Size(190, 30);
-            this.addCustomerToolStripMenuItem.Text = "Add User";
-            this.addCustomerToolStripMenuItem.Click += new System.EventHandler(this.addCustomerToolStripMenuItem_Click);
+            this.pnlContent.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlContent.Controls.Add(this.btnAddUser);
+            this.pnlContent.Controls.Add(this.cbIsActive);
+            this.pnlContent.Controls.Add(this.label2);
+            this.pnlContent.Controls.Add(this.cbFilter);
+            this.pnlContent.Controls.Add(this.txtFilter);
+            this.pnlContent.Controls.Add(this.lbFilterby);
+            this.pnlContent.Controls.Add(this.lRecordUsers);
+            this.pnlContent.Controls.Add(this.dgvListUsers);
+            this.pnlContent.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlContent.Location = new System.Drawing.Point(0, 0);
+            this.pnlContent.Name = "pnlContent";
+            this.pnlContent.Size = new System.Drawing.Size(1000, 600);
+            this.pnlContent.TabIndex = 54;
             // 
-            // editCustomerToolStripMenuItem
+            // btnAddUser
             // 
-            this.editCustomerToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_edit;
-            this.editCustomerToolStripMenuItem.Name = "editCustomerToolStripMenuItem";
-            this.editCustomerToolStripMenuItem.Size = new System.Drawing.Size(190, 30);
-            this.editCustomerToolStripMenuItem.Text = "Edit User";
-            this.editCustomerToolStripMenuItem.Click += new System.EventHandler(this.editCustomerToolStripMenuItem_Click);
-            // 
-            // showDetailsToolStripMenuItem
-            // 
-            this.showDetailsToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_info;
-            this.showDetailsToolStripMenuItem.Name = "showDetailsToolStripMenuItem";
-            this.showDetailsToolStripMenuItem.Size = new System.Drawing.Size(190, 30);
-            this.showDetailsToolStripMenuItem.Text = "Show Details";
-            this.showDetailsToolStripMenuItem.Click += new System.EventHandler(this.showDetailsToolStripMenuItem_Click);
-            // 
-            // sendEmailToolStripMenuItem
-            // 
-            this.sendEmailToolStripMenuItem.Image = global::LibraryManagment.UI.Properties.Resources.icon_mail;
-            this.sendEmailToolStripMenuItem.Name = "sendEmailToolStripMenuItem";
-            this.sendEmailToolStripMenuItem.Size = new System.Drawing.Size(190, 30);
-            this.sendEmailToolStripMenuItem.Text = "Send Email";
+            this.btnAddUser.BackColor = System.Drawing.Color.Transparent;
+            this.btnAddUser.BorderRadius = 20;
+            this.btnAddUser.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnAddUser.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnAddUser.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnAddUser.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnAddUser.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this.btnAddUser.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
+            this.btnAddUser.ForeColor = System.Drawing.Color.White;
+            this.btnAddUser.Location = new System.Drawing.Point(805, 82);
+            this.btnAddUser.Name = "btnAddUser";
+            this.btnAddUser.Size = new System.Drawing.Size(180, 45);
+            this.btnAddUser.TabIndex = 53;
+            this.btnAddUser.Text = "Add";
+            this.btnAddUser.Click += new System.EventHandler(this.btnAddUser_Click);
             // 
             // ListUsersForm
             // 
@@ -314,9 +317,9 @@
             ((System.ComponentModel.ISupportInitialize)(this.dgvListUsers)).EndInit();
             this.pnlHeader.ResumeLayout(false);
             this.pnlHeader.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).EndInit();
             this.pnlContent.ResumeLayout(false);
             this.pnlContent.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -328,7 +331,6 @@
         private System.Windows.Forms.ComboBox cbFilter;
         private System.Windows.Forms.Label lRecordUsers;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Button btnAddUser;
         private System.Windows.Forms.ToolStripMenuItem sendEmailToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem showDetailsToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem IsActiveToolStripMenuItem;
@@ -336,12 +338,13 @@
         private System.Windows.Forms.ToolStripMenuItem addCustomerToolStripMenuItem;
         private System.Windows.Forms.ContextMenuStrip contextMenuStrip1;
         private System.Windows.Forms.DataGridView dgvListUsers;
-        private System.Windows.Forms.Button btnLogin;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label lbFilterby;
         private System.Windows.Forms.Panel pnlHeader;
         private System.Windows.Forms.Panel pnlContent;
         private System.Windows.Forms.PictureBox pbIcon;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator1;
+        private Guna.UI2.WinForms.Guna2Button btnClose;
+        private Guna.UI2.WinForms.Guna2Button btnAddUser;
     }
 }

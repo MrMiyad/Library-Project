@@ -26,7 +26,6 @@ namespace LibraryManagment.UI.Users.Forms
 
         private void btnLogin_Click(object sender, EventArgs e)
         {
-            this.Close();
         }
 
         private void btnAddUser_Click(object sender, EventArgs e)
@@ -194,6 +193,11 @@ namespace LibraryManagment.UI.Users.Forms
             int UserID = (int)dgvListUsers.CurrentRow.Cells[0].Value;
             UserInfoForm frm = new UserInfoForm(UserID);
             frm.ShowDialog();
+        }
+
+        private void btnClose_Click(object sender, EventArgs e)
+        {
+            this.Close();
         }
     }
 }
