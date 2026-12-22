@@ -68,5 +68,10 @@ namespace LibraryManagment.BLL
         {
             return BookCopyRepository.GetAll_View();
         }
+        public static DataTable GetAllAvailableCopies()
+        {
+            return BookCopyRepository.GetAllAvailable();
+
+        }
     }
 }
