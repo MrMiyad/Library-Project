@@ -192,9 +192,9 @@
             this.groupBox1.Controls.Add(this.lCustomerID);
             this.groupBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.8F);
             this.groupBox1.Location = new System.Drawing.Point(8, 10);
-            this.groupBox1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.groupBox1.Margin = new System.Windows.Forms.Padding(2);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.groupBox1.Padding = new System.Windows.Forms.Padding(2);
             this.groupBox1.Size = new System.Drawing.Size(960, 219);
             this.groupBox1.TabIndex = 12;
             this.groupBox1.TabStop = false;
@@ -206,7 +206,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.Controls.Add(this.groupBox1);
-            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+            this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "CustomerInfoControl";
             this.Size = new System.Drawing.Size(983, 240);
             this.Load += new System.EventHandler(this.CustomerInfoControl_Load);
