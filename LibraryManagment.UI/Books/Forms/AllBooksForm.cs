@@ -34,6 +34,7 @@ namespace LibraryManagment.UI.Books.Forms
             flowpnl.FlowDirection = FlowDirection.LeftToRight;
 
             var BookCards = BLL.BookService.GetAllBookCards();
+
             foreach(var BookData in BookCards)
             {
                 flowpnl.Controls.Add(new BookControl(BookData));

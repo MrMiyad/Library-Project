@@ -228,7 +228,7 @@ namespace LibraryManagment.UI.Books
 
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void btnAdd_Click(object sender, EventArgs e)
         {
             BookEditorForm frm = new BookEditorForm();
             frm.ShowDialog();
