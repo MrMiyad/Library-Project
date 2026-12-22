@@ -45,18 +45,19 @@
             this.label5 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
+            this.pbBookImage = new System.Windows.Forms.PictureBox();
             this.label2 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
-            this.btnClose = new System.Windows.Forms.Button();
             this.pnlHeader = new System.Windows.Forms.Panel();
-            this.lblTitle = new System.Windows.Forms.Label();
+            this.btnClose = new Guna.UI2.WinForms.Guna2Button();
             this.pbIcon = new System.Windows.Forms.PictureBox();
-            this.pbBookImage = new System.Windows.Forms.PictureBox();
+            this.lblTitle = new System.Windows.Forms.Label();
+            this.label7 = new System.Windows.Forms.Label();
             this.pnlContent.SuspendLayout();
             this.pnlMainContent.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbBookImage)).BeginInit();
             this.pnlHeader.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pbBookImage)).BeginInit();
             this.SuspendLayout();
             // 
             // pnlContent
@@ -71,6 +72,7 @@
             // 
             // pnlMainContent
             // 
+            this.pnlMainContent.Controls.Add(this.label7);
             this.pnlMainContent.Controls.Add(this.lblReturnDate);
             this.pnlMainContent.Controls.Add(this.lblStatus);
             this.pnlMainContent.Controls.Add(this.lblTitleLoanStatus);
@@ -98,7 +100,7 @@
             // 
             this.lblReturnDate.AutoSize = true;
             this.lblReturnDate.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblReturnDate.Location = new System.Drawing.Point(641, 480);
+            this.lblReturnDate.Location = new System.Drawing.Point(791, 480);
             this.lblReturnDate.Name = "lblReturnDate";
             this.lblReturnDate.Size = new System.Drawing.Size(48, 25);
             this.lblReturnDate.TabIndex = 32;
@@ -244,6 +246,16 @@
             this.label3.TabIndex = 18;
             this.label3.Text = "CopyID :";
             // 
+            // pbBookImage
+            // 
+            this.pbBookImage.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pbBookImage.Location = new System.Drawing.Point(629, 36);
+            this.pbBookImage.Name = "pbBookImage";
+            this.pbBookImage.Size = new System.Drawing.Size(339, 403);
+            this.pbBookImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbBookImage.TabIndex = 17;
+            this.pbBookImage.TabStop = false;
+            // 
             // label2
             // 
             this.label2.AutoSize = true;
@@ -264,33 +276,45 @@
             this.label1.TabIndex = 15;
             this.label1.Text = "CustomerID :";
             // 
-            // btnClose
-            // 
-            this.btnClose.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
-            this.btnClose.FlatAppearance.BorderColor = System.Drawing.Color.Black;
-            this.btnClose.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnClose.Font = new System.Drawing.Font("Segoe UI Semibold", 13.25F, System.Drawing.FontStyle.Bold);
-            this.btnClose.ForeColor = System.Drawing.Color.White;
-            this.btnClose.Location = new System.Drawing.Point(901, 8);
-            this.btnClose.Name = "btnClose";
-            this.btnClose.Size = new System.Drawing.Size(86, 50);
-            this.btnClose.TabIndex = 2;
-            this.btnClose.Text = "Close";
-            this.btnClose.UseVisualStyleBackColor = false;
-            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
-            // 
             // pnlHeader
             // 
             this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.pnlHeader.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlHeader.Controls.Add(this.btnClose);
             this.pnlHeader.Controls.Add(this.pbIcon);
             this.pnlHeader.Controls.Add(this.lblTitle);
-            this.pnlHeader.Controls.Add(this.btnClose);
             this.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnlHeader.Location = new System.Drawing.Point(0, 0);
             this.pnlHeader.Name = "pnlHeader";
             this.pnlHeader.Size = new System.Drawing.Size(1000, 67);
             this.pnlHeader.TabIndex = 3;
+            // 
+            // btnClose
+            // 
+            this.btnClose.BorderRadius = 20;
+            this.btnClose.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnClose.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnClose.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnClose.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnClose.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
+            this.btnClose.Font = new System.Drawing.Font("Segoe UI Semibold", 13.25F, System.Drawing.FontStyle.Bold);
+            this.btnClose.ForeColor = System.Drawing.Color.White;
+            this.btnClose.Location = new System.Drawing.Point(838, 8);
+            this.btnClose.Name = "btnClose";
+            this.btnClose.Size = new System.Drawing.Size(149, 52);
+            this.btnClose.TabIndex = 75;
+            this.btnClose.Text = "Close";
+            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
+            // 
+            // pbIcon
+            // 
+            this.pbIcon.Image = global::LibraryManagment.UI.Properties.Resources.icon_info;
+            this.pbIcon.Location = new System.Drawing.Point(11, 8);
+            this.pbIcon.Name = "pbIcon";
+            this.pbIcon.Size = new System.Drawing.Size(110, 52);
+            this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pbIcon.TabIndex = 31;
+            this.pbIcon.TabStop = false;
             // 
             // lblTitle
             // 
@@ -303,25 +327,15 @@
             this.lblTitle.TabIndex = 30;
             this.lblTitle.Text = "Loan Information";
             // 
-            // pbIcon
+            // label7
             // 
-            this.pbIcon.Image = global::LibraryManagment.UI.Properties.Resources.icon_info;
-            this.pbIcon.Location = new System.Drawing.Point(11, 8);
-            this.pbIcon.Name = "pbIcon";
-            this.pbIcon.Size = new System.Drawing.Size(110, 52);
-            this.pbIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbIcon.TabIndex = 31;
-            this.pbIcon.TabStop = false;
-            // 
-            // pbBookImage
-            // 
-            this.pbBookImage.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pbBookImage.Location = new System.Drawing.Point(629, 36);
-            this.pbBookImage.Name = "pbBookImage";
-            this.pbBookImage.Size = new System.Drawing.Size(339, 403);
-            this.pbBookImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pbBookImage.TabIndex = 17;
-            this.pbBookImage.TabStop = false;
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Segoe UI", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label7.Location = new System.Drawing.Point(641, 480);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(120, 25);
+            this.label7.TabIndex = 33;
+            this.label7.Text = "Return Date :";
             // 
             // LoanInformationForm
             // 
@@ -338,10 +352,10 @@
             this.pnlContent.ResumeLayout(false);
             this.pnlMainContent.ResumeLayout(false);
             this.pnlMainContent.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pbBookImage)).EndInit();
             this.pnlHeader.ResumeLayout(false);
             this.pnlHeader.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pbBookImage)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -349,7 +363,6 @@
         #endregion
 
         private System.Windows.Forms.Panel pnlContent;
-        private System.Windows.Forms.Button btnClose;
         private System.Windows.Forms.Panel pnlHeader;
         private System.Windows.Forms.Panel pnlMainContent;
         private System.Windows.Forms.Label lblFee;
@@ -372,5 +385,7 @@
         private System.Windows.Forms.Label lblStatus;
         private System.Windows.Forms.Label lblTitleLoanStatus;
         private System.Windows.Forms.PictureBox pbIcon;
+        private Guna.UI2.WinForms.Guna2Button btnClose;
+        private System.Windows.Forms.Label label7;
     }
 }

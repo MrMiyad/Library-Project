@@ -29,42 +29,27 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            this.btnClose = new System.Windows.Forms.Button();
             this.lblTitle = new System.Windows.Forms.Label();
             this.pnlHeader = new System.Windows.Forms.Panel();
+            this.btnClose = new Guna.UI2.WinForms.Guna2Button();
             this.pbIcon = new System.Windows.Forms.PictureBox();
             this.pnlContent = new System.Windows.Forms.Panel();
+            this.btnAddFine = new Guna.UI2.WinForms.Guna2Button();
+            this.btnReturn = new Guna.UI2.WinForms.Guna2Button();
             this.lblNewFineAlert = new System.Windows.Forms.Label();
             this.dtpReturnDate = new System.Windows.Forms.DateTimePicker();
             this.cbIsDateManual = new System.Windows.Forms.CheckBox();
-            this.btnAddFine = new System.Windows.Forms.Button();
             this.lblFee = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
             this.lblDays = new System.Windows.Forms.Label();
             this.loanSummeryControl1 = new LibraryManagment.UI.Loans.Controls.LoanSummeryControl();
-            this.btnReturn = new System.Windows.Forms.Button();
             this.errorProvider = new System.Windows.Forms.ErrorProvider(this.components);
             this.pnlHeader.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pbIcon)).BeginInit();
             this.pnlContent.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider)).BeginInit();
             this.SuspendLayout();
-            // 
-            // btnClose
-            // 
-            this.btnClose.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
-            this.btnClose.FlatAppearance.BorderColor = System.Drawing.Color.Black;
-            this.btnClose.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnClose.Font = new System.Drawing.Font("Segoe UI Semibold", 13.25F, System.Drawing.FontStyle.Bold);
-            this.btnClose.ForeColor = System.Drawing.Color.White;
-            this.btnClose.Location = new System.Drawing.Point(898, 9);
-            this.btnClose.Name = "btnClose";
-            this.btnClose.Size = new System.Drawing.Size(89, 50);
-            this.btnClose.TabIndex = 2;
-            this.btnClose.Text = "Close";
-            this.btnClose.UseVisualStyleBackColor = false;
-            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
             // 
             // lblTitle
             // 
@@ -81,14 +66,31 @@
             // 
             this.pnlHeader.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
             this.pnlHeader.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.pnlHeader.Controls.Add(this.pbIcon);
             this.pnlHeader.Controls.Add(this.btnClose);
+            this.pnlHeader.Controls.Add(this.pbIcon);
             this.pnlHeader.Controls.Add(this.lblTitle);
             this.pnlHeader.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnlHeader.Location = new System.Drawing.Point(0, 0);
             this.pnlHeader.Name = "pnlHeader";
             this.pnlHeader.Size = new System.Drawing.Size(1000, 67);
             this.pnlHeader.TabIndex = 1;
+            // 
+            // btnClose
+            // 
+            this.btnClose.BorderRadius = 20;
+            this.btnClose.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnClose.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnClose.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnClose.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnClose.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(220)))), ((int)(((byte)(38)))), ((int)(((byte)(38)))));
+            this.btnClose.Font = new System.Drawing.Font("Segoe UI Semibold", 13.25F, System.Drawing.FontStyle.Bold);
+            this.btnClose.ForeColor = System.Drawing.Color.White;
+            this.btnClose.Location = new System.Drawing.Point(838, 7);
+            this.btnClose.Name = "btnClose";
+            this.btnClose.Size = new System.Drawing.Size(149, 52);
+            this.btnClose.TabIndex = 75;
+            this.btnClose.Text = "Close";
+            this.btnClose.Click += new System.EventHandler(this.btnClose_Click);
             // 
             // pbIcon
             // 
@@ -103,28 +105,64 @@
             // pnlContent
             // 
             this.pnlContent.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlContent.Controls.Add(this.btnAddFine);
+            this.pnlContent.Controls.Add(this.btnReturn);
             this.pnlContent.Controls.Add(this.lblNewFineAlert);
             this.pnlContent.Controls.Add(this.dtpReturnDate);
             this.pnlContent.Controls.Add(this.cbIsDateManual);
-            this.pnlContent.Controls.Add(this.btnAddFine);
             this.pnlContent.Controls.Add(this.lblFee);
             this.pnlContent.Controls.Add(this.label3);
             this.pnlContent.Controls.Add(this.label1);
             this.pnlContent.Controls.Add(this.lblDays);
             this.pnlContent.Controls.Add(this.loanSummeryControl1);
-            this.pnlContent.Controls.Add(this.btnReturn);
             this.pnlContent.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnlContent.Location = new System.Drawing.Point(0, 67);
             this.pnlContent.Name = "pnlContent";
             this.pnlContent.Size = new System.Drawing.Size(1000, 533);
             this.pnlContent.TabIndex = 6;
             // 
+            // btnAddFine
+            // 
+            this.btnAddFine.BackColor = System.Drawing.Color.Transparent;
+            this.btnAddFine.BorderRadius = 20;
+            this.btnAddFine.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnAddFine.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnAddFine.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnAddFine.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnAddFine.FillColor = System.Drawing.Color.ForestGreen;
+            this.btnAddFine.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
+            this.btnAddFine.ForeColor = System.Drawing.Color.White;
+            this.btnAddFine.Location = new System.Drawing.Point(539, 442);
+            this.btnAddFine.Name = "btnAddFine";
+            this.btnAddFine.Size = new System.Drawing.Size(192, 55);
+            this.btnAddFine.TabIndex = 94;
+            this.btnAddFine.Text = "Add Fine";
+            this.btnAddFine.Click += new System.EventHandler(this.AddFine_Click);
+            // 
+            // btnReturn
+            // 
+            this.btnReturn.BackColor = System.Drawing.Color.Transparent;
+            this.btnReturn.BorderRadius = 20;
+            this.btnReturn.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnReturn.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnReturn.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnReturn.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnReturn.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
+            this.btnReturn.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
+            this.btnReturn.ForeColor = System.Drawing.Color.White;
+            this.btnReturn.Location = new System.Drawing.Point(326, 441);
+            this.btnReturn.Name = "btnReturn";
+            this.btnReturn.Size = new System.Drawing.Size(192, 55);
+            this.btnReturn.TabIndex = 93;
+            this.btnReturn.Text = "Return";
+            this.btnReturn.Click += new System.EventHandler(this.btnReturn_Click);
+            // 
             // lblNewFineAlert
             // 
             this.lblNewFineAlert.AutoSize = true;
             this.lblNewFineAlert.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.25F);
             this.lblNewFineAlert.ForeColor = System.Drawing.Color.Red;
-            this.lblNewFineAlert.Location = new System.Drawing.Point(306, 502);
+            this.lblNewFineAlert.Location = new System.Drawing.Point(331, 502);
             this.lblNewFineAlert.Name = "lblNewFineAlert";
             this.lblNewFineAlert.Size = new System.Drawing.Size(171, 17);
             this.lblNewFineAlert.TabIndex = 9;
@@ -153,20 +191,6 @@
             this.cbIsDateManual.Text = "Set Date";
             this.cbIsDateManual.UseVisualStyleBackColor = true;
             this.cbIsDateManual.CheckedChanged += new System.EventHandler(this.cbIsDateManual_CheckedChanged);
-            // 
-            // btnAddFine
-            // 
-            this.btnAddFine.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
-            this.btnAddFine.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnAddFine.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
-            this.btnAddFine.ForeColor = System.Drawing.Color.White;
-            this.btnAddFine.Location = new System.Drawing.Point(524, 441);
-            this.btnAddFine.Name = "btnAddFine";
-            this.btnAddFine.Size = new System.Drawing.Size(247, 58);
-            this.btnAddFine.TabIndex = 6;
-            this.btnAddFine.Text = "Add Fine";
-            this.btnAddFine.UseVisualStyleBackColor = false;
-            this.btnAddFine.Click += new System.EventHandler(this.button1_Click);
             // 
             // lblFee
             // 
@@ -216,20 +240,6 @@
             this.loanSummeryControl1.Size = new System.Drawing.Size(976, 209);
             this.loanSummeryControl1.TabIndex = 1;
             // 
-            // btnReturn
-            // 
-            this.btnReturn.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(37)))), ((int)(((byte)(99)))), ((int)(((byte)(235)))));
-            this.btnReturn.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnReturn.Font = new System.Drawing.Font("Segoe UI Semibold", 15.25F, System.Drawing.FontStyle.Bold);
-            this.btnReturn.ForeColor = System.Drawing.Color.White;
-            this.btnReturn.Location = new System.Drawing.Point(263, 441);
-            this.btnReturn.Name = "btnReturn";
-            this.btnReturn.Size = new System.Drawing.Size(247, 58);
-            this.btnReturn.TabIndex = 0;
-            this.btnReturn.Text = "Return";
-            this.btnReturn.UseVisualStyleBackColor = false;
-            this.btnReturn.Click += new System.EventHandler(this.btnReturn_Click);
-            // 
             // errorProvider
             // 
             this.errorProvider.ContainerControl = this;
@@ -258,22 +268,21 @@
         }
 
         #endregion
-
-        private System.Windows.Forms.Button btnClose;
         private System.Windows.Forms.Label lblTitle;
         private System.Windows.Forms.Panel pnlHeader;
         private System.Windows.Forms.Panel pnlContent;
-        private System.Windows.Forms.Button btnAddFine;
         private System.Windows.Forms.Label lblFee;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Label lblDays;
         private Controls.LoanSummeryControl loanSummeryControl1;
-        private System.Windows.Forms.Button btnReturn;
         private System.Windows.Forms.DateTimePicker dtpReturnDate;
         private System.Windows.Forms.CheckBox cbIsDateManual;
         private System.Windows.Forms.ErrorProvider errorProvider;
         private System.Windows.Forms.Label lblNewFineAlert;
         private System.Windows.Forms.PictureBox pbIcon;
+        private Guna.UI2.WinForms.Guna2Button btnClose;
+        private Guna.UI2.WinForms.Guna2Button btnAddFine;
+        private Guna.UI2.WinForms.Guna2Button btnReturn;
     }
 }

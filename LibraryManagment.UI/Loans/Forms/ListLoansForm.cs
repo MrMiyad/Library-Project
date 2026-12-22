@@ -61,7 +61,7 @@ namespace LibraryManagment.UI.Loans.Forms
 
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void btnAdd_Click(object sender, EventArgs e)
         {
             using (Form frm = new LoanEditorForm())
             {
@@ -123,9 +123,6 @@ namespace LibraryManagment.UI.Loans.Forms
 
         }
 
-        private void button2_Click(object sender, EventArgs e)
-        {
-            this.Close();
-        }
+      
     }
 }
