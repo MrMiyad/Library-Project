@@ -5,13 +5,14 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Diagnostics;
 using System.Diagnostics.Eventing.Reader;
 using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using System.Diagnostics;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
 namespace LibraryManagment.UI
 {
     public partial class LoginForm : Form
@@ -23,17 +24,17 @@ namespace LibraryManagment.UI
             pnlContent.MouseDown += movmentHelper.pnlContent_MouseDown;
         }
 
-        private void textBox1_Validating(object sender, CancelEventArgs e)
+        private void txtUserName_Validating(object sender, CancelEventArgs e)
         {
             if (string.IsNullOrEmpty(txtUserName.Text))
             {
                 e.Cancel = true;
-                errorProvider1.SetError(txtUserName,"Please enter your User Name");
+                errorProvider1.SetError(txtUserName, "Please enter your User Name");
             }
             else
             {
                 e.Cancel = false;
-                errorProvider1.SetError(txtUserName,null);
+                errorProvider1.SetError(txtUserName, null);
             }
         }
 
@@ -58,13 +59,13 @@ namespace LibraryManagment.UI
             else
                 errorProvider1.SetError(btnLogin, null);
 
-           string UserName = txtUserName.Text.Trim();
-           
-           string PasswordHash = clsGlobal.ComputeHash(txtPassword.Text.Trim());
-           
+            string UserName = txtUserName.Text.Trim();
+
+            string PasswordHash = clsGlobal.ComputeHash(txtPassword.Text.Trim());
+
             //string PasswordHash = txtPassword.Text.Trim();
 
-            UserDTO User = UserService.GetUserByUsernameAndPassword(UserName,PasswordHash);
+            UserDTO User = UserService.GetUserByUsernameAndPassword(UserName, PasswordHash);
 
 
             if (User != null)
@@ -72,14 +73,14 @@ namespace LibraryManagment.UI
                 if (User.IsActive != true)
                 {
                     txtUserName.Focus();
-                    MessageBox.Show("This user in not Active","Error",MessageBoxButtons.OKCancel,MessageBoxIcon.Error);
+                    MessageBox.Show("This user in not Active", "Error", MessageBoxButtons.OKCancel, MessageBoxIcon.Error);
                     clsLogEvent.Log($"Inactive user {UserName} attempted to log in.", EventLogEntryType.Warning);
                     return;
                 }
                 if (chkRememberMe.Checked == true)
                 {
                     clsGlobal.WriteInRegister("UserName", UserName);
-                
+
                 }
                 else
                 {
@@ -99,7 +100,7 @@ namespace LibraryManagment.UI
             {
                 txtUserName.Focus();
                 MessageBox.Show("this user is not exist", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
-                txtPassword.Focus(); 
+                txtPassword.Focus();
                 clsLogEvent.Log($"Failed login attempt for username: {UserName}", EventLogEntryType.Warning);
             }
 
@@ -114,7 +115,7 @@ namespace LibraryManagment.UI
         {
 
             string username = clsGlobal.ReadInRegister("UserName") ?? "";
-            
+
             if (!string.IsNullOrEmpty(username))
             {
                 chkRememberMe.Checked = true;
@@ -123,7 +124,12 @@ namespace LibraryManagment.UI
             else
             {
                 chkRememberMe.Checked = false;
-            }            
+            }
+        }
+
+        private void LoginForm_Shown(object sender, EventArgs e)
+        {
+            this.ActiveControl = null;
         }
     }
 }

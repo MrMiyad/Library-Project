@@ -33,6 +33,9 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="Guna.UI2">
+      <HintPath>..\..\ملفاتي\خارطة الطريق في البرمجة\مشاريعCV\MyWinFormsTemplate\packages\Guna.UI2.WinForms.2.0.4.8\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
     <Reference Include="System" />
     <Reference Include="System.Configuration" />
     <Reference Include="System.Core" />
@@ -233,6 +236,11 @@
     <Compile Include="obj\Debug\.NETFramework,Version=v4.8.AssemblyAttributes.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
     <Compile Include="Settings\AboutForm.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -363,8 +371,8 @@
       <DependentUpon>SendEmailForm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
-      <Generator>ResXFileCodeGenerator</Generator>
       <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
     <EmbeddedResource Include="Settings\AboutForm.resx">
@@ -395,11 +403,6 @@
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
     </None>
-    <Compile Include="Properties\Resources.Designer.cs">
-      <AutoGen>True</AutoGen>
-      <DesignTime>True</DesignTime>
-      <DependentUpon>Resources.resx</DependentUpon>
-    </Compile>
     <Compile Include="Properties\Settings.Designer.cs">
       <AutoGen>True</AutoGen>
       <DependentUpon>Settings.settings</DependentUpon>
@@ -424,8 +427,31 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\wp3272413-wallpaper-hd-dark-blue.jpg" />
-    <None Include="Resources\wp15251614-simple-blue-desktop-wallpapers.jpg" />
-    <None Include="Resources\14731307_rm218-bb-07.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\active-user.png" />
+    <Content Include="Resources\add.png" />
+    <Content Include="Resources\arrow.png" />
+    <Content Include="Resources\book.png" />
+    <Content Include="Resources\books.png" />
+    <Content Include="Resources\close.png" />
+    <Content Include="Resources\delete.png" />
+    <Content Include="Resources\edit.png" />
+    <Content Include="Resources\exit.png" />
+    <Content Include="Resources\gear.png" />
+    <Content Include="Resources\group.png" />
+    <Content Include="Resources\icons8-summary-100.png" />
+    <Content Include="Resources\information %281%29.png" />
+    <Content Include="Resources\information.png" />
+    <Content Include="Resources\logout.png" />
+    <Content Include="Resources\mail.png" />
+    <Content Include="Resources\open-book.png" />
+    <Content Include="Resources\padlock.png" />
+    <Content Include="Resources\pencil.png" />
+    <Content Include="Resources\switch-off.png" />
+    <Content Include="Resources\transaction-history.png" />
+    <Content Include="Resources\usd-circle.png" />
+    <Content Include="Resources\user.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
