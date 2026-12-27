@@ -193,11 +193,13 @@ namespace LibraryManagment.UI.Customers.Forms
         {
             if (dgvListCustomers.CurrentRow == null) return;
 
-            bool IsActive = Convert.ToBoolean(dgvListCustomers.CurrentRow.Cells[5].Value);
+//            bool IsActive = Convert.ToBoolean(dgvListCustomers.CurrentRow.Cells[5].Value);
 
-            ActiveCustomerToolStripMenuItem.Text = IsActive == true ? "DeActive Customer" : "Active Customer";
-            
-            bookToolStripMenuItem.Enabled = IsActive == true ? true : false;
+            bool IsActive =Convert.ToString(dgvListCustomers.CurrentRow.Cells[5].Value) == "Active"? true : false;
+
+            ActiveCustomerToolStripMenuItem.Text = (IsActive == true) ? "InActive Customer" : "Active Customer";
+
+            bookToolStripMenuItem.Enabled = (IsActive == true) ? true : false;
 
         }
 

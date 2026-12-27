@@ -14,13 +14,12 @@ namespace LibraryManagment.DAL
         public static CustomerDTO GetCustomerInfoByID(int CustomerID)
         {
             CustomerDTO Customers= new CustomerDTO();
-            string query = "SELECT * FROM Customers WHERE CustomerID=@CustomerID";
 
             using (SqlConnection Connection = new SqlConnection(DataAccessSettings.ConnectionString))
             {
-                using (SqlCommand command = new SqlCommand(query, Connection))
+                using (SqlCommand command = new SqlCommand("SP_GetCustomerInfoByID", Connection))
                 {
-
+                    command.CommandType = CommandType.StoredProcedure;
                     command.Parameters.AddWithValue("@CustomerID",CustomerID);
                     try
                     {
@@ -63,11 +62,11 @@ namespace LibraryManagment.DAL
         {
             DataTable dt = new DataTable();
 
-            string query = @"select CustomerID, FullName, Phone, Email, RegistrationDate, IsActive from Customers order by IsActive desc";
 
             using (SqlConnection connection = new SqlConnection(DataAccessSettings.ConnectionString))
             {
-                SqlCommand command = new SqlCommand(query, connection);
+                SqlCommand command = new SqlCommand("SP_GetAllCustomers", connection);
+                command.CommandType = CommandType.StoredProcedure;
 
                 try
                 {
@@ -99,17 +98,16 @@ namespace LibraryManagment.DAL
         public static int? CreateCustomer(CustomerDTO Customers)
         {
             int? CustomerID = null;
-            string query = @"insert into Customers (FullName, Phone, Email, RegistrationDate, IsActive) 
-                             values (@FullName, @Phone, @Email, @RegistrationDate, @IsActive)
-                                    select scope_Identity()";
+            string query = "SP_CreateCustomer";
             using (SqlConnection connection = new SqlConnection(DataAccessSettings.ConnectionString))
             {
                 SqlCommand command = new SqlCommand(query, connection);
-                command.Parameters.AddWithValue("@FullName", Customers.FullName);
-                command.Parameters.AddWithValue("@Phone", Customers.Phone);
-                command.Parameters.AddWithValue("@Email", Customers.Email);
+                command.CommandType = CommandType.StoredProcedure;
+                command.Parameters.AddWithValue("@FullName",(object) Customers.FullName??DBNull.Value);
+                command.Parameters.AddWithValue("@Phone", (object) Customers.Phone??DBNull.Value);
+                command.Parameters.AddWithValue("@Email", (object) Customers.Email??DBNull.Value);
                 command.Parameters.AddWithValue("@RegistrationDate", DateTime.Now);
-                command.Parameters.AddWithValue("@IsActive", Customers.IsActive);
+                command.Parameters.AddWithValue("@IsActive",Customers.IsActive);
                 try
                 {
                     connection.Open();
@@ -134,15 +132,14 @@ namespace LibraryManagment.DAL
         public static bool UpdateCustomer(CustomerDTO Customers)
         {
             int ISUpdated = 0;
-            string query = @"update Customers set FullName=@FullName, Phone=@Phone, Email=@Email, RegistrationDate=@RegistrationDate, IsActive=@IsActive where CustomerID=@CustomerID";
             using (SqlConnection connection = new SqlConnection(DataAccessSettings.ConnectionString))
             {
-                SqlCommand command = new SqlCommand(query, connection);
-                command.Parameters.AddWithValue("@CustomerID", Customers.CustomerID);
-                command.Parameters.AddWithValue("@FullName", Customers.FullName);
-                command.Parameters.AddWithValue("@Phone", Customers.Phone);
-                command.Parameters.AddWithValue("@Email", Customers.Email);
-                command.Parameters.AddWithValue("@RegistrationDate", Customers.RegistrationDate);
+                SqlCommand command = new SqlCommand("SP_UpdateCustomer", connection);
+                command.CommandType = CommandType.StoredProcedure;
+                command.Parameters.AddWithValue("@CustomerID",(object)Customers.CustomerID ?? DBNull.Value  );
+                command.Parameters.AddWithValue("@FullName", (object)Customers.FullName ?? DBNull.Value);
+                command.Parameters.AddWithValue("@Phone", (object)Customers.Phone ?? DBNull.Value);
+                command.Parameters.AddWithValue("@Email", (object)Customers.Email ?? DBNull.Value);
                 command.Parameters.AddWithValue("@IsActive", Customers.IsActive);
 
                 try
@@ -163,10 +160,10 @@ namespace LibraryManagment.DAL
         public static bool DeleteCustomer(int CustomerID)
         {
             int IsDeleted = 0;
-            string query = @"delete from Customers where CustomerID=@CustomerID";
             using (SqlConnection connection = new SqlConnection(DataAccessSettings.ConnectionString))
             {
-                SqlCommand command = new SqlCommand(query, connection);
+                SqlCommand command = new SqlCommand("SP_DeleteCustomer", connection);
+                command.CommandType = CommandType.StoredProcedure;
                 command.Parameters.AddWithValue("@CustomerID", CustomerID);
                 try
                 {
